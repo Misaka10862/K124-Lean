@@ -1,0 +1,8 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+MODULE_OK TypeIIRationalDeterminants 1299016 bytes
+efd45c863c2a00afa79f43c88be29f5cdd54df456c90005cdaa0a7ded01b90bd  TypeIIRationalDeterminants.lean
+'K124.cyclotomicCharactersEqualOfFiniteInertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rankTwoDeterminantTrivialAtCoefficientPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rankTwoDeterminantOfSingleRamifiedInertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinTypeIIDeterminantKillsSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinTypeIIMixedInertia' depends on axioms: [propext, Classical.choice, Quot.sound]

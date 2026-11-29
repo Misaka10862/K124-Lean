@@ -1,0 +1,25 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 b52bd0646acfa37c6a0c05229210c06a98d4fcd01c4c2618da65a3e05846c9ba.
+
+rank-v251
+fcf883fca765fb7688c326ef8788ecb1517070230586176231f2a39c63906050  UnitaryWittProbeConjugation.lean
+MODULE_OK UnitaryWittProbeConjugation 1334952 bytes
+'K124.UnitaryNeighbors.valuationUniformizer_maximalIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.probeUniformizer_maximalIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.wittStepConjugate_mem_level_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v252
+d8e0254c8e0f8278a1cccf5ab68ccb9b0d7560884dfaf762edf20b6af0f7d01c  AdelicSingleProbeCosetComparison.lean
+MODULE_OK AdelicSingleProbeCosetComparison 605896 bytes
+'AdelicSingleProbeCosetComparison.mem_doubleCoset_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicSingleProbeCosetComparison.doubleCoset_rightRel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicSingleProbeCosetComparison.cosetComparison_classOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdelicSingleProbeCosetComparison.representativeFamily_bijective_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdelicSingleProbeCosetComparison.integralProjection_surjective_restrictedProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

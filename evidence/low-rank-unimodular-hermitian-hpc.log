@@ -1,0 +1,22 @@
+Lean 4.33.1, Linux HPC, rank-v88.
+
+f8642f8b8913665a55be3508b09aae5982b2c3cf0f003b1f5cdaeb281c809c09  GaussianEisensteinHermitianStandard.lean
+MODULE_OK GaussianEisensteinHermitianStandard 218000 bytes
+'K124.gaussianLowRankUnimodularHermitianStandard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinLowRankUnimodularHermitianStandard' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+9988a34a08f7e77525e46ceecb9f56631d14bcaa81caaae5532b7f3ab65902b1  HermitianIntegerGramChange.lean
+MODULE_OK HermitianIntegerGramChange 308792 bytes
+'K124.hermitianIntegerPairing_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.positiveHermitianGramSplitOfBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2136699c56a85d53a13db53437790aca34568093ef6edea897f4f71ed187886b  LowRankUnimodularHermitian.lean
+MODULE_OK LowRankUnimodularHermitian 472336 bytes
+LowRankUnimodularHermitian.lean:76:17: warning: This simp argument is unused:
+  Matrix.one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.mul_one, Matrix.mul_zero, Matrix.zero_mul, zero_add, add_zero, hStd, Matrix.fromBlocks_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'K124.quadraticLowRankUnimodularHermitianStandard' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+MODULE_OK UnramifiedCharactersClassNumberOne 410712 bytes
+dc62c9b0ee8c01f673bdf5f53c6231bc7d9b4ef55723490f42fb303f3d7fe403  UnramifiedCharactersClassNumberOne.lean
+'K124.unramifiedCharacterFactorsThroughHilbertArtin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.unramifiedCharacterEqOneOfClassNumberOne' depends on axioms: [propext, Classical.choice, Quot.sound]

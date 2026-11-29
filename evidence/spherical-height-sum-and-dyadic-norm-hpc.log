@@ -1,0 +1,16 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 b9b3479d22b842b17c4fae7f6a2e2748a7cc6766d02c59a31228bb7bf7814c20.
+
+rank-v435
+68f666ef539ef2998f3a6fa3e664aba95f02074c02d2f4b22e2c1325c2d798b3  UnitarySphericalHeightSum.lean
+MODULE_OK UnitarySphericalHeightSum 225360 bytes
+'K124.UnitaryNeighbors.sphericalValue_of_borelHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.sphericalSum_of_probeHeightCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+rank-v436
+c14d8ce381d7e2b511e71014fec3f795fb959b965d5c7cbcf1e4205571528516  AdjointDyadicPrincipalNorm.lean
+MODULE_OK AdjointDyadicPrincipalNorm 309808 bytes
+'K124.UnitaryNeighbors.dyadicNormEquation_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.eisensteinDyadicNorm_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

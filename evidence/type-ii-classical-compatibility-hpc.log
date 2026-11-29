@@ -1,0 +1,20 @@
+Lean 4.33.1, Linux HPC isolated workspace, round 34 type-ii-v54.
+
+7d2d61ff6ce7a45e72c12859cce91cb8a9edc1116c0ebdf6a5c4cf2489b8760b  TypeIIRationalCompatibilityOfClassical62.lean
+MODULE_OK TypeIIRationalCompatibilityOfClassical62 405504 bytes
+TypeIIRationalCompatibilityOfClassical62.lean:40:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TypeIIRationalCompatibilityOfClassical62.lean:68:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'K124.typeIIRationalCompatibilityOfClassical62' depends on axioms: [propext, Classical.choice, Quot.sound]

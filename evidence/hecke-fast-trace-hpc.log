@@ -1,0 +1,9 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 039320344f13dd56f83d86b8a09b73c772141f2a74ee03d7b50a7cf2e988eced.
+
+rank-v338
+3c659647da62b235f9207ce1b0f04d6c51d48047b76aba2875faaab7d77dc500  UnitaryExactRowFastTrace.lean
+MODULE_OK UnitaryExactRowFastTrace 576192 bytes
+'K124.UnitaryNeighbors.storedQuadraticRowFast_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

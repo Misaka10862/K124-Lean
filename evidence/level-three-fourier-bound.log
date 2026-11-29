@@ -1,0 +1,168 @@
+Linux HPC, 2026-11-27 CST, Lean 4.33.1.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Alpöge sources at 7cbf7a0c32fca1badf05931879a37c3f8a2b03b4 with the recorded patch.
+Success markers, nonempty module objects and source SHA-256 verified in the isolated project.
+
+'K124.qExpansionOrderEqAnalyticOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.qExpansionOrderOfNatPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK QExpansionPeriodOrder
+2577f75b7a0fc35e7c78402e51d0dd85f564a50da3297474efe579a31f09367f  QExpansionPeriodOrder.lean
+OLEAN_PRESENT QExpansionPeriodOrder
+'K124.levelThreeCuspNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.qExpansionThreeOfCuspNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeCuspNorm
+6c76d4ca89744d57800459f550e0ea45aa78972bb4974448a3fcd23873c456b7  LevelThreeCuspNorm.lean
+OLEAN_PRESENT LevelThreeCuspNorm
+'K124.levelThreeCuspEqZeroOfVanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeWeight125Determined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeWeight63Determined' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeCuspBound
+71f381bc9f115d99ad46b7a1b77d3f69ee3938143dc80fec3fa7ef28d1f5236f  LevelThreeCuspBound.lean
+OLEAN_PRESENT LevelThreeCuspBound
+'K124.eisenstein125FourierSpanOfRealizedTable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ K124.Eisenstein125Fourier.below._native.native_decide.ax_1_1†,
+ K124.Eisenstein125Fourier.diag._native.native_decide.ax_1_1†]
+'K124.eisenstein63FourierSpanOfRealizedTable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ K124.Eisenstein63Fourier.below._native.native_decide.ax_1_1†,
+ K124.Eisenstein63Fourier.diag._native.native_decide.ax_1_1†]
+'K124.levelThreeCuspSpanOfOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeNewformFourierSpanOfSpanningForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeFourierSpan
+9a7806271dbf380eb1e3b252b7b6abdc23e241a9fd761597411c57369d872b28  LevelThreeFourierSpan.lean
+OLEAN_PRESENT LevelThreeFourierSpan
+'K124.levelThreeGenerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeGenerators
+73beb037e658c686584ba11e2764df9bb56bc09fbf50f14286c1e6648e83345e  LevelThreeGenerators.lean
+OLEAN_PRESENT LevelThreeGenerators
+'K124.etaIntegralShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaLowerMultiplierSquared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaLowerParabolicTransform' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK EtaParabolicTransformation
+094e715defbc4cd712eae015026a984f41b781cbcc4e3bddf0b27b75bf78a4db  EtaParabolicTransformation.lean
+OLEAN_PRESENT EtaParabolicTransformation
+'K124.levelThreeEta0Translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta1Translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta0Lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta1Lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeEtaTransform
+f8a9ee3290c0f6a2aae8ad4e4c2a30ea881961564ffc743fcf8d8ccaa910ba2c  LevelThreeEtaTransform.lean
+OLEAN_PRESENT LevelThreeEtaTransform
+'K124.levelThreeEta0HasChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta1HasChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta0Holo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta1Holo' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeEtaModularity
+b3ebb6d76498b8e13b0ed4fada2ada00daf3d55d6cf1120a2c6458f4426d677c  LevelThreeEtaModularity.lean
+OLEAN_PRESENT LevelThreeEtaModularity
+'K124.levelThreeEta0AtQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta1AtQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta0AtInfty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta1AtInfty' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeEtaExpansion
+6654362a45b602745ca990c419c2969facadddebfbfed02143716ae37fbb4e0d  LevelThreeEtaExpansion.lean
+OLEAN_PRESENT LevelThreeEtaExpansion
+'K124.levelThreeEta0SlashS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta1SlashS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta0ZeroAtCuspZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta1BoundedAtCuspZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeEtaAtZero
+139a8974b8ef95b00b7efb5b9873e19c1fea46a8954a68ef0d51b3425ab9b2bb  LevelThreeEtaAtZero.lean
+OLEAN_PRESENT LevelThreeEtaAtZero
+'K124.levelThreeModularOfTwoCusps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeCuspOfTwoCusps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEtaSixCusp' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeCuspConstruction
+c02519f6ef9ab7b417d27e2dcbf8f96eac0a85ea37537ca58c75ad5a61a632f4  LevelThreeCuspConstruction.lean
+OLEAN_PRESENT LevelThreeCuspConstruction
+'K124.qExpansionCoeffOfAnalyticProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta0Order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta1Order' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeEtaLeadingCoefficients
+b279d837c17504fe1262a18c61bf5f3bf9603ca138346924b0f744f4306f5a79  LevelThreeEtaLeadingCoefficients.lean
+OLEAN_PRESENT LevelThreeEtaLeadingCoefficients
+'K124.levelThreeWeight63EtaFormsHasChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeWeight63EtaFormsOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeEtaCuspMonomials
+0cde6aa11fec4eb69eaf1086623afced6a4e5ba4b3445cce647a20fccb04a461  LevelThreeEtaCuspMonomials.lean
+OLEAN_PRESENT LevelThreeEtaCuspMonomials
+'K124.levelThreeEtaFormsSpanWeight63' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeEtaBasis63
+01f3a3c6d8514d5698b5422635146da6f403849a24e0244c0ba6675d3d61c6cb  LevelThreeEtaBasis63.lean
+OLEAN_PRESENT LevelThreeEtaBasis63
+'K124.etaEulerBodyTaylorOfFiniteProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK EtaEulerProductCoefficients
+6698c25e879ba64a127da0d90d02c26320e2bfccbb17f08cce27949ba79e6bea  EtaEulerProductCoefficients.lean
+OLEAN_PRESENT EtaEulerProductCoefficients
+'K124.etaEulerTaylorCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta0CoefficientIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEta1CoefficientIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK EtaQuotientCoefficientIdentities
+fbcc21be061c5fa7a1da44bbd5ce6b8ae1ab6400b28a1a336aa5c79d44eeb2f0  EtaQuotientCoefficientIdentities.lean
+OLEAN_PRESENT EtaQuotientCoefficientIdentities
+'K124.levelThreeEisensteinTwoInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEisensteinTwoSlashS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEisensteinTwoModular' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeEisensteinWeightTwo
+fb66e987aa0e5b8f65011f4db1537c8780d031d4966fe0fd5225c85718cedadd  LevelThreeEisensteinWeightTwo.lean
+OLEAN_PRESENT LevelThreeEisensteinWeightTwo
+'K124.qExpansionLevelThreeEisensteinTwoCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEisensteinTwoOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeEisensteinCoefficients
+6e669700b29070a49a8770d1112f9f3d805483a82440388d3376e9309bef8196  LevelThreeEisensteinCoefficients.lean
+OLEAN_PRESENT LevelThreeEisensteinCoefficients
+'K124.qExpansionLevelThreeWeight125EtaForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelThreeEtaFormsSpanWeight125' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK LevelThreeEtaBasis125
+7399b2dff6105a45f6b8df4dc8eb3f01b80440684cb77e95a41535b21151a299  LevelThreeEtaBasis125.lean
+OLEAN_PRESENT LevelThreeEtaBasis125
+'K124.seriesProductRepresents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.powerSeriesCoefficientsCancelUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK TruncatedSeriesCertificates
+20ff6f3cec3481ce3a3207ca2d09ab37ce5fa9333ab0add809f3854ff5d136f6  TruncatedSeriesCertificates.lean
+OLEAN_PRESENT TruncatedSeriesCertificates
+'K124.etaEulerArrayRepresents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eta0ArrayRepresents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eta1ArrayRepresents' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK EtaSeriesFiniteCertificates
+3fae78bfb77cc93e29b731e8eab60c18f908465ed83cbfb75d86bc59a47e929a  EtaSeriesFiniteCertificates.lean
+OLEAN_PRESENT EtaSeriesFiniteCertificates
+'K124.levelThreeEta63MatchesFourierTable' depends on axioms: [propext,
+ Classical.choice, Quot.sound, alt63Matches._native.native_decide.ax_1_1,
+ b0Certificate._native.native_decide.ax_1_1, b1Certificate._native.native_decide.ax_1_1]
+'K124.levelThreeEta125MatchesFourierTable' depends on axioms: [propext,
+ Classical.choice, Quot.sound, alt125Matches._native.native_decide.ax_1_1,
+ b0Certificate._native.native_decide.ax_1_1, b1Certificate._native.native_decide.ax_1_1]
+MODULE_OK LevelThreeEtaTableArithmetic
+5c08087c6981fd34cc0e9f626adcf5278e2bad2a9f89fd8b9fb46e32b3aaa4f6  LevelThreeEtaTableArithmetic.lean
+OLEAN_PRESENT LevelThreeEtaTableArithmetic
+'K124.eisenstein63FourierSpanVerified' depends on axioms: [propext,
+ Classical.choice, Quot.sound, K124.alt63Matches._native.native_decide.ax_1_1†,
+ K124.b0Certificate._native.native_decide.ax_1_1†, K124.b1Certificate._native.native_decide.ax_1_1†]
+'K124.eisenstein125FourierSpanVerified' depends on axioms: [propext,
+ Classical.choice, Quot.sound, K124.alt125Matches._native.native_decide.ax_1_1†,
+ K124.b0Certificate._native.native_decide.ax_1_1†, K124.b1Certificate._native.native_decide.ax_1_1†]
+MODULE_OK LevelThreeEtaVerifiedSpan
+95c7eba9185ae5a1332a716c25e7a37a4e90075bd1df0a36e7260bb4f6bad365  LevelThreeEtaVerifiedSpan.lean
+OLEAN_PRESENT LevelThreeEtaVerifiedSpan
+'K124.eisenstein125FourierSpanClosed' depends on axioms: [propext,
+ Classical.choice, Quot.sound, K124.alt125Matches._native.native_decide.ax_1_1†,
+ K124.b0Certificate._native.native_decide.ax_1_1†, K124.b1Certificate._native.native_decide.ax_1_1†]
+'K124.eisensteinTypeIISpectrumAtTwoOfLevelBound62' depends on axioms: [propext,
+ Classical.choice, Quot.sound, K124.alt125Matches._native.native_decide.ax_1_1†,
+ K124.b0Certificate._native.native_decide.ax_1_1†, K124.b1Certificate._native.native_decide.ax_1_1†,
+ K124.Eisenstein125Fourier.below._native.native_decide.ax_1_1†,
+ K124.Eisenstein125Fourier.checkedRowsAt2._native.native_decide.ax_1_1†,
+ K124.Eisenstein125Fourier.diag._native.native_decide.ax_1_1†]
+'K124.eisensteinTypeIISpectrumAtFiveOfLevelBound62' depends on axioms: [propext,
+ Classical.choice, Quot.sound, K124.alt125Matches._native.native_decide.ax_1_1†,
+ K124.b0Certificate._native.native_decide.ax_1_1†, K124.b1Certificate._native.native_decide.ax_1_1†,
+ K124.Eisenstein125Fourier.below._native.native_decide.ax_1_1†,
+ K124.Eisenstein125Fourier.checkedRowsAt5._native.native_decide.ax_1_1†,
+ K124.Eisenstein125Fourier.diag._native.native_decide.ax_1_1†]
+MODULE_OK EisensteinTypeIIVerifiedFourier62
+23ec9b2506c4248fddcd274b7a5f072faf54ef09514e2cca5eb3b9baf6d28267  EisensteinTypeIIVerifiedFourier62.lean
+OLEAN_PRESENT EisensteinTypeIIVerifiedFourier62

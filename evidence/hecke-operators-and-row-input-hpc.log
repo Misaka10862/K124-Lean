@@ -1,0 +1,33 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 0cd23f3ddbaf974f52b974d628f95408eab67dca89cc8849024b67000ac22f25.
+
+rank-v300
+db00dfa0db8e003a3bedac1426c0e14c93cb641b1aa3e2f410244c150fe56a09  UnitaryStoredRowInput.lean
+MODULE_OK UnitaryStoredRowInput 235544 bytes
+'K124.UnitaryNeighbors.rowIndicesCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.storedQuadraticRow_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v301
+58a788a065088b0f80e5f158b9a16fdc46684d182b22b5c516eed16d599ba6da  UnitaryHeckeProbes62.lean
+MODULE_OK UnitaryHeckeProbes62 481712 bytes
+'K124.UnitaryNeighbors.storedRightCosetHecke_scaled_paired_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryNeighbors.Probe2.hecke62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe2.distinctCosets._native.native_decide.ax_1_1,
+ Probe2.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.hecke62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe3.distinctCosets._native.native_decide.ax_1_1,
+ Probe3.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.hecke62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe5.distinctCosets._native.native_decide.ax_1_1,
+ Probe5.unitaryNumerators._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK

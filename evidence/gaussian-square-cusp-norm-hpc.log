@@ -1,0 +1,5 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+MODULE_OK FiniteCuspNorm 286296 bytes
+beff3f9a5454e74f818ca4aae3202b643c9b10c3519736fe6c26b4fb00357e28  FiniteCuspNorm.lean
+'K124.principalLevelTranslate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.existsLevelOneSquareNorm' depends on axioms: [propext, Classical.choice, Quot.sound]

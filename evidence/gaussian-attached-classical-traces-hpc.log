@@ -1,0 +1,24 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+MODULE_OK GaussianClassicalAtThree 679928 bytes
+1a064903cb2383886b69d2070d241b6ad603be9af0a1c2fd3965d8d68bb68162  GaussianClassicalAtThree.lean
+'K124.gaussianTypeIISpectralTraceAtThree62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ K124.GaussianC4Fourier.below._native.native_decide.ax_1_1✝,
+ K124.GaussianC4Fourier.checkedRowsAt3._native.native_decide.ax_1_1✝,
+ K124.GaussianC4Fourier.diag._native.native_decide.ax_1_1✝,
+ K124.GaussianC8Fourier.below._native.native_decide.ax_1_1✝,
+ K124.GaussianC8Fourier.checkedRowsAt3._native.native_decide.ax_1_1✝,
+ K124.GaussianC8Fourier.diag._native.native_decide.ax_1_1✝]
+'K124.gaussianAdjointSpectralTraceOfNewform62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ K124.GaussianJplusFourier.below._native.native_decide.ax_1_1✝,
+ K124.GaussianJplusFourier.checkedRowsAt3._native.native_decide.ax_1_1✝,
+ K124.GaussianJplusFourier.diag._native.native_decide.ax_1_1✝]
+'K124.gaussianAdjointSpectralTraceOfRoots62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ K124.GaussianJplusFourier.below._native.native_decide.ax_1_1✝,
+ K124.GaussianJplusFourier.checkedRowsAt3._native.native_decide.ax_1_1✝,
+ K124.GaussianJplusFourier.diag._native.native_decide.ax_1_1✝]

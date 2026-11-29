@@ -1,0 +1,19 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 429faec33069c6877b3ea6c9d6c328fe8144339aa57fc4e824ebadcfdbe15f5b.
+
+rank-v257
+516bdfff7b55ec9bb692301c04eb1e917d98552e1b8c611fe208f7e36ae2dc8b  RestrictedGaloisEtaleH2Core.lean
+MODULE_OK RestrictedGaloisEtaleH2Core 181520 bytes
+'RestrictedGaloisEtaleH2Core.kill_middle_in_two_steps' depends on axioms: [propext]
+'RestrictedGaloisEtaleH2Core.directLimit_subsingleton_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RestrictedGaloisEtaleH2Core.restriction_injective_of_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v262
+7e111af2a7c583771e2e6ee9ac9977bccfd96bd467fca1e4002f1e2b7eeae44f  WittIntegralCosetCriterion.lean
+MODULE_OK WittIntegralCosetCriterion 420232 bytes
+'WittIntegralCosetCriterion.threeDivisibilities_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

@@ -1,0 +1,28 @@
+{
+  "title": "A Lean Formalization Project for the Vanishing of K₁₂₄(ℤ): Certified Hecke Computations and Partial Formalization",
+  "publication_date": "2026-11-30",
+  "upload_type": "software",
+  "description": "<p>Version 0.1.0. Exact Hecke computations at degree 124 along the Eisenstein–Gaussian route and a partial Lean 4 formalization. Includes Hecke matrices, exact arithmetic certificates, reproduction scripts, a stage manuscript, and verification records. The odd-prime deductions require spectral coverage, and the Quillen-group conclusion requires further mathematical comparisons. Some finite certificates rely on native Lean evaluation.</p>",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "K124 Project"
+    }
+  ],
+  "keywords": [
+    "algebraic K-theory",
+    "Lean 4",
+    "formal verification",
+    "Hecke operators",
+    "exact arithmetic",
+    "Selmer groups"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Misaka10862/K124-Lean/releases/tag/v0.1.0",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Lean 4.33.1, Linux HPC.
+
+rank-v94
+2ea5b44def302102eaf93b5d770aeb9a6bfd57659784f1beedd8e1fab7960ea3  FinitePlaceRationalMatrixApprox.lean
+MODULE_OK FinitePlaceRationalMatrixApprox 256136 bytes
+'K124.finitePlaceRationalBasisInLocalCoset' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+rank-v95
+4436ccd02d71636b523417208d8bea15324787894840d50422570e90b948b12a  AdelicRationalLocalBases.lean
+MODULE_OK AdelicRationalLocalBases 414424 bytes
+'K124.finiteAdeleMatrixEventuallyIntegralUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.finiteAdeleMatrixRationalLocalBases' depends on axioms: [propext, Classical.choice, Quot.sound]

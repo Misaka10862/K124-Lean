@@ -1,0 +1,14 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 5eb0693696e31a08022b979c7492e295d6b7d5bf3a23156678e47cd3ad8bb39a.
+
+rank-v440
+ae979d66df3c74a6e2648641eed9da91931e3cf8a2acd329fb65b844295d5237  EtaleTateStalkAction.lean
+MODULE_OK EtaleTateStalkAction 417976 bytes
+'K124.etaleTatePresheafStalkIso_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+rank-v441
+a81df120f957267c450c32bbc7ed60852602d261412ce98667a483ecf81d5a5a  UnitaryWittNumeratorHeight.lean
+MODULE_OK UnitaryWittNumeratorHeight 716760 bytes
+'K124.UnitaryNeighbors.wittReferenceLineIntegral_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.wittBorelHeight_of_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]

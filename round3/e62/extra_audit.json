@@ -1,0 +1,26 @@
+{
+  "orbit_counts_m61": [
+    17896,
+    486
+  ],
+  "orbit_counts_m60": [
+    16786,
+    476
+  ],
+  "negative_dimension": 550,
+  "right_group_generators_checked": true,
+  "sample_prime": 1000033,
+  "rows_checked_all_columns": {
+    "2": [
+      0,
+      275,
+      549
+    ],
+    "5": [
+      0,
+      275,
+      549
+    ]
+  },
+  "method": "Full-neighbor evaluation in split finite field, no conjugate pairing or GMP evaluator used"
+}

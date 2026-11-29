@@ -1,0 +1,32 @@
+Lean 4.33.1, Linux HPC, rank-v69.
+c94360b13d50ff2563efd7ac043e8983908df9a47f862a02a5b608e4a0a0e489  SingleComplexPlaceLattice.lean
+MODULE_OK SingleComplexPlaceLattice 241360 bytes
+SingleComplexPlaceLattice.lean:38:2: warning: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+SingleComplexPlaceLattice.lean:39:2: warning: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+SingleComplexPlaceLattice.lean:40:2: warning: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'K124.singleComplexPlaceEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.singleComplexPlaceVolumePreserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.complexPlaceIntegerLatticeCovolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianComplexIntegerLatticeCovolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinComplexIntegerLatticeCovolume' depends on axioms: [propext, Classical.choice, Quot.sound]

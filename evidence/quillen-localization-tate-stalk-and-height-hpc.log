@@ -1,0 +1,39 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 ad5c1842343721651d66118538c91c869db596431e5a1bb8f2ad0f3dc4effcf2.
+
+rank-v428
+98ac50832ef5f3981955517e1f7b60b2bd7ac1f62c2ef26de5512d7f90320703  QuillenAwayGraph.lean
+MODULE_OK QuillenAwayGraph 890440 bytes
+'K124.QuillenFreeOver.awayFunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.QuillenFreeOver.awayKMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v428
+0d87396e033d5da25e18812b0889c7b02b6ab98cd820cd41b7e03d3ad391cd1f  QuillenIntegerAwayMap.lean
+MODULE_OK QuillenIntegerAwayMap 406560 bytes
+'K124.integerQuillenFreeFunctor' depends on axioms: [propext, Quot.sound]
+'K124.integerQuillenAwayMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v429
+cc5afd1e9ed82947cde07bf440ef8b4961c94646e8d681666dc5b2d9ec731fbf  QuillenPIDSplitRoofs.lean
+MODULE_OK QuillenPIDSplitRoofs 477632 bytes
+'K124.pidSubmodule_saturated_iff_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.QuillenFreeOver.exists_coordinateObject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.QuillenFreeOver.Roof.exists_splitSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.QuillenFreeOver.Roof.of_splitSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v430
+91ec788f6ff9517be4a88037f8a761b2349fc9005e440aa73a75fe2b71c0cc35  EtaleTateTensorStalk.lean
+MODULE_OK EtaleTateTensorStalk 101392 bytes
+'K124.etaleTatePresheafStalkIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleTateSheafStalkIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v431
+6cbb979b97e8482603fdc02356b76c6f5985c024df9b08c0143e2ed2c7c2f92f  UnitaryWittProbeHeightCases.lean
+MODULE_OK UnitaryWittProbeHeightCases 401552 bytes
+'K124.UnitaryNeighbors.wittProbeHeightCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

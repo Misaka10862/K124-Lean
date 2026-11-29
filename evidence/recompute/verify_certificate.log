@@ -1,0 +1,6 @@
+EXACT RADICAL COVER PASS: G has 2224 digits; all primes >= 2^31 divide H, 223 digits.
+CRT UNIQUENESS: PASS for both 550-dimensional determinants.
+GAUSSIAN UNIT TESTS: all six gcds equal 1.
+COMBINED BEZOUT IDENTITY: PASS.
+FINITE ARITHMETIC COMPLETE; external mathematical comparison is a separately cited input; Lean NOT RUN.
+elapsed 3.2235078047960997

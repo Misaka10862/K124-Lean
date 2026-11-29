@@ -1,0 +1,10 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 cae31cd00e78ab96526bb67497fe2a42cb6354f76326eca3482244db087478b2.
+
+rank-v480
+e3e6cb481c2dec66ba001ae19c24e446119ee4cf36052a3eb268c8d31115bd5f  CyclotomicIntegralAlgebra.lean
+MODULE_OK CyclotomicIntegralAlgebra 80048 bytes
+'K124.integerCyclotomicAlgebraEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.integerCyclotomicAlgebraEquiv_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

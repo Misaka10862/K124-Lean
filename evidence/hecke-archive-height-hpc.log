@@ -1,0 +1,47 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 02d1c0d31ab9412618cdcdfb0fc6e073fdb0f1443e895fdceea5ced740b58dad.
+
+rank-v340
+e18d6dcd737a012847a9af16de4b8ad7b98c922544584d34fcd0a1a62f7b1583  HeckeActionArchivePilot.lean
+MODULE_OK HeckeActionArchivePilot 17368 bytes
+'K124.UnitaryNeighbors.checkedActionArchivePilot_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ checkedActionArchivePilot_two._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.checkedActionArchivePilot_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ checkedActionArchivePilot_three._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.checkedActionArchivePilot_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ checkedActionArchivePilot_five._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v340
+6f0a83f54e15b8e406ecd11405a960582c8b10bcc57fe8da55308d902a051140  HeckeArchivedActionCache.lean
+MODULE_OK HeckeArchivedActionCache 57128 bytes
+'K124.UnitaryNeighbors.matrixOfActionArchive_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.matrixOfActionArchive_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.matrixOfActionArchive_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.checkActionArchiveBlock_entry' depends on axioms: [propext, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v341
+e135acd1d303df41fefd6f6c95efacbda6982f24fb4ad16d3d957533155715db  UnitaryProbeHeightCounts.lean
+MODULE_OK UnitaryProbeHeightCounts 303288 bytes
+'K124.UnitaryNeighbors.Probe2.storedHeightCounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe2.storedHeightCounts._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.storedHeightCounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe3.storedHeightCounts._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.storedHeightCounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe5.storedHeightCounts._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.heightSum_eq_inertPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

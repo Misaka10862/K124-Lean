@@ -1,0 +1,13 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 755d6f4a8999f4ca7e3eed6aa522b68f9120388e5b3036828986d71bab424148.
+
+rank-v204
+f0c03a70d9413e496fd0bc7e82b6503a1744e07a76227607f153755d7e5a02cc  IntegerK124FinitenessReduction.lean
+MODULE_OK IntegerK124FinitenessReduction 59008 bytes
+'K124.integerK124FiniteOfRationalVanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.integerK124TwoNotDvdOfNoTwoTorsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.integerK124SubsingletonOfRationalVanishingAndPrimeExclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

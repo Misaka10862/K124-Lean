@@ -1,0 +1,55 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 5b833132fc8cd8bbeb325759bab631298a77c7aa172fab1d2190aff35707bfeb.
+
+rank-v389
+1d47185e51a8131d6ff2ebf9687f3a0f1603a4046f32527d41a3f7b80b786da6  UnitaryProbeNegativeSpectrum.lean
+MODULE_OK UnitaryProbeNegativeSpectrum 477888 bytes
+'K124.UnitaryNeighbors.Probe2.spectralTrace62_of_negativeEigenvector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ eisensteinOrbits60._native.native_decide.ax_1_1,
+ eisensteinOrbits61._native.native_decide.ax_1_1,
+ EisensteinRecovery.instFactPrimeOfNatNat_eisensteinRecoveryRank._native.native_decide.ax_1,
+ K124.EisensteinRecovery.evaluationFullRankCheck._native.native_decide.ax_1_1✝,
+ Probe2.distinctCosets._native.native_decide.ax_1_1,
+ Probe2.exhaustivePairing._native.native_decide.ax_1_1,
+ Probe2.matchedConjugates._native.native_decide.ax_1_1,
+ Probe2.unitaryNumerators._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.entries._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.points._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.terms._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.spectralTrace62_of_negativeEigenvector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ gaussianOrbits60._native.native_decide.ax_1_1,
+ gaussianOrbits61._native.native_decide.ax_1_1,
+ GaussianPair.instFactPrimeOfNatNat_gaussianStoredEvaluationRank._native.native_decide.ax_1,
+ K124.GaussianPair.evaluationRankCheck._native.native_decide.ax_1_1✝,
+ Probe3.distinctCosets._native.native_decide.ax_1_1,
+ Probe3.exhaustivePairing._native.native_decide.ax_1_1,
+ Probe3.matchedConjugates._native.native_decide.ax_1_1,
+ Probe3.unitaryNumerators._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.entries._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.points._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.terms._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.spectralTrace62_of_negativeEigenvector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ eisensteinOrbits60._native.native_decide.ax_1_1,
+ eisensteinOrbits61._native.native_decide.ax_1_1,
+ EisensteinRecovery.instFactPrimeOfNatNat_eisensteinRecoveryRank._native.native_decide.ax_1,
+ K124.EisensteinRecovery.evaluationFullRankCheck._native.native_decide.ax_1_1✝,
+ Probe5.distinctCosets._native.native_decide.ax_1_1,
+ Probe5.exhaustivePairing._native.native_decide.ax_1_1,
+ Probe5.matchedConjugates._native.native_decide.ax_1_1,
+ Probe5.unitaryNumerators._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.entries._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.points._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.terms._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.mapEisensteinSpectralTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.mapGaussianSpectralTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

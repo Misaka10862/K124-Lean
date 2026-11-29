@@ -1,0 +1,10 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 c6c70c694c2c49ba519b0a018aeab46a8973d68106b449cf59f810aa95893561.
+
+rank-v299
+df9cfda90e05a57ad8fec0d5bea513067ca3488cf692bb4ebdeb91a1ac478372  UnitaryQuadraticSeedEvaluation.lean
+MODULE_OK UnitaryQuadraticSeedEvaluation 202176 bytes
+'K124.UnitaryNeighbors.map_directEval_eq_signedOrbitSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.evaluate_storedSeed_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

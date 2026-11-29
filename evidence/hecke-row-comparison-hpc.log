@@ -1,0 +1,11 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 18e51745dc391f9b8aef80ee0832d985bb22bf7bed167c1d6190f194e9865224.
+
+rank-v321
+8231bc91643914b0da6ecf74a24fab2b4d17aa6b8183340777d028864d77eb60  UnitaryStoredHeckeRowComparison.lean
+MODULE_OK UnitaryStoredHeckeRowComparison 272552 bytes
+'K124.UnitaryNeighbors.storedHeckeEvaluation_eq_archive_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

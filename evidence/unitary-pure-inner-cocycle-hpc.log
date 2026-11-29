@@ -1,0 +1,11 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 aaaaded7625484c1737cd26b450362fb50636516144ea3f4c320c319ce094951.
+
+rank-v393
+6e0a9dc2eeda4d63d90ac335c2c7a6b363d498e2b877fd9ee206dc8e8361d9da  RankThreePureInnerTwist.lean
+MODULE_OK RankThreePureInnerTwist 793544 bytes
+'K124.UnitaryDescent.gramAction_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryDescent.rankThreeWittCocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryDescent.rankThreeWittTwist' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

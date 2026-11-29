@@ -1,0 +1,49 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 0b946858577507b0c78aaf0452c6144df28bb201f54325c40ea8a8822e3b0d59.
+
+rank-v377
+24b40a94aa868116e09a38b0bf4da5f3669cb5861a78714cc04c9d109549e3c1  UnitaryProbeThreeCertifiedAction.lean
+MODULE_OK UnitaryProbeThreeCertifiedAction 49520 bytes
+'K124.UnitaryNeighbors.Probe3.certifiedActionMatrix62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ distinctCosets._native.native_decide.ax_1_1,
+ exhaustivePairing._native.native_decide.ax_1_1,
+ matchedConjugates._native.native_decide.ax_1_1,
+ unitaryNumerators._native.native_decide.ax_1_1,
+ StoredActionRows3.block_00._native.native_decide.ax_1_1,
+ StoredActionRows3.block_01._native.native_decide.ax_1_1,
+ StoredActionRows3.block_02._native.native_decide.ax_1_1,
+ StoredActionRows3.block_03._native.native_decide.ax_1_1,
+ StoredActionRows3.block_04._native.native_decide.ax_1_1,
+ StoredActionRows3.block_05._native.native_decide.ax_1_1,
+ StoredActionRows3.block_06._native.native_decide.ax_1_1,
+ StoredActionRows3.block_07._native.native_decide.ax_1_1,
+ StoredActionRows3.block_08._native.native_decide.ax_1_1,
+ StoredActionRows3.block_09._native.native_decide.ax_1_1,
+ StoredActionRows3.block_10._native.native_decide.ax_1_1,
+ StoredActionRows3.block_11._native.native_decide.ax_1_1,
+ StoredActionRows3.block_12._native.native_decide.ax_1_1,
+ StoredActionRows3.block_13._native.native_decide.ax_1_1,
+ StoredActionRows3.block_14._native.native_decide.ax_1_1,
+ StoredActionRows3.block_15._native.native_decide.ax_1_1,
+ StoredActionRows3.block_16._native.native_decide.ax_1_1,
+ StoredActionRows3.block_17._native.native_decide.ax_1_1,
+ StoredActionRows3.block_18._native.native_decide.ax_1_1,
+ StoredActionRows3.block_19._native.native_decide.ax_1_1,
+ StoredActionRows3.block_20._native.native_decide.ax_1_1,
+ StoredActionRows3.block_21._native.native_decide.ax_1_1,
+ StoredActionRows3.block_22._native.native_decide.ax_1_1,
+ StoredActionRows3.block_23._native.native_decide.ax_1_1,
+ StoredActionRows3.block_24._native.native_decide.ax_1_1,
+ StoredActionRows3.block_25._native.native_decide.ax_1_1,
+ StoredActionRows3.block_26._native.native_decide.ax_1_1,
+ StoredActionRows3.block_27._native.native_decide.ax_1_1,
+ StoredActionRows3.block_28._native.native_decide.ax_1_1,
+ StoredActionRows3.block_29._native.native_decide.ax_1_1,
+ StoredActionRows3.block_30._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.points._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.terms._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK

@@ -1,0 +1,8 @@
+full neighbor group check unitary_setup 2 18
+full neighbor group check unitary_setup 5 630
+independent entire sampled rows match e62 2 [0, 275, 549] all columns 550
+independent entire sampled rows match e62 5 [0, 275, 549] all columns 550
+full neighbor group check gaussian_setup 3 84
+independent entire sampled rows match gaussian62 3 [0, 620, 1239] all columns 1240
+classical saved entries identical to full independent rerun
+ALL EXTRA AUDITS PASSED 1.377685533836484

@@ -1,0 +1,24 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+HPC result directory small-odd-primes-lean.vnchnowm
+MODULE_OK WeightAboveFive62 99808 bytes
+774b11d142b55755b1042ef5e6c91c5069b524f522e6c513073301fc18b6ef89  WeightAboveFive62.lean
+'K124.weightConditionAboveFive62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.residualCharacterNontrivialAboveFive62' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK SmallOddPrimeSplit62 64288 bytes
+cdf5c16ad0b3ecb8235ac249113c350a6e42f97e17ba4d8ed79cc7512f837b18  SmallOddPrimeSplit62.lean
+'K124.smallOddPrimeClassNumberOrUnobstructed62' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK ResidualSelmerAboveFive 330256 bytes
+7ac988bf30a11399050e3935b22a358be3c8c069bbcc16dc19de2c439b59cc15  ResidualSelmerAboveFive.lean
+'K124.notVanishOfResidualAboveFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK ResidualSelmerKernelAboveFive 210856 bytes
+d9ea884d9e52ba6abbe483a572a5172d7d91b22187b13ef0cc68e160e6d7f04d  ResidualSelmerKernelAboveFive.lean
+'K124.notVanishOfCyclotomicKernelCharacterAboveFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK CyclotomicClassCharacterAboveFive 465176 bytes
+9cb16a06d9892d6bd6b1c04f6e641f25cb10efa76c5927de57845c087121aa3a  CyclotomicClassCharacterAboveFive.lean
+'K124.notVanishOfCyclotomicClassCharacterAboveFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK CyclotomicPrimeClassAboveFive 366392 bytes
+83ddb1ef6dd70fa9f3f25e5d43f85683fc010688e594991e2ce79c8738259a8e  CyclotomicPrimeClassAboveFive.lean
+'K124.notVanishOfPrimeClassActionAboveFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK CyclotomicClassEigenvectorAboveFive 224792 bytes
+10dbf62188450821eafec8ee1aa4bdb66fee671608dbd280fe6ca756e2fa772a  CyclotomicClassEigenvectorAboveFive.lean
+'K124.notVanishOfClassEigenvectorAboveFive' depends on axioms: [propext, Classical.choice, Quot.sound]

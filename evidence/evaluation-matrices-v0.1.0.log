@@ -1,0 +1,194 @@
+Release replay on arm64 macOS. Archived C++ evaluators built with Apple Clang and GMP.
+OpenMP threading disabled for this run; each evaluator used one worker.
+Each output SHA-256 matches the archived Linux replay.
+
+exact_evaluate e62 0 E:
+q=0 rows=25/550 seconds=0.0189537
+q=0 rows=50/550 seconds=0.0356798
+q=0 rows=75/550 seconds=0.050646
+q=0 rows=100/550 seconds=0.0678937
+q=0 rows=125/550 seconds=0.0839353
+q=0 rows=150/550 seconds=0.103992
+q=0 rows=175/550 seconds=0.125952
+q=0 rows=200/550 seconds=0.151314
+q=0 rows=225/550 seconds=0.168542
+q=0 rows=250/550 seconds=0.18421
+q=0 rows=275/550 seconds=0.198923
+q=0 rows=300/550 seconds=0.221455
+q=0 rows=325/550 seconds=0.244605
+q=0 rows=350/550 seconds=0.259045
+q=0 rows=375/550 seconds=0.282273
+q=0 rows=400/550 seconds=0.297998
+q=0 rows=425/550 seconds=0.3159
+q=0 rows=450/550 seconds=0.33624
+q=0 rows=475/550 seconds=0.352063
+q=0 rows=500/550 seconds=0.367501
+q=0 rows=525/550 seconds=0.382003
+q=0 rows=550/550 seconds=0.396987
+COMPLETE q=0 dimension=550 elapsed=0.496086
+
+exact_evaluate e62 2 B2:
+q=2 rows=25/550 seconds=0.258541
+q=2 rows=50/550 seconds=0.491382
+q=2 rows=75/550 seconds=0.704752
+q=2 rows=100/550 seconds=0.918908
+q=2 rows=125/550 seconds=1.14621
+q=2 rows=150/550 seconds=1.36665
+q=2 rows=175/550 seconds=1.58289
+q=2 rows=200/550 seconds=1.78782
+q=2 rows=225/550 seconds=1.9975
+q=2 rows=250/550 seconds=2.22041
+q=2 rows=275/550 seconds=2.43348
+q=2 rows=300/550 seconds=2.64876
+q=2 rows=325/550 seconds=2.85914
+q=2 rows=350/550 seconds=3.0721
+q=2 rows=375/550 seconds=3.28612
+q=2 rows=400/550 seconds=3.50391
+q=2 rows=425/550 seconds=3.71835
+q=2 rows=450/550 seconds=3.93474
+q=2 rows=475/550 seconds=4.1519
+q=2 rows=500/550 seconds=4.36727
+q=2 rows=525/550 seconds=4.58126
+q=2 rows=550/550 seconds=4.80157
+COMPLETE q=2 dimension=550 elapsed=4.91841
+
+exact_evaluate e62 5 B5:
+q=5 rows=25/550 seconds=7.68882
+q=5 rows=50/550 seconds=15.2751
+q=5 rows=75/550 seconds=22.9152
+q=5 rows=100/550 seconds=30.6259
+q=5 rows=125/550 seconds=38.4974
+q=5 rows=150/550 seconds=46.5077
+q=5 rows=175/550 seconds=54.6048
+q=5 rows=200/550 seconds=62.8525
+q=5 rows=225/550 seconds=70.6964
+q=5 rows=250/550 seconds=78.8107
+q=5 rows=275/550 seconds=86.7147
+q=5 rows=300/550 seconds=94.6782
+q=5 rows=325/550 seconds=102.602
+q=5 rows=350/550 seconds=110.479
+q=5 rows=375/550 seconds=118.398
+q=5 rows=400/550 seconds=126.355
+q=5 rows=425/550 seconds=134.395
+q=5 rows=450/550 seconds=142.337
+q=5 rows=475/550 seconds=150.347
+q=5 rows=500/550 seconds=158.328
+q=5 rows=525/550 seconds=166.401
+q=5 rows=550/550 seconds=174.45
+COMPLETE q=5 dimension=550 elapsed=174.595
+
+gaussian_evaluate gaussian62 0 E:
+q=0 rows=25/1240 seconds=0.0188128
+q=0 rows=50/1240 seconds=0.036634
+q=0 rows=75/1240 seconds=0.0568718
+q=0 rows=100/1240 seconds=0.080108
+q=0 rows=125/1240 seconds=0.105746
+q=0 rows=150/1240 seconds=0.133385
+q=0 rows=175/1240 seconds=0.171779
+q=0 rows=200/1240 seconds=0.189694
+q=0 rows=225/1240 seconds=0.207253
+q=0 rows=250/1240 seconds=0.229884
+q=0 rows=275/1240 seconds=0.24958
+q=0 rows=300/1240 seconds=0.269824
+q=0 rows=325/1240 seconds=0.289988
+q=0 rows=350/1240 seconds=0.308885
+q=0 rows=375/1240 seconds=0.329747
+q=0 rows=400/1240 seconds=0.348228
+q=0 rows=425/1240 seconds=0.371228
+q=0 rows=450/1240 seconds=0.389053
+q=0 rows=475/1240 seconds=0.409487
+q=0 rows=500/1240 seconds=0.427917
+q=0 rows=525/1240 seconds=0.447742
+q=0 rows=550/1240 seconds=0.467598
+q=0 rows=575/1240 seconds=0.486292
+q=0 rows=600/1240 seconds=0.504472
+q=0 rows=625/1240 seconds=0.522925
+q=0 rows=650/1240 seconds=0.540749
+q=0 rows=675/1240 seconds=0.559001
+q=0 rows=700/1240 seconds=0.576671
+q=0 rows=725/1240 seconds=0.594729
+q=0 rows=750/1240 seconds=0.613265
+q=0 rows=775/1240 seconds=0.632383
+q=0 rows=800/1240 seconds=0.651348
+q=0 rows=825/1240 seconds=0.669677
+q=0 rows=850/1240 seconds=0.689946
+q=0 rows=875/1240 seconds=0.708338
+q=0 rows=900/1240 seconds=0.727561
+q=0 rows=925/1240 seconds=0.746706
+q=0 rows=950/1240 seconds=0.765717
+q=0 rows=975/1240 seconds=0.785267
+q=0 rows=1000/1240 seconds=0.804609
+q=0 rows=1025/1240 seconds=0.823394
+q=0 rows=1050/1240 seconds=0.842518
+q=0 rows=1075/1240 seconds=0.866192
+q=0 rows=1100/1240 seconds=0.887764
+q=0 rows=1125/1240 seconds=0.907848
+q=0 rows=1150/1240 seconds=0.927176
+q=0 rows=1175/1240 seconds=0.946761
+q=0 rows=1200/1240 seconds=0.965908
+q=0 rows=1225/1240 seconds=0.985373
+q=0 rows=1240/1240 seconds=0.997488
+COMPLETE q=0 dimension=1240 elapsed=1.5043
+
+gaussian_evaluate gaussian62 3 B3:
+q=3 rows=25/1240 seconds=1.22963
+q=3 rows=50/1240 seconds=2.38097
+q=3 rows=75/1240 seconds=3.53413
+q=3 rows=100/1240 seconds=4.70518
+q=3 rows=125/1240 seconds=5.87427
+q=3 rows=150/1240 seconds=7.04883
+q=3 rows=175/1240 seconds=8.22698
+q=3 rows=200/1240 seconds=9.41406
+q=3 rows=225/1240 seconds=10.6188
+q=3 rows=250/1240 seconds=11.8349
+q=3 rows=275/1240 seconds=13.0584
+q=3 rows=300/1240 seconds=14.2576
+q=3 rows=325/1240 seconds=15.4674
+q=3 rows=350/1240 seconds=16.6926
+q=3 rows=375/1240 seconds=17.9305
+q=3 rows=400/1240 seconds=19.1523
+q=3 rows=425/1240 seconds=20.3823
+q=3 rows=450/1240 seconds=21.6137
+q=3 rows=475/1240 seconds=22.8446
+q=3 rows=500/1240 seconds=24.0793
+q=3 rows=525/1240 seconds=25.3266
+q=3 rows=550/1240 seconds=26.5696
+q=3 rows=575/1240 seconds=27.8107
+q=3 rows=600/1240 seconds=29.0593
+q=3 rows=625/1240 seconds=30.303
+q=3 rows=650/1240 seconds=31.5476
+q=3 rows=675/1240 seconds=32.8165
+q=3 rows=700/1240 seconds=34.082
+q=3 rows=725/1240 seconds=35.3423
+q=3 rows=750/1240 seconds=36.6042
+q=3 rows=775/1240 seconds=37.8751
+q=3 rows=800/1240 seconds=39.1389
+q=3 rows=825/1240 seconds=40.4271
+q=3 rows=850/1240 seconds=41.7076
+q=3 rows=875/1240 seconds=42.9928
+q=3 rows=900/1240 seconds=44.2927
+q=3 rows=925/1240 seconds=45.5931
+q=3 rows=950/1240 seconds=46.888
+q=3 rows=975/1240 seconds=48.2019
+q=3 rows=1000/1240 seconds=49.5106
+q=3 rows=1025/1240 seconds=50.8195
+q=3 rows=1050/1240 seconds=52.1272
+q=3 rows=1075/1240 seconds=53.4449
+q=3 rows=1100/1240 seconds=54.7531
+q=3 rows=1125/1240 seconds=56.0844
+q=3 rows=1150/1240 seconds=57.4014
+q=3 rows=1175/1240 seconds=58.7271
+q=3 rows=1200/1240 seconds=60.0504
+q=3 rows=1225/1240 seconds=61.3876
+q=3 rows=1240/1240 seconds=62.2176
+COMPLETE q=3 dimension=1240 elapsed=62.9163
+
+d2f85e79a4bcf0d0def5393839b4a440bde773c9947f76f836642dfaa1b4eea3  round3/e62/E.txt
+
+5cab226e4f67c9dacfd0d25894458b6ec4bfc294fc4401c6151a42af69206c49  round3/e62/B2.txt
+
+ebaf11e8f5cf627c382588f3ecfbf118f166e5d21b1f9d42859003725e89eeb7  round3/e62/B5.txt
+
+8ec34bd1ee935e71e25c168a0336dc5bccff65feabf4576a9438c2d610d32bb1  round3/gaussian62/E.txt
+
+689e3f227a9e599593da087d8525ef870e894e2f7fa3d7be8c2fe088f33adf28  round3/gaussian62/B3.txt

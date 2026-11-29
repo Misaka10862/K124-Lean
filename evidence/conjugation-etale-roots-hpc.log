@@ -1,0 +1,36 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 837d7978ade9d79975acb0b49d48c9da3cf071e4b414de9af31da50fadbd5af9.
+
+rank-v333
+120d004283cbd24ff04137e1819a9b293af8e95d8ebda39b0622e910a0897941  UnitaryHeckeConjugation.lean
+MODULE_OK UnitaryHeckeConjugation 982656 bytes
+'K124.UnitaryNeighbors.storedRightCosetHecke_commutes_conjugation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryNeighbors.storedRightCosetHecke_negativeEigenvector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v335
+02fd1a48919c8c3f10a32a3085f778e3380a5d2054f487e25eaaa146124fc15b  EtaleRootsAbelian.lean
+MODULE_OK EtaleRootsAbelian 112376 bytes
+'K124.etaleAbelianRootsSheaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleFirstTateIsoRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v335
+34473eda818eeba2250180314a1d9d83e6e6b2367a570aee74ca266f8f0066e9  EtaleRootsRepresentable.lean
+MODULE_OK EtaleRootsRepresentable 273944 bytes
+'K124.integralRootHomEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.integralRootsYonedaIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleRootsPresheaf_isSheaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v336
+2bbbe85028c5bae9617d60f6f1fdefc7f9052887205d17701eb22d72d5000266  EtaleRootGeometricFiber.lean
+MODULE_OK EtaleRootGeometricFiber 373816 bytes
+'K124.affineRootAlgHomEquiv_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.affineRootGeometricFiberEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

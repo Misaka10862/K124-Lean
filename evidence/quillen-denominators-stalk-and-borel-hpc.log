@@ -1,0 +1,33 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 8528c3b64627213fbfb4e158ea0ff2d5a3610a4b272295f3f8c11c579f96f8e8.
+
+rank-v418
+886f2afacbd222c1743b977d15aa40eb01b77cfb01c7b0d628ef5bfea4ceff06  QuillenFreeOver.lean
+MODULE_OK QuillenFreeOver 472488 bytes
+'K124.QuillenFreeOver.instCategory' depends on axioms: [propext, Quot.sound]
+'K124.QuillenFreeOver.mem_id_graph' depends on axioms: [propext, Quot.sound]
+'K124.QuillenFreeOver.mem_comp_graph' depends on axioms: [propext, Quot.sound]
+'K124.FreeQuillenK' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v419
+5ca5f04549d115d10bd96ca029edff9385e7390b3e892a10b80709bfa93e223b  QuillenAwayDenominators.lean
+MODULE_OK QuillenAwayDenominators 76792 bytes
+'K124.awayCommonDenominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.awayCommonDenominatorPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v420
+b16f28fe497641a6aa6b9363f36b477c3f93d76f8a00f3dc6bad9d7f2b131e44  EtaleRootsStalkAction.lean
+MODULE_OK EtaleRootsStalkAction 188616 bytes
+'K124.affineRootsStalkAction_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.affineRootsStalkAction_in_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v421
+03c9866b7c5eacafb17f5e3d40d54c1ecc516e4f89e2dbdbe96db38ba05dde05  UnitaryProbeBorelHeight.lean
+MODULE_OK UnitaryProbeBorelHeight 481248 bytes
+'K124.UnitaryNeighbors.integral_mulVec_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.wittBorelValuationThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

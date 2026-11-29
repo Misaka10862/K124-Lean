@@ -1,0 +1,40 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 5b833132fc8cd8bbeb325759bab631298a77c7aa172fab1d2190aff35707bfeb.
+
+rank-v378
+31495e79aa01089fde031ae0f5a9892c2113d14b521a0ae73828c3cf7ee77054  UnitaryProbeFiveCertifiedAction.lean
+MODULE_OK UnitaryProbeFiveCertifiedAction 47200 bytes
+'K124.UnitaryNeighbors.Probe5.certifiedActionMatrix62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ distinctCosets._native.native_decide.ax_1_1,
+ exhaustivePairing._native.native_decide.ax_1_1,
+ matchedConjugates._native.native_decide.ax_1_1,
+ unitaryNumerators._native.native_decide.ax_1_1,
+ StoredActionRows5.block_00._native.native_decide.ax_1_1,
+ StoredActionRows5.block_01._native.native_decide.ax_1_1,
+ StoredActionRows5.block_02._native.native_decide.ax_1_1,
+ StoredActionRows5.block_03._native.native_decide.ax_1_1,
+ StoredActionRows5.block_04._native.native_decide.ax_1_1,
+ StoredActionRows5.block_05._native.native_decide.ax_1_1,
+ StoredActionRows5.block_06._native.native_decide.ax_1_1,
+ StoredActionRows5.block_07._native.native_decide.ax_1_1,
+ StoredActionRows5.block_08._native.native_decide.ax_1_1,
+ StoredActionRows5.block_09._native.native_decide.ax_1_1,
+ StoredActionRows5.block_10._native.native_decide.ax_1_1,
+ StoredActionRows5.block_11._native.native_decide.ax_1_1,
+ StoredActionRows5.block_12._native.native_decide.ax_1_1,
+ StoredActionRows5.block_13._native.native_decide.ax_1_1,
+ StoredActionRows5.block_14._native.native_decide.ax_1_1,
+ StoredActionRows5.block_15._native.native_decide.ax_1_1,
+ StoredActionRows5.block_16._native.native_decide.ax_1_1,
+ StoredActionRows5.block_17._native.native_decide.ax_1_1,
+ StoredActionRows5.block_18._native.native_decide.ax_1_1,
+ StoredActionRows5.block_19._native.native_decide.ax_1_1,
+ StoredActionRows5.block_20._native.native_decide.ax_1_1,
+ StoredActionRows5.block_21._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.points._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.terms._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK

@@ -1,0 +1,16 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 3f7f04a8409bf09b31a16a200f3b942071e4daba68fed3f17e275b8fda5cffbd.
+
+rank-v386
+95a7c74ebef3424789b60d04cf79662679a020200aff6693b17260127017108e  EtaleAffineRootsStalk.lean
+MODULE_OK EtaleAffineRootsStalk 303248 bytes
+'K124.affineRootsSmallYonedaIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.affineEtaleRootsStalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v387
+d0bdf8a6850268ead5243e9edfe566e0703ccab5c2a31cc832cb8be8d35a9cf9  EtaleRootFiberAutomorphisms.lean
+MODULE_OK EtaleRootFiberAutomorphisms 104552 bytes
+'K124.affineRootFiberAction_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

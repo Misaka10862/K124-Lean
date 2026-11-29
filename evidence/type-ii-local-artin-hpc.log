@@ -1,0 +1,4 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+MODULE_OK TypeIIMixedLocalCharacters 248784 bytes
+ff63cd015e1cedd5a2ed1487d967405b70bb928a9c18f0f88f16dc50cafcff42  TypeIIMixedLocalCharacters.lean
+'K124.mixedWeilCharactersOfLocalArtin' depends on axioms: [propext, Classical.choice, Quot.sound]

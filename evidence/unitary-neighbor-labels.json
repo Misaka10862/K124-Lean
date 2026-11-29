@@ -1,0 +1,67 @@
+[
+  {
+    "probe": 2,
+    "ring": "Eisenstein",
+    "isotropic_lines": 9,
+    "neighbors": 18,
+    "conjugation_orbit_sizes": {
+      "2": 9
+    },
+    "labels_sha256": "310552719c94fcd490cb305c6412b4d649766ead3f12f85bc972376840914301",
+    "reference_line_second_coordinate_mod_q2": [
+      1,
+      2
+    ],
+    "height_counts": {
+      "-1": 1,
+      "0": 1,
+      "1": 16
+    },
+    "setup_json_sha256": "30674b8d3a46c9973a7fd1109eb93db0c5255a58cc363764c135a9dfc14d9d2d",
+    "setup_txt_sha256": "52c95f40c01bd040cc517d7950963f51616210f8e144ec29fc6bc8531619ef84"
+  },
+  {
+    "probe": 5,
+    "ring": "Eisenstein",
+    "isotropic_lines": 126,
+    "neighbors": 630,
+    "conjugation_orbit_sizes": {
+      "1": 6,
+      "2": 312
+    },
+    "labels_sha256": "11fad2d73cce53c7ed953ad515cfc0193d076129b95f3ab79b0eba64f312c6e9",
+    "reference_line_second_coordinate_mod_q2": [
+      0,
+      7
+    ],
+    "height_counts": {
+      "-1": 1,
+      "0": 4,
+      "1": 625
+    },
+    "setup_json_sha256": "30674b8d3a46c9973a7fd1109eb93db0c5255a58cc363764c135a9dfc14d9d2d",
+    "setup_txt_sha256": "52c95f40c01bd040cc517d7950963f51616210f8e144ec29fc6bc8531619ef84"
+  },
+  {
+    "probe": 3,
+    "ring": "Gaussian",
+    "isotropic_lines": 28,
+    "neighbors": 84,
+    "conjugation_orbit_sizes": {
+      "1": 4,
+      "2": 40
+    },
+    "labels_sha256": "defc5d1111563d8e1845e36b9861e503a1b2b8f88a4f7c55a39e01e7106b703b",
+    "reference_line_second_coordinate_mod_q2": [
+      1,
+      4
+    ],
+    "height_counts": {
+      "-1": 1,
+      "0": 2,
+      "1": 81
+    },
+    "setup_json_sha256": "22dec0a0ffd3236d8f3c970b114146de889f79f97207842772fce74f94ac8169",
+    "setup_txt_sha256": "1053f58f3916c2ff301283d5969748452e26ffd53a725ddd19d3f8bd68b7ef1a"
+  }
+]

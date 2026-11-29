@@ -1,0 +1,4 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ResidualCocycleCoboundary62 source SHA-256 1cb71ca81a94801e428841b65448ec859e4e62513c5dac04fa453f951038362a, olean bytes 599312
+'K124.residualCocycleCoboundaryOfKernelInertia62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.residualCocycleCoboundaryOfCyclotomicClassVanishing62' depends on axioms: [propext, Classical.choice, Quot.sound]

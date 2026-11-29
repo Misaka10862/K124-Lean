@@ -1,0 +1,37 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 6dbecba1c318429441f2ae8a4d95ea6aed0751f4bb8a831492a48967cd7a7000.
+
+rank-v448
+1924e05ef556b0a3863966551d2f1b970856c17130a4befcfb4692fee74e6260  RationalEtaleTateAction.lean
+MODULE_OK RationalEtaleTateAction 623280 bytes
+'K124.rationalEtaleRootStalkAction_eq_pointAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rationalEtaleTateCoordinate_restricted_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v449
+03f9a2125f7f3fb144afadb1c8c48105eb615be29d42bbcf65d9896ff47c70ff  EtaleTateSheafStalkAction.lean
+MODULE_OK EtaleTateSheafStalkAction 439448 bytes
+'K124.etaleTateSheafStalkIso_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v450
+c3eaa822fd74c463fd0b0fc43431b22f4ff82039f17d038a05e97cb6894e359b  UnitaryStoredLocalSpherical.lean
+MODULE_OK UnitaryStoredLocalSpherical 1031712 bytes
+'K124.UnitaryNeighbors.storedLocalSphericalFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.Probe2.storedLocalSpherical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe2.storedHeightCounts._native.native_decide.ax_1_1,
+ Probe2.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.storedLocalSpherical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe3.storedHeightCounts._native.native_decide.ax_1_1,
+ Probe3.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.storedLocalSpherical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe5.storedHeightCounts._native.native_decide.ax_1_1,
+ Probe5.unitaryNumerators._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK

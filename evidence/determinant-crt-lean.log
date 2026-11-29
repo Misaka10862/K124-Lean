@@ -1,0 +1,5 @@
+Lean 4.33.1, LZU HPC, eisenstein-unitary-setup-v1.log.
+MODULE_OK DeterminantCRT
+The two generic theorems prove the absolute column-sum determinant bound
+and signed CRT reconstruction from checked matrix residues at distinct primes.
+This proof does not require the spectral operator norm.

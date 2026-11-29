@@ -1,0 +1,14 @@
+Lean 4.33.1, Linux HPC.
+
+rank-v83
+8ebfdf4aae95c188276ed06815d3115246ed2c6d9276a9fc3d129908ae54a488  HermitianUnimodularComplement.lean
+MODULE_OK HermitianUnimodularComplement 290560 bytes
+'K124.positiveEmbeddedIntegerUnitEqOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.positiveIntegralHermitianUnitDetOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.positiveIntegralHermitianComplement' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+rank-v84
+cd2f743c916cf2e289032a7367b1dac1e00f537d8a5b1e51043339814dcbec93  HermitianAdaptedIntegerBasis.lean
+MODULE_OK HermitianAdaptedIntegerBasis 290288 bytes
+'K124.unitLineAdaptedBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.quadraticHermitianAdaptedIntegerBasis' depends on axioms: [propext, Classical.choice, Quot.sound]

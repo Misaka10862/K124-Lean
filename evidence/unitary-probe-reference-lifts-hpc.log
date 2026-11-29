@@ -1,0 +1,11 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 f70671ab9713c9708f07f526bc28c6ecac03de29177904a43c4a49e661fc4c0c.
+
+rank-v406
+fb117eff3018d70c709003d2b467fe0513cc6b87b50c1249717d3bedc10374bc  UnitaryProbeReferenceLifts.lean
+MODULE_OK UnitaryProbeReferenceLifts 813056 bytes
+'K124.UnitaryNeighbors.eisensteinProbe_hasReferenceLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.gaussianProbe_hasReferenceLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.numeratorProbeHeight_in_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

@@ -1,0 +1,10 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+MODULE_OK RankThreeDeterminant62 408408 bytes
+c8fb25784a8d2ac9025fa082b8c11e786da5306b2112d39895e02c854179e82c  RankThreeDeterminant62.lean
+'K124.rankThreeUntwistedDeterminantEqOne62' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK RankThreeProbeConjugation62 174952 bytes
+2018a8f7b7ce4ae4896d31cad1e93216d6e6f37e9b2eb3cfbe2445779e42c810  RankThreeProbeConjugation62.lean
+'K124.gaussianProbeConjugationFixed62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinProbeConjugationFixed62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianRamifiedConjugationFixed62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinRamifiedConjugationFixed62' depends on axioms: [propext, Classical.choice, Quot.sound]

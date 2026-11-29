@@ -1,0 +1,22 @@
+Lean 4.33.1, Linux HPC isolated workspace.
+
+Original snapshot round26, gaussian-v40.
+1b1a47ca307c91d31b4ca5f3c942cf9bd2f669fda70f67c8fd11f79d8bff7b67  EtaCuspTranslation.lean
+MODULE_OK EtaCuspTranslation 265640 bytes
+EtaCuspTranslation.lean:55:4: warning: Unused tactic linter: `change
+  (((T ^ w : SL(2, ℤ)).val 1 0 : ℤ) : ℂ) * (z : ℂ) + (((T ^ w : SL(2, ℤ)).val 1 1 : ℤ) : ℂ) = 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'K124.etaProductParabolicMultiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Original snapshot round26, gaussian-v40.
+d7c172d5acfea6aec596ce66384b5ae6f6a564473d686f0e913958cdba57a9cb  EtaCuspFormOfAtlas.lean
+MODULE_OK EtaCuspFormOfAtlas 303768 bytes
+'K124.etaTranslationPhaseOfRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaCuspFormOfAtlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Original snapshot round26, gaussian-v40.
+703df73733c9f9940d1d7afb93603f632d611066b373e122c68e7d1479b77215  GaussianEtaAtlases.lean
+MODULE_OK GaussianEtaAtlases 187976 bytes
+'K124.gaussianEightEtaAtlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianSixteenEtaAtlas' depends on axioms: [propext, Classical.choice, Quot.sound]

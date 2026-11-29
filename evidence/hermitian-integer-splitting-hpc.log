@@ -1,0 +1,24 @@
+Lean 4.33.1, Linux HPC, rank-v81.
+
+729a446d1de15e48a1b970ed7b508edecd67510a8314eb2110c3c16a532e5927  HermitianIntegerSplitting.lean
+MODULE_OK HermitianIntegerSplitting 199752 bytes
+'K124.quadraticHermitianIntegerSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+c48103c5b197b9d501450e42ae389d6d36b8797be24ce729b8cc1bd9b226d33f  HermitianIntegerUnitVector.lean
+MODULE_OK HermitianIntegerUnitVector 343480 bytes
+HermitianIntegerUnitVector.lean:42:12: warning: `Matrix.toEuclideanLin_apply_piLp_toLp` has been deprecated: Use `Matrix.toLpLin_toLp` instead
+
+Note: The updated constant has a different type:
+  ∀ {m : Type u_1} {n : Type u_2} {R : Type u_4} [inst : Fintype n] [inst_1 : DecidableEq n] [inst_2 : CommRing R]
+    (p q : ENNReal) (A : Matrix m n R) (x : n → R), ((toLpLin p q) A) (toLp p x) = toLp q ((toLin' A) x)
+instead of
+  ∀ {𝕜 : Type u_3} [inst : RCLike 𝕜] {m : Type u_7} {n : Type u_8} [inst_1 : Fintype n] [inst_2 : DecidableEq n]
+    (M : Matrix m n 𝕜) (v : n → 𝕜), (toEuclideanLin M) (toLp 2 v) = toLp 2 (M *ᵥ v)
+'K124.complexHermitianDetOneNormModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.quadraticHermitianIntegerUnitVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+edf1de881a8757ebd0de642c7545b30131d0bd3c22d48a2ca6303916e51b0fb4  QuadraticIntegralHermitianNorm.lean
+MODULE_OK QuadraticIntegralHermitianNorm 304168 bytes
+'K124.complexPlaceIntegerOfReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.complexPlaceHermitianIntegerPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.quadraticIntegralHermitianNorm' depends on axioms: [propext, Classical.choice, Quot.sound]

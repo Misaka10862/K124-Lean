@@ -1,0 +1,12 @@
+Lean 4.33.1 on the LZU HPC instance. Remote log continuation-tmpfs-padic-v2.log.
+MODULE_OK EisensteinRecoveredObstruction
+MODULE_OK EisensteinClassicalTraceObstruction
+
+The axiom audit includes propext, Classical.choice and Quot.sound for each theorem.
+K124.recoveredUnitaryEigenvector: 0 additional native_decide declarations.
+K124.eisensteinUnitaryDvdOfRecoveredSmallTrace: 0 additional native_decide declarations.
+K124.eisensteinProbe2TypeIISmallTraceDvdC2: 2 additional native_decide declarations.
+K124.eisensteinProbe5TypeIISmallTraceDvdC5: 2 additional native_decide declarations.
+K124.eisensteinProbe2AdjointSmallTraceDvdJ2: 4 additional native_decide declarations.
+K124.eisensteinProbe5AdjointSmallTraceDvdJ5: 4 additional native_decide declarations.
+No sorryAx in any of the six audited declarations.

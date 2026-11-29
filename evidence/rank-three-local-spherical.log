@@ -1,0 +1,5 @@
+Lean 4.33.1, Linux HPC isolated workspace, round 32 type-ii-v49.
+f11450fbfdd9852d2895519857536038b22c5a9a9cf76a72fdca0884fe85d423  SphericalOfSeparatedUnramifiedFactors.lean
+MODULE_OK SphericalOfSeparatedUnramifiedFactors 231456 bytes
+'K124.wdUnramifiedOfSeparatedFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.sphericalOfSeparatedUnramifiedFactors' depends on axioms: [propext, Classical.choice, Quot.sound]

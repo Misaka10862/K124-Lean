@@ -1,0 +1,12 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 cb7992f84d1e0a94d5059be505f147995cb3891698532db5b598ce4c443ef3ae.
+
+rank-v319
+75d6cbfd728e7f69593444db2f3b7468d8834add889cb183f6d3a7059d9b7b2b  UnitaryHeckePreservesNegative.lean
+MODULE_OK UnitaryHeckePreservesNegative 663248 bytes
+'K124.UnitaryNeighbors.storedRightCosetHecke_preserves_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryNeighbors.storedRightCosetHeckeNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

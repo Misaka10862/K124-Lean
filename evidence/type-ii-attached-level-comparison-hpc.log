@@ -1,0 +1,39 @@
+Lean 4.33.1, Linux HPC isolated workspace.
+
+Original snapshot round30, type-ii-v42.
+45bc152e8e30b533163295271838c09e739719f393ce192e63a7dbb956f163ae  AttachedNewformLevelOfLocalK1.lean
+MODULE_OK AttachedNewformLevelOfLocalK1 465184 bytes
+'K124.newformLevelDvdOfUntwistedLocalFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Original snapshot round31, type-ii-v47.
+a96d4f5f3745c706baae962e5c0d5c7bf1bafcb2d35a005ec452d293dfa83e4c  TypeIILevelsOfRationalCompatibility.lean
+MODULE_OK TypeIILevelsOfRationalCompatibility 1101360 bytes
+TypeIILevelsOfRationalCompatibility.lean:164:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'K124.eisensteinTypeIILevelBoundOfRationalComparison62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianTypeIIReducedNewformOfRationalComparison62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.typeIIRationalComparisonOfFullLocalGlobal62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinTypeIIAtTwoOfRationalComparison62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ K124.alt125Matches._native.native_decide.ax_1_1✝,
+ K124.b0Certificate._native.native_decide.ax_1_1✝,
+ K124.b1Certificate._native.native_decide.ax_1_1✝,
+ K124.Eisenstein125Fourier.below._native.native_decide.ax_1_1✝,
+ K124.Eisenstein125Fourier.checkedRowsAt2._native.native_decide.ax_1_1✝,
+ K124.Eisenstein125Fourier.diag._native.native_decide.ax_1_1✝]
+'K124.eisensteinTypeIIAtFiveOfRationalComparison62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ K124.alt125Matches._native.native_decide.ax_1_1✝,
+ K124.b0Certificate._native.native_decide.ax_1_1✝,
+ K124.b1Certificate._native.native_decide.ax_1_1✝,
+ K124.Eisenstein125Fourier.below._native.native_decide.ax_1_1✝,
+ K124.Eisenstein125Fourier.checkedRowsAt5._native.native_decide.ax_1_1✝,
+ K124.Eisenstein125Fourier.diag._native.native_decide.ax_1_1✝]

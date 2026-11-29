@@ -1,0 +1,19 @@
+Lean 4.33.1, Linux HPC.
+
+rank-v97
+223ec3777e9678a88318f2b303dc8677add381d2c93e0f4cf0acdfccf6226711  AdelicLocalBasisGlobalLattice.lean
+MODULE_OK AdelicLocalBasisGlobalLattice 254880 bytes
+'K124.finiteAdeleMatrixRationalGlobalLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+rank-v100
+d73acaebb63dfb760c727adeebac8ca5ffd3158aae839fe90544db38c7625999  AdelicGlobalLatticeMembership.lean
+MODULE_OK AdelicGlobalLatticeMembership 396872 bytes
+AdelicGlobalLatticeMembership.lean:71:37: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AdelicGlobalLatticeMembership.lean:71:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'K124.subringIntegralVector_mulVec_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.finiteAdeleGlobalLatticeMembership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.finiteAdeleMatrixIntersectionIsFullLattice' depends on axioms: [propext, Classical.choice, Quot.sound]

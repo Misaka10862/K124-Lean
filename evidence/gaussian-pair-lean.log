@@ -1,0 +1,11 @@
+Lean 4.33.1, LZU HPC, exact reconstructed matrices (replay-comparison.json).
+GAUSSIAN_LU_DATA_OK
+MODULE_OK GaussianPairRows00
+30 additional Gaussian pair row checks passed
+MODULE_OK GaussianPairCertificate
+The aggregate includes every one of the 1240 rows. The result
+K124.GaussianPair.determinantPrimeToCandidateDivisor proves that no prime
+dividing H divides the determinant of the concrete shifted pair.
+The final two axiom reports have 68 native_decide references in total
+(31 row checks, two inverse permutation checks, and one pivot check per
+theorem). They have no sorryAx.

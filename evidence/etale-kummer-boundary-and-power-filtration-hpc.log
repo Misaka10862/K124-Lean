@@ -1,0 +1,21 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 bed24fe5f0ce963cc406625cb12ee98bfb5894771ae70d8da53e2bbb1c7fae95.
+
+rank-v470
+ff23ce21bac35ed41e5f28438e65268945abdc8b4f9ccef2918ca843a4d0b878  EtaleKummerCohomology.lean
+MODULE_OK EtaleKummerCohomology 193432 bytes
+'K124.etaleKummerCohomology_exact_beforeBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleKummerCohomology_exact_afterBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleKummerCohomology_exact_atUnits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleKummerH2OfUnitsPowerInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v475
+3125c25681ffa5e6c6bd93dc7c8c0e726f57d2b4d95cc1052a6f2e20a11b9cb3  QuillenPowerTorsion.lean
+MODULE_OK QuillenPowerTorsion 355664 bytes
+'K124.powerTorsionModules_isSerreClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.localizedPowerModule_subsingleton_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.powerTorsion_filtration_terminates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.powerTorsionLayer_smul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

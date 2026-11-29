@@ -1,0 +1,20 @@
+Lean 4.33.1, Linux HPC isolated workspace, round 32 type-ii-v49.
+8538f3d5c3d0a7485e022dcef1620261db1e1ad2a0be4a6333da692360a5880d  GaussianTypeIIOfRationalComparison.lean
+MODULE_OK GaussianTypeIIOfRationalComparison 45904 bytes
+'K124.gaussianTypeIIAtThreeOfRationalComparison62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ gaussianC4EtaFourierRows._native.native_decide.ax_1_2,
+ gaussianC4EtaFourierRows._native.native_decide.ax_1_3,
+ gaussianC8EtaFourierRows._native.native_decide.ax_1_2,
+ gaussianC8EtaFourierRows._native.native_decide.ax_1_3,
+ gaussianJplusEtaFourierRows._native.native_decide.ax_1_2,
+ gaussianJplusEtaFourierRows._native.native_decide.ax_1_3,
+ K124.GaussianC4Fourier.below._native.native_decide.ax_1_1✝,
+ K124.GaussianC4Fourier.checkedRowsAt3._native.native_decide.ax_1_1✝,
+ K124.GaussianC4Fourier.diag._native.native_decide.ax_1_1✝,
+ K124.GaussianC8Fourier.below._native.native_decide.ax_1_1✝,
+ K124.GaussianC8Fourier.checkedRowsAt3._native.native_decide.ax_1_1✝,
+ K124.GaussianC8Fourier.diag._native.native_decide.ax_1_1✝,
+ K124.GaussianJplusFourier.below._native.native_decide.ax_1_1✝,
+ K124.GaussianJplusFourier.diag._native.native_decide.ax_1_1✝]

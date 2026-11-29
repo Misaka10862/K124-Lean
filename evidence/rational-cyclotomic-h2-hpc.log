@@ -1,0 +1,23 @@
+Lean 4.33.1, Linux HPC isolated workspace, round 32 cohomology-v50.
+c7f942dc0127b48742fd8e344095000bd1b561cc8802e18d64eb0764d2e518dc  RationalCyclotomicCohomologyTwo63.lean
+MODULE_OK RationalCyclotomicCohomologyTwo63 667576 bytes
+RationalCyclotomicCohomologyTwo63.lean:120:8: warning: automatically included section variable(s) unused in theorem `_private.RationalCyclotomicCohomologyTwo63.0.K124.valuation_prime_lt_one_iff`:
+  [Fact (Nat.Prime ℓ)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime ℓ)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RationalCyclotomicCohomologyTwo63.lean:195:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+RationalCyclotomicCohomologyTwo63.lean:203:81: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'K124.rationalCyclotomicH2Twist63SubsingletonOfClassWeightZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+Lean 4.33.1 reran the proof body under the pinned Gaussian patch.
+REPLAY_OK Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.FOneCharU
+'UpperTheory.V.Z.J.oneCharU_of_katoTwoW_rig_admI_automorphy' depends on axioms: [propext, Classical.choice, Quot.sound]
+This is the theorem with the upstream mathematical inputs as hypotheses.

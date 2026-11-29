@@ -1,0 +1,41 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 c626764e7191036f64c70fba1c8aa8f70c9ebbceb66691d50fefbe121bbf5249.
+
+rank-v499
+365ebd5d4abaa42ed19bb4459b94ee631b904dd2d4db6497adc141cd4e643ca8  EtaleKummerPowerAction.lean
+MODULE_OK EtaleKummerPowerAction 162352 bytes
+'K124.etaleUnitsPower_eq_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleUnitsSheafPower_eq_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleUnitsPower_on_cohomology' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v500
+3027335763f67308ce8b43191209dc2ef83e72e5dbcb42051ca05e187667a9da  LocalizedFiniteModuleDescent.lean
+MODULE_OK LocalizedFiniteModuleDescent 199680 bytes
+'K124.exists_finiteModule_localizedInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v502
+d431e1b7c368e6dc5e31dbed2a6d97aefc7c8b8a0a2e7673f594b48b5ef5c5ed  UnitaryPrincipalSeriesHecke.lean
+MODULE_OK UnitaryPrincipalSeriesHecke 760712 bytes
+'K124.UnitaryNeighbors.storedPrincipalSeriesHeckeEigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.Probe2.storedPrincipalSeriesHecke' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe2.distinctCosets._native.native_decide.ax_1_1,
+ Probe2.storedHeightCounts._native.native_decide.ax_1_1,
+ Probe2.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.storedPrincipalSeriesHecke' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe3.distinctCosets._native.native_decide.ax_1_1,
+ Probe3.storedHeightCounts._native.native_decide.ax_1_1,
+ Probe3.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.storedPrincipalSeriesHecke' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe5.distinctCosets._native.native_decide.ax_1_1,
+ Probe5.storedHeightCounts._native.native_decide.ax_1_1,
+ Probe5.unitaryNumerators._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK

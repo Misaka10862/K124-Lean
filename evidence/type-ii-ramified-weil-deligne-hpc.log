@@ -1,0 +1,10 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+MODULE_OK GaussianTypeIINormalizedLevel8 777808 bytes
+8492bf7dcfbb19fc6975de92eda50174bcbb82d76e3eb3a4238c3832dafd6a9b  GaussianTypeIINormalizedLevel8.lean
+'K124.levelEightCyclotomicCharacterSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rankTwoLevelOfFiniteQuadraticTwist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianTypeIIMixedInertiaOfQuadraticTwist' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK TypeIIMixedWeilDeligne 914616 bytes
+20d11d3088ee66c9a91391fec733400532be8ee02f2bdef7f2fe8cba0e6d11f2  TypeIIMixedWeilDeligne.lean
+'K124.rankTwoWeilDeligneSplitsOfMixedInertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rankTwoAwayWeilDeligneOfMixedCyclotomicInertia' depends on axioms: [propext, Classical.choice, Quot.sound]

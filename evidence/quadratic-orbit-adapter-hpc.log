@@ -1,0 +1,15 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 4b672ac5c9235815a89bb3bad9c89bb8d498880e56a3f51eb1efe2109b403165.
+
+rank-v296
+b36c4a81c77d6adad32afd1bca59682f32b71f43104b3ee2e32801cd6b79cd10  QuadraticRowCertificateOrbitAdapter.lean
+MODULE_OK QuadraticRowCertificateOrbitAdapter 433080 bytes
+'QuadraticRowCertificateOrbitAdapter.point_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuadraticRowCertificateOrbitAdapter.orbitValues_of_conjugation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuadraticRowCertificateOrbitAdapter.computeRow_of_conjugation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

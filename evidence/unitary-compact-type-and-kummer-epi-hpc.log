@@ -1,0 +1,27 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 22301350011567397c452b621d8512bc5e58e5870c0b54fb40fbd21581e15cd6.
+
+rank-v456
+ee3574426a2f748f908459c5669d193d08b9f4d8912579015bf7c26bd73d994c  AlgebraicFormsArchimedeanType.lean
+MODULE_OK AlgebraicFormsArchimedeanType 377944 bytes
+'K124.algebraicFormOfArchimedeanFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.algebraicFormOfArchimedeanFamily_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.algebraicFormOfArchimedeanFamily_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v457
+995e9b4b9ee606a2f7245eb4215e720e75b361432b670d9c400b8891232daa58  UnitaryCompactArchimedeanType.lean
+MODULE_OK UnitaryCompactArchimedeanType 307376 bytes
+'K124.UnitaryPolynomial.complexUnitaryEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.compactUnitaryQuotient_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.polynomialLevelOfCompactFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v458
+0a38dd6046a3a6dd92a1d64499a5d578d83fa3175643b8fa5a5b26a11e20c75f  EtaleUnitsKummer.lean
+MODULE_OK EtaleUnitsKummer 475336 bytes
+'K124.commRingUnits' depends on axioms: [propext, Quot.sound]
+'K124.etaleUnitsPower_locallySurjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleUnitsSheafPower_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

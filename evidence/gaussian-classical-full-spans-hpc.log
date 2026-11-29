@@ -1,0 +1,48 @@
+Lean 4.33.1, Linux HPC isolated workspace, round 29 gaussian-v42.
+
+39d337659559466aece65b8c68b0ba2f5b2a1b63dd0dd239406331e60cd59a07  GaussianEtaFourierRows.lean
+MODULE_OK GaussianEtaFourierRows 582616 bytes
+GaussianEtaFourierRows.lean:37:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'K124.gaussianC4EtaFourierRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ gaussianC4EtaFourierRows._native.native_decide.ax_1_2,
+ gaussianC4EtaFourierRows._native.native_decide.ax_1_3]
+GaussianEtaFourierRows.lean:58:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'K124.gaussianC8EtaFourierRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ gaussianC8EtaFourierRows._native.native_decide.ax_1_2,
+ gaussianC8EtaFourierRows._native.native_decide.ax_1_3]
+GaussianEtaFourierRows.lean:79:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'K124.gaussianJplusEtaFourierRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ gaussianJplusEtaFourierRows._native.native_decide.ax_1_2,
+ gaussianJplusEtaFourierRows._native.native_decide.ax_1_3]
+
+dfeb0fe542cf3de8b9f9d09f827e62870d243dbbb9de2cf58f7884931b3adc3e  GaussianClassicalFourierSpans.lean
+MODULE_OK GaussianClassicalFourierSpans 232776 bytes
+'K124.gaussianClassicalFourierSpans62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ gaussianC4EtaFourierRows._native.native_decide.ax_1_2,
+ gaussianC4EtaFourierRows._native.native_decide.ax_1_3,
+ gaussianC8EtaFourierRows._native.native_decide.ax_1_2,
+ gaussianC8EtaFourierRows._native.native_decide.ax_1_3,
+ gaussianJplusEtaFourierRows._native.native_decide.ax_1_2,
+ gaussianJplusEtaFourierRows._native.native_decide.ax_1_3,
+ K124.GaussianC4Fourier.below._native.native_decide.ax_1_1✝,
+ K124.GaussianC4Fourier.diag._native.native_decide.ax_1_1✝,
+ K124.GaussianC8Fourier.below._native.native_decide.ax_1_1✝,
+ K124.GaussianC8Fourier.diag._native.native_decide.ax_1_1✝,
+ K124.GaussianJplusFourier.below._native.native_decide.ax_1_1✝,
+ K124.GaussianJplusFourier.diag._native.native_decide.ax_1_1✝]
+
+GAUSSIAN_CLASSICAL_REPLAY_OK

@@ -1,0 +1,20 @@
+prime 1=8388593 changed entries=454567 elapsed=0.355213
+prime 2=8388587 changed entries=454567 elapsed=0.686422
+prime 3=8388581 changed entries=454566 elapsed=1.06346
+prime 4=8388571 changed entries=454501 elapsed=1.39099
+prime 5=8388547 changed entries=451532 elapsed=1.68461
+prime 6=8388539 changed entries=423016 elapsed=1.9998
+prime 7=8388473 changed entries=344931 elapsed=2.40287
+prime 8=8388461 changed entries=306788 elapsed=2.67774
+prime 9=8388451 changed entries=302625 elapsed=2.94971
+prime 10=8388449 changed entries=302423 elapsed=3.21625
+prime 11=8388439 changed entries=300792 elapsed=3.43171
+prime 12=8388427 changed entries=287328 elapsed=3.64725
+prime 13=8388421 changed entries=232746 elapsed=3.90894
+prime 14=8388409 changed entries=116073 elapsed=4.17321
+prime 15=8388377 changed entries=23525 elapsed=4.42276
+prime 16=8388371 changed entries=2588 elapsed=4.7212
+prime 17=8388319 changed entries=133 elapsed=5.03452
+prime 18=8388301 changed entries=0 elapsed=5.36902
+Performing exact integer E*C=2*B checks
+EXACT VERIFICATION PASS: both operators, denominator 2, elapsed=11.5334

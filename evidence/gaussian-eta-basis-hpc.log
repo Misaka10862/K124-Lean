@@ -1,0 +1,15 @@
+Lean 4.33.1, Linux HPC isolated workspace, round 28 gaussian-v42.
+eeb8700bbd15b20edd2314b54d55af76d15b3eb191510cd750dabbf813a2d737  GaussianEtaBasisForms.lean
+MODULE_OK GaussianEtaBasisForms 1190368 bytes
+GaussianEtaBasisForms.lean:103:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GaussianEtaBasisForms.lean:129:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GaussianEtaBasisForms.lean:158:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'K124.gaussianC4EtaForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianC8EtaForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianJplusEtaForm' depends on axioms: [propext, Classical.choice, Quot.sound]

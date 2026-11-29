@@ -1,0 +1,36 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 3bfb167bbeca2437106912622bf0b028cea8a39c08e2f5b451a2401a9f72b2d0.
+
+rank-v484
+c1f5bf80f6e4597e68bc47b842859916a08d64abc05daa751f102b0d39d01cc8  CyclotomicEtaleCover.lean
+MODULE_OK CyclotomicEtaleCover 328152 bytes
+'K124.primeCyclotomicAlgebra_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.primeCyclotomicSpec_finite_etale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.primeCyclotomicSpec_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.primeCyclotomicRoot_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.primeCyclotomicRoot_sub_one_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v487
+c0d1aa5b0e28caa64887efcb373b932f76074f23cc811776c5d15c2f8fef7a01  UnitaryFiniteConjugation.lean
+MODULE_OK UnitaryFiniteConjugation 786624 bytes
+'K124.UnitaryPolynomial.conjugateFiniteUnitary_finPtHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.conjugateFiniteUnitary_mem_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.polynomialLevelConjugation_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.polynomialLevelConjugation_ne_of_eigenvalues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v488
+50a0e12e95882ef1e8b006bc7e9fbe65aeaa1e12b82f950a80feb138e59284d3  UnitaryNormalizedPrincipalSeries.lean
+MODULE_OK UnitaryNormalizedPrincipalSeries 319464 bytes
+'K124.UnitaryNeighbors.normalizedFirstDiagonalCharacter_unramified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryNeighbors.normalizedFirstDiagonalCharacter_borel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryNeighbors.normalizedPrincipalSeries_spherical' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

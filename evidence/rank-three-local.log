@@ -1,0 +1,5 @@
+Lean 4.33.1 on the LZU HPC instance.
+MODULE_OK RankThreeProbeLocal
+'K124.levelTwoUnramifiedAway' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.admissibleRankThreeTwistedLevel62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rankThreeGeometricTraceOfFrobEig' depends on axioms: [propext, Classical.choice, Quot.sound]

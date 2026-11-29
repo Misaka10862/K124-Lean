@@ -1,0 +1,42 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 dbec776049d60c5c5c8af720d2f7f858f3ca5e4a9bc8532bb2a26c2e5bada03d.
+
+rank-v239
+2b65d0bf2ff902ce3ba78ade1017c7885a2f6efdcc88dd49188f6fd66a36a001  UnitaryProbeDoubleCosets.lean
+MODULE_OK UnitaryProbeDoubleCosets 845888 bytes
+'K124.UnitaryNeighbors.standardCompletionLevel3_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.mem_standardNeighborDoubleCoset3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.rationalUnitaryAtProbe_matches_finiteAdeles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryNeighbors.inverseRepresentative_mem_probeLocalDoubleCoset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryNeighbors.Probe2.storedNeighbor_mem_localDoubleCoset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe2.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.storedNeighbor_mem_localDoubleCoset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe3.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.storedNeighbor_mem_localDoubleCoset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe5.unitaryNumerators._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v240
+e4b0432faab912d275452dc7bba9cfe51e63390224b03770ca9fda711448b93f  AdicCompletionResidueComparison.lean
+MODULE_OK AdicCompletionResidueComparison 623752 bytes
+'AdicCompletionResidueComparison.ker_globalResidueMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdicCompletionResidueComparison.globalResidueMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdicCompletionResidueComparison.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdicCompletionResidueComparison.comparison_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdicCompletionResidueComparison.comparison_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdicCompletionResidueComparison.mapEquiv_eq_pow_of_representatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AdicCompletionResidueComparison.quadratic_zmod_aut_eq_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

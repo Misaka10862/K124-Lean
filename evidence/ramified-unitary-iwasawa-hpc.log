@@ -1,0 +1,13 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 dbec776049d60c5c5c8af720d2f7f858f3ca5e4a9bc8532bb2a26c2e5bada03d.
+
+rank-v239
+324ae61d3b9945b1eb24fbb01e215e0eda30cca5fe978cca6a1cf272c3180acb  RankThreeRamifiedFullLatticeIwasawa.lean
+MODULE_OK RankThreeRamifiedFullLatticeIwasawa 870488 bytes
+'K124.unitaryIwasawaWithFullIntegralGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.standardUnitaryIwasawaOfIntegralAntidiagonalBasis3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.standardUnitaryWittEquiv3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.standardUnitaryWittEquiv3_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.standardUnitaryWittEquiv3_symm_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

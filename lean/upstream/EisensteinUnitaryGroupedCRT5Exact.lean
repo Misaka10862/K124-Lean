@@ -1,0 +1,6925 @@
+import EisensteinUnitaryGroupedCRT5
+import EisensteinUnitaryFastCRT5Batch000
+import EisensteinUnitaryFastCRT5Batch001
+import EisensteinUnitaryFastCRT5Batch002
+import EisensteinUnitaryFastCRT5Batch003
+import EisensteinUnitaryFastCRT5Batch004
+import EisensteinUnitaryFastCRT5Batch005
+import EisensteinUnitaryFastCRT5Batch006
+import EisensteinUnitaryFastCRT5Batch007
+import EisensteinUnitaryFastCRT5Batch008
+import EisensteinUnitaryFastCRT5Batch009
+import EisensteinUnitaryFastCRT5Batch010
+import EisensteinUnitaryFastCRT5Batch011
+import EisensteinUnitaryFastCRT5Batch012
+import EisensteinUnitaryFastCRT5Batch013
+import EisensteinUnitaryFastCRT5Batch014
+import EisensteinUnitaryFastCRT5Batch015
+import EisensteinUnitaryFastCRT5Batch016
+import EisensteinUnitaryFastCRT5Batch017
+import EisensteinUnitaryFastCRT5Batch018
+import EisensteinUnitaryFastCRT5Batch019
+import EisensteinUnitaryFastCRT5Batch020
+import EisensteinUnitaryFastCRT5Batch021
+import EisensteinUnitaryFastCRT5Batch022
+import EisensteinUnitaryFastCRT5Batch023
+import EisensteinUnitaryFastCRT5Batch024
+import EisensteinUnitaryFastCRT5Batch025
+import EisensteinUnitaryFastCRT5Batch026
+import EisensteinUnitaryFastCRT5Batch027
+import EisensteinUnitaryFastCRT5Batch028
+import EisensteinUnitaryFastCRT5Batch029
+import EisensteinUnitaryFastCRT5Batch030
+import EisensteinUnitaryFastCRT5Batch031
+import EisensteinUnitaryFastCRT5Batch032
+import EisensteinUnitaryFastCRT5Batch033
+import EisensteinUnitaryFastCRT5Batch034
+import EisensteinUnitaryFastCRT5Batch035
+import EisensteinUnitaryFastCRT5Batch036
+import EisensteinUnitaryFastCRT5Batch037
+import EisensteinUnitaryFastCRT5Batch038
+import EisensteinUnitaryFastCRT5Batch039
+import EisensteinUnitaryFastCRT5Batch040
+import EisensteinUnitaryFastCRT5Batch041
+import EisensteinUnitaryFastCRT5Batch042
+import EisensteinUnitaryFastCRT5Batch043
+import EisensteinUnitaryFastCRT5Batch044
+import EisensteinUnitaryFastCRT5Batch045
+import EisensteinUnitaryFastCRT5Batch046
+import EisensteinUnitaryFastCRT5Batch047
+import EisensteinUnitaryFastCRT5Batch048
+import EisensteinUnitaryFastCRT5Batch049
+import EisensteinUnitaryFastCRT5Batch050
+import EisensteinUnitaryFastCRT5Batch051
+import EisensteinUnitaryFastCRT5Batch052
+import EisensteinUnitaryFastCRT5Batch053
+import EisensteinUnitaryFastCRT5Batch054
+import EisensteinUnitaryFastCRT5Batch055
+import EisensteinUnitaryFastCRT5Batch056
+import EisensteinUnitaryFastCRT5Batch057
+import EisensteinUnitaryFastCRT5Batch058
+import EisensteinUnitaryFastCRT5Batch059
+import EisensteinUnitaryFastCRT5Batch060
+import EisensteinUnitaryFastCRT5Batch061
+import EisensteinUnitaryFastCRT5Batch062
+import EisensteinUnitaryFastCRT5Batch063
+import EisensteinUnitaryFastCRT5Batch064
+import EisensteinUnitaryFastCRT5Batch065
+import EisensteinUnitaryFastCRT5Batch066
+import EisensteinUnitaryFastCRT5Batch067
+import EisensteinUnitaryFastCRT5Batch068
+import EisensteinUnitaryFastCRT5Batch069
+import EisensteinUnitaryFastCRT5Batch070
+import EisensteinUnitaryFastCRT5Batch071
+import EisensteinUnitaryFastCRT5Batch072
+import EisensteinUnitaryFastCRT5Batch073
+import EisensteinUnitaryFastCRT5Batch074
+import EisensteinUnitaryFastCRT5Batch075
+import EisensteinUnitaryFastCRT5Batch076
+import EisensteinUnitaryFastCRT5Batch077
+import EisensteinUnitaryFastCRT5Batch078
+import EisensteinUnitaryFastCRT5Batch079
+import EisensteinUnitaryFastCRT5Batch080
+import EisensteinUnitaryFastCRT5Batch081
+import EisensteinUnitaryFastCRT5Batch082
+import EisensteinUnitaryFastCRT5Batch083
+import EisensteinUnitaryFastCRT5Batch084
+import EisensteinUnitaryFastCRT5Batch085
+import EisensteinUnitaryFastCRT5Batch086
+import EisensteinUnitaryFastCRT5Batch087
+import EisensteinUnitaryFastCRT5Batch088
+import EisensteinUnitaryFastCRT5Batch089
+import EisensteinUnitaryFastCRT5Batch090
+import EisensteinUnitaryFastCRT5Batch091
+import EisensteinUnitaryFastCRT5Batch092
+import EisensteinUnitaryFastCRT5Batch093
+import EisensteinUnitaryFastCRT5Batch094
+import EisensteinUnitaryFastCRT5Batch095
+import EisensteinUnitaryFastCRT5Batch096
+import EisensteinUnitaryFastCRT5Batch097
+import EisensteinUnitaryFastCRT5Batch098
+import EisensteinUnitaryFastCRT5Batch099
+import EisensteinUnitaryFastCRT5Batch100
+import EisensteinUnitaryFastCRT5Batch101
+import EisensteinUnitaryFastCRT5Batch102
+import EisensteinUnitaryFastCRT5Batch103
+import EisensteinUnitaryFastCRT5Batch104
+import EisensteinUnitaryFastCRT5Batch105
+import EisensteinUnitaryFastCRT5Batch106
+import EisensteinUnitaryFastCRT5Batch107
+import EisensteinUnitaryFastCRT5Batch108
+import EisensteinUnitaryFastCRT5Batch109
+import EisensteinUnitaryFastCRT5Batch110
+import EisensteinUnitaryFastCRT5Batch111
+import EisensteinUnitaryFastCRT5Batch112
+import EisensteinUnitaryFastCRT5Batch113
+import EisensteinUnitaryFastCRT5Batch114
+import EisensteinUnitaryFastCRT5Batch115
+import EisensteinUnitaryFastCRT5Batch116
+import EisensteinUnitaryFastCRT5Batch117
+import EisensteinUnitaryFastCRT5Batch118
+import EisensteinUnitaryFastCRT5Batch119
+import EisensteinUnitaryFastCRT5Batch120
+import EisensteinUnitaryFastCRT5Batch121
+import EisensteinUnitaryFastCRT5Batch122
+import EisensteinUnitaryFastCRT5Batch123
+import EisensteinUnitaryFastCRT5Batch124
+import EisensteinUnitaryFastCRT5Batch125
+import EisensteinUnitaryFastCRT5Batch126
+import EisensteinUnitaryFastCRT5Batch127
+import EisensteinUnitaryFastCRT5Batch128
+import EisensteinUnitaryFastCRT5Batch129
+import EisensteinUnitaryFastCRT5Batch130
+import EisensteinUnitaryFastCRT5Batch131
+import EisensteinUnitaryFastCRT5Batch132
+import EisensteinUnitaryFastCRT5Batch133
+import EisensteinUnitaryFastCRT5Batch134
+import EisensteinUnitaryFastCRT5Batch135
+import EisensteinUnitaryFastCRT5Batch136
+import EisensteinUnitaryFastCRT5Batch137
+import EisensteinUnitaryFastCRT5Batch138
+import EisensteinUnitaryFastCRT5Batch139
+import EisensteinUnitaryFastCRT5Batch140
+import EisensteinUnitaryFastCRT5Batch141
+import EisensteinUnitaryFastCRT5Batch142
+import EisensteinUnitaryFastCRT5Batch143
+import EisensteinUnitaryFastCRT5Batch144
+import EisensteinUnitaryFastCRT5Batch145
+import EisensteinUnitaryFastCRT5Batch146
+import EisensteinUnitaryFastCRT5Batch147
+import EisensteinUnitaryFastCRT5Batch148
+import EisensteinUnitaryFastCRT5Batch149
+import EisensteinUnitaryFastCRT5Batch150
+import EisensteinUnitaryFastCRT5Batch151
+import EisensteinUnitaryFastCRT5Batch152
+import EisensteinUnitaryFastCRT5Batch153
+import EisensteinUnitaryFastCRT5Batch154
+import EisensteinUnitaryFastCRT5Batch155
+import EisensteinUnitaryFastCRT5Batch156
+import EisensteinUnitaryFastCRT5Batch157
+import EisensteinUnitaryFastCRT5Batch158
+import EisensteinUnitaryFastCRT5Batch159
+import EisensteinUnitaryFastCRT5Batch160
+import EisensteinUnitaryFastCRT5Batch161
+import EisensteinUnitaryFastCRT5Batch162
+import EisensteinUnitaryFastCRT5Batch163
+import EisensteinUnitaryFastCRT5Batch164
+import EisensteinUnitaryFastCRT5Batch165
+import EisensteinUnitaryFastCRT5Batch166
+import EisensteinUnitaryFastCRT5Batch167
+import EisensteinUnitaryFastCRT5Batch168
+import EisensteinUnitaryFastCRT5Batch169
+import EisensteinUnitaryFastCRT5Batch170
+import EisensteinUnitaryFastCRT5Batch171
+import EisensteinUnitaryFastCRT5Batch172
+import EisensteinUnitaryFastCRT5Batch173
+import EisensteinUnitaryFastCRT5Batch174
+import EisensteinUnitaryFastCRT5Batch175
+import EisensteinUnitaryFastCRT5Batch176
+import EisensteinUnitaryFastCRT5Batch177
+import EisensteinUnitaryFastCRT5Batch178
+import EisensteinUnitaryFastCRT5Batch179
+import EisensteinUnitaryFastCRT5Batch180
+import EisensteinUnitaryFastCRT5Batch181
+import EisensteinUnitaryFastCRT5Batch182
+import EisensteinUnitaryFastCRT5Batch183
+import EisensteinUnitaryFastCRT5Batch184
+import EisensteinUnitaryFastCRT5Batch185
+import EisensteinUnitaryFastCRT5Batch186
+import EisensteinUnitaryFastCRT5Batch187
+import EisensteinUnitaryFastCRT5Batch188
+import EisensteinUnitaryFastCRT5Batch189
+import EisensteinUnitaryFastCRT5Batch190
+import EisensteinUnitaryFastCRT5Batch191
+import EisensteinUnitaryFastCRT5Batch192
+import EisensteinUnitaryFastCRT5Batch193
+import EisensteinUnitaryFastCRT5Batch194
+import EisensteinUnitaryFastCRT5Batch195
+import EisensteinUnitaryFastCRT5Batch196
+import EisensteinUnitaryFastCRT5Batch197
+import EisensteinUnitaryFastCRT5Batch198
+import EisensteinUnitaryFastCRT5Batch199
+import EisensteinUnitaryFastCRT5Batch200
+import EisensteinUnitaryFastCRT5Batch201
+import EisensteinUnitaryFastCRT5Batch202
+import EisensteinGroupedCRT5Batch203
+import EisensteinGroupedCRT5Batch204
+import EisensteinGroupedCRT5Batch205
+import EisensteinGroupedCRT5Batch206
+import EisensteinGroupedCRT5Batch207
+import EisensteinGroupedCRT5Batch208
+import EisensteinGroupedCRT5Batch209
+import EisensteinGroupedCRT5Batch210
+import EisensteinGroupedCRT5Batch211
+import EisensteinGroupedCRT5Batch212
+import EisensteinGroupedCRT5Batch213
+import EisensteinGroupedCRT5Batch214
+import EisensteinGroupedCRT5Batch215
+import EisensteinGroupedCRT5Batch216
+import EisensteinGroupedCRT5Batch217
+import EisensteinGroupedCRT5Batch218
+import EisensteinGroupedCRT5Batch219
+import EisensteinGroupedCRT5Batch220
+import EisensteinGroupedCRT5Batch221
+import EisensteinGroupedCRT5Batch222
+import EisensteinGroupedCRT5Batch223
+import EisensteinGroupedCRT5Batch224
+import EisensteinGroupedCRT5Batch225
+import EisensteinGroupedCRT5Batch226
+import EisensteinGroupedCRT5Batch227
+import EisensteinGroupedCRT5Batch228
+import EisensteinGroupedCRT5Batch229
+import EisensteinGroupedCRT5Batch230
+import EisensteinGroupedCRT5Batch231
+import EisensteinGroupedCRT5Batch232
+import EisensteinGroupedCRT5Batch233
+import EisensteinGroupedCRT5Batch234
+import EisensteinGroupedCRT5Batch235
+import EisensteinGroupedCRT5Batch236
+import EisensteinGroupedCRT5Batch237
+import EisensteinGroupedCRT5Batch238
+import EisensteinGroupedCRT5Batch239
+import EisensteinGroupedCRT5Batch240
+import EisensteinGroupedCRT5Batch241
+import EisensteinGroupedCRT5Batch242
+import EisensteinGroupedCRT5Batch243
+import EisensteinGroupedCRT5Batch244
+import EisensteinGroupedCRT5Batch245
+import EisensteinGroupedCRT5Batch246
+import EisensteinGroupedCRT5Batch247
+import EisensteinGroupedCRT5Batch248
+import EisensteinGroupedCRT5Batch249
+import EisensteinGroupedCRT5Batch250
+import EisensteinGroupedCRT5Batch251
+import EisensteinGroupedCRT5Batch252
+import EisensteinGroupedCRT5Batch253
+import EisensteinGroupedCRT5Batch254
+import EisensteinGroupedCRT5Batch255
+import EisensteinGroupedCRT5Batch256
+import EisensteinGroupedCRT5Batch257
+import EisensteinGroupedCRT5Batch258
+import EisensteinGroupedCRT5Batch259
+import EisensteinGroupedCRT5Batch260
+import EisensteinGroupedCRT5Batch261
+import EisensteinGroupedCRT5Batch262
+import EisensteinGroupedCRT5Batch263
+import EisensteinGroupedCRT5Batch264
+import EisensteinGroupedCRT5Batch265
+import EisensteinGroupedCRT5Batch266
+import EisensteinGroupedCRT5Batch267
+import EisensteinGroupedCRT5Batch268
+import EisensteinGroupedCRT5Batch269
+import EisensteinGroupedCRT5Batch270
+import EisensteinGroupedCRT5Batch271
+import EisensteinGroupedCRT5Batch272
+import EisensteinGroupedCRT5Batch273
+import EisensteinGroupedCRT5Batch274
+import EisensteinGroupedCRT5Batch275
+import EisensteinGroupedCRT5Batch276
+import EisensteinGroupedCRT5Batch277
+import EisensteinGroupedCRT5Batch278
+import EisensteinGroupedCRT5Batch279
+import EisensteinGroupedCRT5Batch280
+import EisensteinGroupedCRT5Batch281
+import EisensteinGroupedCRT5Batch282
+import EisensteinGroupedCRT5Batch283
+import EisensteinGroupedCRT5Batch284
+import EisensteinGroupedCRT5Batch285
+import EisensteinGroupedCRT5Batch286
+import EisensteinGroupedCRT5Batch287
+import EisensteinGroupedCRT5Batch288
+import EisensteinGroupedCRT5Batch289
+import EisensteinGroupedCRT5Batch290
+import EisensteinGroupedCRT5Batch291
+import EisensteinGroupedCRT5Batch292
+import EisensteinGroupedCRT5Batch293
+import EisensteinGroupedCRT5Batch294
+import EisensteinGroupedCRT5Batch295
+import EisensteinGroupedCRT5Batch296
+import EisensteinGroupedCRT5Batch297
+import EisensteinGroupedCRT5Batch298
+import EisensteinGroupedCRT5Batch299
+import EisensteinGroupedCRT5Batch300
+import EisensteinGroupedCRT5Batch301
+import EisensteinGroupedCRT5Batch302
+import EisensteinGroupedCRT5Batch303
+import EisensteinGroupedCRT5Batch304
+import EisensteinGroupedCRT5Batch305
+import EisensteinGroupedCRT5Batch306
+import EisensteinGroupedCRT5Batch307
+import EisensteinGroupedCRT5Batch308
+import EisensteinGroupedCRT5Batch309
+import EisensteinGroupedCRT5Batch310
+import EisensteinGroupedCRT5Batch311
+import EisensteinGroupedCRT5Batch312
+import EisensteinGroupedCRT5Batch313
+import EisensteinGroupedCRT5Batch314
+import EisensteinGroupedCRT5Batch315
+import EisensteinGroupedCRT5Batch316
+import EisensteinGroupedCRT5Batch317
+import EisensteinGroupedCRT5Batch318
+import EisensteinGroupedCRT5Batch319
+import EisensteinGroupedCRT5Batch320
+import EisensteinGroupedCRT5Batch321
+import EisensteinGroupedCRT5Batch322
+import EisensteinGroupedCRT5Batch323
+import EisensteinGroupedCRT5Batch324
+import EisensteinGroupedCRT5Batch325
+import EisensteinGroupedCRT5Batch326
+import EisensteinGroupedCRT5Batch327
+import EisensteinGroupedCRT5Batch328
+import EisensteinGroupedCRT5Batch329
+import EisensteinGroupedCRT5Batch330
+import EisensteinGroupedCRT5Batch331
+import EisensteinGroupedCRT5Batch332
+import EisensteinGroupedCRT5Batch333
+import EisensteinGroupedCRT5Batch334
+import EisensteinGroupedCRT5Batch335
+import EisensteinGroupedCRT5Batch336
+import EisensteinGroupedCRT5Batch337
+import EisensteinGroupedCRT5Batch338
+import EisensteinGroupedCRT5Batch339
+import EisensteinGroupedCRT5Batch340
+import EisensteinGroupedCRT5Batch341
+import EisensteinGroupedCRT5Batch342
+import EisensteinGroupedCRT5Batch343
+import EisensteinGroupedCRT5Batch344
+import EisensteinGroupedCRT5Batch345
+import EisensteinGroupedCRT5Batch346
+import EisensteinGroupedCRT5Batch347
+import EisensteinGroupedCRT5Batch348
+import EisensteinGroupedCRT5Batch349
+import EisensteinGroupedCRT5Batch350
+import EisensteinGroupedCRT5Batch351
+import EisensteinGroupedCRT5Batch352
+import EisensteinGroupedCRT5Batch353
+import EisensteinGroupedCRT5Batch354
+import EisensteinGroupedCRT5Batch355
+import EisensteinGroupedCRT5Batch356
+import EisensteinGroupedCRT5Batch357
+import EisensteinGroupedCRT5Batch358
+import EisensteinGroupedCRT5Batch359
+import EisensteinGroupedCRT5Batch360
+import EisensteinGroupedCRT5Batch361
+import EisensteinGroupedCRT5Batch362
+import EisensteinGroupedCRT5Batch363
+import EisensteinGroupedCRT5Batch364
+import EisensteinGroupedCRT5Batch365
+import EisensteinGroupedCRT5Batch366
+import EisensteinGroupedCRT5Batch367
+import EisensteinGroupedCRT5Batch368
+import EisensteinGroupedCRT5Batch369
+import EisensteinGroupedCRT5Batch370
+import EisensteinGroupedCRT5Batch371
+import EisensteinGroupedCRT5Batch372
+import EisensteinGroupedCRT5Batch373
+import EisensteinGroupedCRT5Batch374
+import EisensteinGroupedCRT5Batch375
+import EisensteinGroupedCRT5Batch376
+import EisensteinGroupedCRT5Batch377
+import EisensteinGroupedCRT5Batch378
+import EisensteinGroupedCRT5Batch379
+import EisensteinGroupedCRT5Batch380
+import EisensteinGroupedCRT5Batch381
+import EisensteinGroupedCRT5Batch382
+import EisensteinGroupedCRT5Batch383
+import EisensteinGroupedCRT5Batch384
+import EisensteinGroupedCRT5Batch385
+import EisensteinGroupedCRT5Batch386
+import EisensteinGroupedCRT5Batch387
+import EisensteinGroupedCRT5Batch388
+import EisensteinGroupedCRT5Batch389
+import EisensteinGroupedCRT5Batch390
+import EisensteinGroupedCRT5Batch391
+import EisensteinGroupedCRT5Batch392
+import EisensteinGroupedCRT5Batch393
+import EisensteinGroupedCRT5Batch394
+import EisensteinGroupedCRT5Batch395
+import EisensteinGroupedCRT5Batch396
+import EisensteinGroupedCRT5Batch397
+import EisensteinGroupedCRT5Batch398
+import EisensteinGroupedCRT5Batch399
+import EisensteinGroupedPilot5
+import EisensteinGroupedCRT5Batch401
+import EisensteinGroupedCRT5Batch402
+import EisensteinGroupedCRT5Batch403
+import EisensteinGroupedCRT5Batch404
+import EisensteinGroupedCRT5Batch405
+import EisensteinGroupedCRT5Batch406
+import EisensteinGroupedCRT5Batch407
+import EisensteinGroupedCRT5Batch408
+import EisensteinGroupedCRT5Batch409
+import EisensteinGroupedCRT5Batch410
+import EisensteinGroupedCRT5Batch411
+import EisensteinGroupedCRT5Batch412
+import EisensteinGroupedCRT5Batch413
+import EisensteinGroupedCRT5Batch414
+import EisensteinGroupedCRT5Batch415
+import EisensteinGroupedCRT5Batch416
+import EisensteinGroupedCRT5Batch417
+import EisensteinGroupedCRT5Batch418
+import EisensteinGroupedCRT5Batch419
+import EisensteinGroupedCRT5Batch420
+import EisensteinGroupedCRT5Batch421
+import EisensteinGroupedCRT5Batch422
+import EisensteinGroupedCRT5Batch423
+import EisensteinGroupedCRT5Batch424
+import EisensteinGroupedCRT5Batch425
+import EisensteinGroupedCRT5Batch426
+import EisensteinGroupedCRT5Batch427
+import EisensteinGroupedCRT5Batch428
+import EisensteinGroupedCRT5Batch429
+import EisensteinGroupedCRT5Batch430
+import EisensteinGroupedCRT5Batch431
+import EisensteinGroupedCRT5Batch432
+import EisensteinGroupedCRT5Batch433
+import EisensteinGroupedCRT5Batch434
+import EisensteinGroupedCRT5Batch435
+import EisensteinGroupedCRT5Batch436
+import EisensteinGroupedCRT5Batch437
+import EisensteinGroupedCRT5Batch438
+import EisensteinGroupedCRT5Batch439
+import EisensteinGroupedCRT5Batch440
+import EisensteinGroupedCRT5Batch441
+import EisensteinGroupedCRT5Batch442
+import EisensteinGroupedCRT5Batch443
+import EisensteinGroupedCRT5Batch444
+import EisensteinGroupedCRT5Batch445
+import EisensteinGroupedCRT5Batch446
+import EisensteinGroupedCRT5Batch447
+import EisensteinGroupedCRT5Batch448
+import EisensteinGroupedCRT5Batch449
+import EisensteinGroupedCRT5Batch450
+import EisensteinGroupedCRT5Batch451
+import EisensteinGroupedCRT5Batch452
+import EisensteinGroupedCRT5Batch453
+import EisensteinGroupedCRT5Batch454
+import EisensteinGroupedCRT5Batch455
+import EisensteinGroupedCRT5Batch456
+import EisensteinGroupedCRT5Batch457
+import EisensteinGroupedCRT5Batch458
+import EisensteinGroupedCRT5Batch459
+import EisensteinGroupedCRT5Batch460
+import EisensteinGroupedCRT5Batch461
+import EisensteinGroupedCRT5Batch462
+import EisensteinGroupedCRT5Batch463
+import EisensteinGroupedCRT5Batch464
+import EisensteinGroupedCRT5Batch465
+import EisensteinGroupedCRT5Batch466
+import EisensteinGroupedCRT5Batch467
+import EisensteinGroupedCRT5Batch468
+import EisensteinGroupedCRT5Batch469
+import EisensteinGroupedCRT5Batch470
+import EisensteinGroupedCRT5Batch471
+import EisensteinGroupedCRT5Batch472
+import EisensteinGroupedCRT5Batch473
+import EisensteinGroupedCRT5Batch474
+import EisensteinGroupedCRT5Batch475
+import EisensteinGroupedCRT5Batch476
+import EisensteinGroupedCRT5Batch477
+import EisensteinGroupedCRT5Batch478
+import EisensteinGroupedCRT5Batch479
+import EisensteinGroupedCRT5Batch480
+import EisensteinGroupedCRT5Batch481
+import EisensteinGroupedCRT5Batch482
+import EisensteinGroupedCRT5Batch483
+import EisensteinGroupedCRT5Batch484
+import EisensteinGroupedCRT5Batch485
+import EisensteinGroupedCRT5Batch486
+import EisensteinGroupedCRT5Batch487
+import EisensteinGroupedCRT5Batch488
+import EisensteinGroupedCRT5Batch489
+import EisensteinGroupedCRT5Batch490
+import EisensteinGroupedCRT5Batch491
+import EisensteinGroupedCRT5Batch492
+import EisensteinGroupedCRT5Batch493
+import EisensteinGroupedCRT5Batch494
+import EisensteinGroupedCRT5Batch495
+import EisensteinGroupedCRT5Batch496
+import EisensteinGroupedCRT5Batch497
+import EisensteinGroupedCRT5Batch498
+import EisensteinGroupedCRT5Batch499
+import EisensteinGroupedCRT5Batch500
+import EisensteinGroupedCRT5Batch501
+import EisensteinGroupedCRT5Batch502
+import EisensteinGroupedCRT5Batch503
+import EisensteinGroupedCRT5Batch504
+import EisensteinGroupedCRT5Batch505
+import EisensteinGroupedCRT5Batch506
+import EisensteinGroupedCRT5Batch507
+import EisensteinGroupedCRT5Batch508
+import EisensteinGroupedCRT5Batch509
+import EisensteinGroupedCRT5Batch510
+import EisensteinGroupedCRT5Batch511
+import EisensteinGroupedCRT5Batch512
+import EisensteinGroupedCRT5Batch513
+import EisensteinGroupedCRT5Batch514
+import EisensteinGroupedCRT5Batch515
+import EisensteinGroupedCRT5Batch516
+import EisensteinGroupedCRT5Batch517
+import EisensteinGroupedCRT5Batch518
+import EisensteinGroupedCRT5Batch519
+import EisensteinGroupedCRT5Batch520
+import EisensteinGroupedCRT5Batch521
+import EisensteinGroupedCRT5Batch522
+import EisensteinGroupedCRT5Batch523
+import EisensteinGroupedCRT5Batch524
+import EisensteinGroupedCRT5Batch525
+import EisensteinGroupedCRT5Batch526
+import EisensteinGroupedCRT5Batch527
+import EisensteinGroupedCRT5Batch528
+import EisensteinGroupedCRT5Batch529
+import EisensteinGroupedCRT5Batch530
+import EisensteinGroupedCRT5Batch531
+import EisensteinGroupedCRT5Batch532
+import EisensteinGroupedCRT5Batch533
+import EisensteinGroupedCRT5Batch534
+import EisensteinGroupedCRT5Batch535
+import EisensteinGroupedCRT5Batch536
+import EisensteinGroupedCRT5Batch537
+import EisensteinGroupedCRT5Batch538
+import EisensteinGroupedCRT5Batch539
+import EisensteinGroupedCRT5Batch540
+import EisensteinGroupedCRT5Batch541
+import EisensteinGroupedCRT5Batch542
+import EisensteinGroupedCRT5Batch543
+import EisensteinGroupedCRT5Batch544
+import EisensteinGroupedCRT5Batch545
+import EisensteinGroupedCRT5Batch546
+import EisensteinGroupedCRT5Batch547
+import EisensteinGroupedCRT5Batch548
+import EisensteinGroupedCRT5Batch549
+import EisensteinGroupedCRT5Batch550
+import EisensteinGroupedCRT5Batch551
+import EisensteinGroupedCRT5Batch552
+import EisensteinGroupedCRT5Batch553
+import EisensteinGroupedCRT5Batch554
+import EisensteinGroupedCRT5Batch555
+import EisensteinGroupedCRT5Batch556
+import EisensteinGroupedCRT5Batch557
+import EisensteinGroupedCRT5Batch558
+import EisensteinGroupedCRT5Batch559
+import EisensteinGroupedCRT5Batch560
+import EisensteinGroupedCRT5Batch561
+import EisensteinGroupedCRT5Batch562
+import EisensteinGroupedCRT5Batch563
+import EisensteinGroupedCRT5Batch564
+import EisensteinGroupedCRT5Batch565
+import EisensteinGroupedCRT5Batch566
+import EisensteinGroupedCRT5Batch567
+import EisensteinGroupedCRT5Batch568
+import EisensteinGroupedCRT5Batch569
+import EisensteinGroupedCRT5Batch570
+import EisensteinGroupedCRT5Batch571
+import EisensteinGroupedCRT5Batch572
+import EisensteinGroupedCRT5Batch573
+import EisensteinGroupedCRT5Batch574
+import EisensteinGroupedCRT5Batch575
+import EisensteinGroupedCRT5Batch576
+import EisensteinGroupedCRT5Batch577
+import EisensteinGroupedCRT5Batch578
+import EisensteinGroupedCRT5Batch579
+import EisensteinGroupedCRT5Batch580
+import EisensteinGroupedCRT5Batch581
+import EisensteinGroupedCRT5Batch582
+import EisensteinGroupedCRT5Batch583
+import EisensteinGroupedCRT5Batch584
+import EisensteinGroupedCRT5Batch585
+import EisensteinGroupedCRT5Batch586
+import EisensteinGroupedCRT5Batch587
+import EisensteinGroupedCRT5Batch588
+import EisensteinGroupedCRT5Batch589
+import EisensteinGroupedCRT5Batch590
+import EisensteinGroupedCRT5Batch591
+import EisensteinGroupedCRT5Batch592
+import EisensteinGroupedCRT5Batch593
+import EisensteinGroupedCRT5Batch594
+import EisensteinGroupedCRT5Batch595
+import EisensteinGroupedCRT5Batch596
+import EisensteinGroupedCRT5Batch597
+import EisensteinGroupedCRT5Batch598
+import EisensteinGroupedCRT5Batch599
+import EisensteinGroupedCRT5Batch600
+import EisensteinGroupedCRT5Batch601
+import EisensteinGroupedCRT5Batch602
+import EisensteinGroupedCRT5Batch603
+import EisensteinGroupedCRT5Batch604
+import EisensteinGroupedCRT5Batch605
+import EisensteinGroupedCRT5Batch606
+import EisensteinGroupedCRT5Batch607
+import EisensteinGroupedCRT5Batch608
+import EisensteinGroupedCRT5Batch609
+import EisensteinGroupedCRT5Batch610
+import EisensteinGroupedCRT5Batch611
+import EisensteinGroupedCRT5Batch612
+import EisensteinGroupedCRT5Batch613
+import EisensteinGroupedCRT5Batch614
+import EisensteinGroupedCRT5Batch615
+import EisensteinGroupedCRT5Batch616
+import EisensteinGroupedCRT5Batch617
+import EisensteinGroupedCRT5Batch618
+import EisensteinGroupedCRT5Batch619
+import EisensteinGroupedCRT5Batch620
+import EisensteinGroupedCRT5Batch621
+import EisensteinGroupedCRT5Batch622
+import EisensteinGroupedCRT5Batch623
+import EisensteinGroupedCRT5Batch624
+import EisensteinGroupedCRT5Batch625
+import EisensteinGroupedCRT5Batch626
+import EisensteinGroupedCRT5Batch627
+import EisensteinGroupedCRT5Batch628
+import EisensteinGroupedCRT5Batch629
+import EisensteinGroupedCRT5Batch630
+import EisensteinGroupedCRT5Batch631
+import EisensteinGroupedCRT5Batch632
+import EisensteinGroupedCRT5Batch633
+import EisensteinGroupedCRT5Batch634
+import EisensteinGroupedCRT5Batch635
+import EisensteinGroupedCRT5Batch636
+import EisensteinGroupedCRT5Batch637
+import EisensteinGroupedCRT5Batch638
+import EisensteinGroupedCRT5Batch639
+import EisensteinGroupedCRT5Batch640
+import EisensteinGroupedCRT5Batch641
+import EisensteinGroupedCRT5Batch642
+import EisensteinGroupedCRT5Batch643
+import EisensteinGroupedCRT5Batch644
+import EisensteinGroupedCRT5Batch645
+import EisensteinGroupedCRT5Batch646
+import EisensteinGroupedCRT5Batch647
+import EisensteinGroupedCRT5Batch648
+import EisensteinGroupedCRT5Batch649
+import EisensteinGroupedCRT5Batch650
+import EisensteinGroupedCRT5Batch651
+import EisensteinGroupedCRT5Batch652
+import EisensteinGroupedCRT5Batch653
+import EisensteinGroupedCRT5Batch654
+import EisensteinGroupedCRT5Batch655
+import EisensteinGroupedCRT5Batch656
+import EisensteinGroupedCRT5Batch657
+import EisensteinGroupedCRT5Batch658
+import EisensteinGroupedCRT5Batch659
+import EisensteinGroupedCRT5Batch660
+import EisensteinGroupedCRT5Batch661
+import EisensteinGroupedCRT5Batch662
+import EisensteinGroupedCRT5Batch663
+import EisensteinGroupedCRT5Batch664
+import EisensteinGroupedCRT5Batch665
+import EisensteinGroupedCRT5Batch666
+import EisensteinGroupedCRT5Batch667
+import EisensteinGroupedCRT5Batch668
+import EisensteinGroupedCRT5Batch669
+import EisensteinGroupedCRT5Batch670
+import EisensteinGroupedCRT5Batch671
+import EisensteinGroupedCRT5Batch672
+import EisensteinGroupedCRT5Batch673
+import EisensteinGroupedCRT5Batch674
+import EisensteinGroupedCRT5Batch675
+import EisensteinGroupedCRT5Batch676
+import EisensteinGroupedCRT5Batch677
+import EisensteinGroupedCRT5Batch678
+import EisensteinGroupedCRT5Batch679
+import EisensteinGroupedCRT5Batch680
+import EisensteinGroupedCRT5Batch681
+import EisensteinGroupedCRT5Batch682
+import EisensteinGroupedCRT5Batch683
+import EisensteinGroupedCRT5Batch684
+import EisensteinGroupedCRT5Batch685
+import EisensteinGroupedCRT5Batch686
+import EisensteinGroupedCRT5Batch687
+import EisensteinGroupedCRT5Batch688
+import EisensteinGroupedCRT5Batch689
+import EisensteinGroupedCRT5Batch690
+import EisensteinGroupedCRT5Batch691
+import EisensteinGroupedCRT5Batch692
+import EisensteinGroupedCRT5Batch693
+import EisensteinGroupedCRT5Batch694
+import EisensteinGroupedCRT5Batch695
+import EisensteinGroupedCRT5Batch696
+import EisensteinGroupedCRT5Batch697
+import EisensteinGroupedCRT5Batch698
+import EisensteinGroupedCRT5Batch699
+import EisensteinGroupedCRT5Batch700
+import EisensteinGroupedCRT5Batch701
+import EisensteinGroupedCRT5Batch702
+import EisensteinGroupedCRT5Batch703
+import EisensteinGroupedCRT5Batch704
+import EisensteinGroupedCRT5Batch705
+import EisensteinGroupedCRT5Batch706
+import EisensteinGroupedCRT5Batch707
+import EisensteinGroupedCRT5Batch708
+import EisensteinGroupedCRT5Batch709
+import EisensteinGroupedCRT5Batch710
+import EisensteinGroupedCRT5Batch711
+import EisensteinGroupedCRT5Batch712
+import EisensteinGroupedCRT5Batch713
+import EisensteinGroupedCRT5Batch714
+import EisensteinGroupedCRT5Batch715
+import EisensteinGroupedCRT5Batch716
+import EisensteinGroupedCRT5Batch717
+import EisensteinGroupedCRT5Batch718
+import EisensteinGroupedCRT5Batch719
+import EisensteinGroupedCRT5Batch720
+import EisensteinGroupedCRT5Batch721
+import EisensteinGroupedCRT5Batch722
+import EisensteinGroupedCRT5Batch723
+import EisensteinGroupedCRT5Batch724
+import EisensteinGroupedCRT5Batch725
+import EisensteinGroupedCRT5Batch726
+import EisensteinGroupedCRT5Batch727
+import EisensteinGroupedCRT5Batch728
+import EisensteinGroupedCRT5Batch729
+import EisensteinGroupedCRT5Batch730
+import EisensteinGroupedCRT5Batch731
+import EisensteinGroupedCRT5Batch732
+import EisensteinGroupedCRT5Batch733
+import EisensteinGroupedCRT5Batch734
+import EisensteinGroupedCRT5Batch735
+import EisensteinGroupedCRT5Batch736
+import EisensteinGroupedCRT5Batch737
+import EisensteinGroupedCRT5Batch738
+import EisensteinGroupedCRT5Batch739
+import EisensteinGroupedCRT5Batch740
+import EisensteinGroupedCRT5Batch741
+import EisensteinGroupedCRT5Batch742
+import EisensteinGroupedCRT5Batch743
+import EisensteinGroupedCRT5Batch744
+import EisensteinGroupedCRT5Batch745
+import EisensteinGroupedCRT5Batch746
+import EisensteinGroupedCRT5Batch747
+import EisensteinGroupedCRT5Batch748
+import EisensteinGroupedCRT5Batch749
+import EisensteinGroupedCRT5Batch750
+import EisensteinGroupedCRT5Batch751
+import EisensteinGroupedCRT5Batch752
+import EisensteinGroupedCRT5Batch753
+import EisensteinGroupedCRT5Batch754
+import EisensteinGroupedCRT5Batch755
+import EisensteinGroupedCRT5Batch756
+import EisensteinGroupedCRT5Batch757
+import EisensteinGroupedCRT5Batch758
+import EisensteinGroupedCRT5Batch759
+import EisensteinGroupedCRT5Batch760
+import EisensteinGroupedCRT5Batch761
+import EisensteinGroupedCRT5Batch762
+import EisensteinGroupedCRT5Batch763
+import EisensteinGroupedCRT5Batch764
+import EisensteinGroupedCRT5Batch765
+import EisensteinGroupedCRT5Batch766
+import EisensteinGroupedCRT5Batch767
+import EisensteinGroupedCRT5Batch768
+import EisensteinGroupedCRT5Batch769
+import EisensteinGroupedCRT5Batch770
+import EisensteinGroupedCRT5Batch771
+import EisensteinGroupedCRT5Batch772
+import EisensteinGroupedCRT5Batch773
+import EisensteinGroupedCRT5Batch774
+import EisensteinGroupedCRT5Batch775
+import EisensteinGroupedCRT5Batch776
+import EisensteinGroupedCRT5Batch777
+import EisensteinGroupedCRT5Batch778
+import EisensteinGroupedCRT5Batch779
+import EisensteinGroupedCRT5Batch780
+import EisensteinGroupedCRT5Batch781
+import EisensteinGroupedCRT5Batch782
+import EisensteinGroupedCRT5Batch783
+import EisensteinGroupedCRT5Batch784
+import EisensteinGroupedCRT5Batch785
+import EisensteinGroupedCRT5Batch786
+import EisensteinGroupedCRT5Batch787
+import EisensteinGroupedCRT5Batch788
+import EisensteinGroupedCRT5Batch789
+import EisensteinGroupedCRT5Batch790
+import EisensteinGroupedCRT5Batch791
+import EisensteinGroupedCRT5Batch792
+import EisensteinGroupedCRT5Batch793
+import EisensteinGroupedCRT5Batch794
+import EisensteinGroupedCRT5Batch795
+import EisensteinGroupedCRT5Batch796
+import EisensteinGroupedCRT5Batch797
+import EisensteinGroupedCRT5Batch798
+import EisensteinGroupedCRT5Batch799
+import EisensteinGroupedCRT5Batch800
+import EisensteinGroupedCRT5Batch801
+import EisensteinGroupedCRT5Batch802
+import EisensteinGroupedCRT5Batch803
+import EisensteinGroupedCRT5Batch804
+import EisensteinGroupedCRT5Batch805
+import EisensteinGroupedCRT5Batch806
+import EisensteinGroupedCRT5Batch807
+import EisensteinGroupedCRT5Batch808
+import EisensteinGroupedCRT5Batch809
+import EisensteinGroupedCRT5Batch810
+import EisensteinGroupedCRT5Batch811
+import EisensteinGroupedCRT5Batch812
+import EisensteinGroupedCRT5Batch813
+import EisensteinGroupedCRT5Batch814
+import EisensteinGroupedCRT5Batch815
+import EisensteinGroupedCRT5Batch816
+import EisensteinGroupedCRT5Batch817
+import EisensteinGroupedCRT5Batch818
+import EisensteinGroupedCRT5Batch819
+import EisensteinGroupedCRT5Batch820
+import EisensteinGroupedCRT5Batch821
+import EisensteinGroupedCRT5Batch822
+import EisensteinGroupedCRT5Batch823
+import EisensteinGroupedCRT5Batch824
+import EisensteinGroupedCRT5Batch825
+import EisensteinGroupedCRT5Batch826
+import EisensteinGroupedCRT5Batch827
+import EisensteinGroupedCRT5Batch828
+import EisensteinGroupedCRT5Batch829
+import EisensteinGroupedCRT5Batch830
+import EisensteinGroupedCRT5Batch831
+import EisensteinGroupedCRT5Batch832
+import EisensteinGroupedCRT5Batch833
+import EisensteinGroupedCRT5Batch834
+import EisensteinGroupedCRT5Batch835
+import EisensteinGroupedCRT5Batch836
+import EisensteinGroupedCRT5Batch837
+import EisensteinGroupedCRT5Batch838
+import EisensteinGroupedCRT5Batch839
+import EisensteinGroupedCRT5Batch840
+import EisensteinGroupedCRT5Batch841
+import EisensteinGroupedCRT5Batch842
+import EisensteinGroupedCRT5Batch843
+import EisensteinGroupedCRT5Batch844
+import EisensteinGroupedCRT5Batch845
+import EisensteinGroupedCRT5Batch846
+import EisensteinGroupedCRT5Batch847
+import EisensteinGroupedCRT5Batch848
+import EisensteinGroupedCRT5Batch849
+import EisensteinGroupedCRT5Batch850
+import EisensteinGroupedCRT5Batch851
+import EisensteinGroupedCRT5Batch852
+import EisensteinGroupedCRT5Batch853
+import EisensteinGroupedCRT5Batch854
+import EisensteinGroupedCRT5Batch855
+import EisensteinGroupedCRT5Batch856
+import EisensteinGroupedCRT5Batch857
+import EisensteinGroupedCRT5Batch858
+import EisensteinGroupedCRT5Batch859
+import EisensteinGroupedCRT5Batch860
+import EisensteinGroupedCRT5Batch861
+import EisensteinGroupedCRT5Batch862
+
+set_option maxRecDepth 24000
+set_option maxHeartbeats 4000000
+
+namespace K124.EisensteinUnitaryCRT5
+
+private theorem checkedSuffix863 :
+    ∀ record ∈ records.drop 13808,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  have hEmpty : records.drop 13808 = [] := by native_decide
+  intro record hr
+  rw [hEmpty] at hr
+  exact (List.not_mem_nil hr).elim
+
+private theorem checkedSuffix862 :
+    ∀ record ∈ records.drop 13792,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch862
+  rw [List.drop_drop]
+  exact checkedSuffix863
+
+private theorem checkedSuffix861 :
+    ∀ record ∈ records.drop 13776,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch861
+  rw [List.drop_drop]
+  exact checkedSuffix862
+
+private theorem checkedSuffix860 :
+    ∀ record ∈ records.drop 13760,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch860
+  rw [List.drop_drop]
+  exact checkedSuffix861
+
+private theorem checkedSuffix859 :
+    ∀ record ∈ records.drop 13744,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch859
+  rw [List.drop_drop]
+  exact checkedSuffix860
+
+private theorem checkedSuffix858 :
+    ∀ record ∈ records.drop 13728,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch858
+  rw [List.drop_drop]
+  exact checkedSuffix859
+
+private theorem checkedSuffix857 :
+    ∀ record ∈ records.drop 13712,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch857
+  rw [List.drop_drop]
+  exact checkedSuffix858
+
+private theorem checkedSuffix856 :
+    ∀ record ∈ records.drop 13696,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch856
+  rw [List.drop_drop]
+  exact checkedSuffix857
+
+private theorem checkedSuffix855 :
+    ∀ record ∈ records.drop 13680,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch855
+  rw [List.drop_drop]
+  exact checkedSuffix856
+
+private theorem checkedSuffix854 :
+    ∀ record ∈ records.drop 13664,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch854
+  rw [List.drop_drop]
+  exact checkedSuffix855
+
+private theorem checkedSuffix853 :
+    ∀ record ∈ records.drop 13648,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch853
+  rw [List.drop_drop]
+  exact checkedSuffix854
+
+private theorem checkedSuffix852 :
+    ∀ record ∈ records.drop 13632,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch852
+  rw [List.drop_drop]
+  exact checkedSuffix853
+
+private theorem checkedSuffix851 :
+    ∀ record ∈ records.drop 13616,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch851
+  rw [List.drop_drop]
+  exact checkedSuffix852
+
+private theorem checkedSuffix850 :
+    ∀ record ∈ records.drop 13600,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch850
+  rw [List.drop_drop]
+  exact checkedSuffix851
+
+private theorem checkedSuffix849 :
+    ∀ record ∈ records.drop 13584,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch849
+  rw [List.drop_drop]
+  exact checkedSuffix850
+
+private theorem checkedSuffix848 :
+    ∀ record ∈ records.drop 13568,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch848
+  rw [List.drop_drop]
+  exact checkedSuffix849
+
+private theorem checkedSuffix847 :
+    ∀ record ∈ records.drop 13552,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch847
+  rw [List.drop_drop]
+  exact checkedSuffix848
+
+private theorem checkedSuffix846 :
+    ∀ record ∈ records.drop 13536,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch846
+  rw [List.drop_drop]
+  exact checkedSuffix847
+
+private theorem checkedSuffix845 :
+    ∀ record ∈ records.drop 13520,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch845
+  rw [List.drop_drop]
+  exact checkedSuffix846
+
+private theorem checkedSuffix844 :
+    ∀ record ∈ records.drop 13504,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch844
+  rw [List.drop_drop]
+  exact checkedSuffix845
+
+private theorem checkedSuffix843 :
+    ∀ record ∈ records.drop 13488,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch843
+  rw [List.drop_drop]
+  exact checkedSuffix844
+
+private theorem checkedSuffix842 :
+    ∀ record ∈ records.drop 13472,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch842
+  rw [List.drop_drop]
+  exact checkedSuffix843
+
+private theorem checkedSuffix841 :
+    ∀ record ∈ records.drop 13456,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch841
+  rw [List.drop_drop]
+  exact checkedSuffix842
+
+private theorem checkedSuffix840 :
+    ∀ record ∈ records.drop 13440,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch840
+  rw [List.drop_drop]
+  exact checkedSuffix841
+
+private theorem checkedSuffix839 :
+    ∀ record ∈ records.drop 13424,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch839
+  rw [List.drop_drop]
+  exact checkedSuffix840
+
+private theorem checkedSuffix838 :
+    ∀ record ∈ records.drop 13408,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch838
+  rw [List.drop_drop]
+  exact checkedSuffix839
+
+private theorem checkedSuffix837 :
+    ∀ record ∈ records.drop 13392,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch837
+  rw [List.drop_drop]
+  exact checkedSuffix838
+
+private theorem checkedSuffix836 :
+    ∀ record ∈ records.drop 13376,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch836
+  rw [List.drop_drop]
+  exact checkedSuffix837
+
+private theorem checkedSuffix835 :
+    ∀ record ∈ records.drop 13360,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch835
+  rw [List.drop_drop]
+  exact checkedSuffix836
+
+private theorem checkedSuffix834 :
+    ∀ record ∈ records.drop 13344,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch834
+  rw [List.drop_drop]
+  exact checkedSuffix835
+
+private theorem checkedSuffix833 :
+    ∀ record ∈ records.drop 13328,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch833
+  rw [List.drop_drop]
+  exact checkedSuffix834
+
+private theorem checkedSuffix832 :
+    ∀ record ∈ records.drop 13312,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch832
+  rw [List.drop_drop]
+  exact checkedSuffix833
+
+private theorem checkedSuffix831 :
+    ∀ record ∈ records.drop 13296,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch831
+  rw [List.drop_drop]
+  exact checkedSuffix832
+
+private theorem checkedSuffix830 :
+    ∀ record ∈ records.drop 13280,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch830
+  rw [List.drop_drop]
+  exact checkedSuffix831
+
+private theorem checkedSuffix829 :
+    ∀ record ∈ records.drop 13264,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch829
+  rw [List.drop_drop]
+  exact checkedSuffix830
+
+private theorem checkedSuffix828 :
+    ∀ record ∈ records.drop 13248,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch828
+  rw [List.drop_drop]
+  exact checkedSuffix829
+
+private theorem checkedSuffix827 :
+    ∀ record ∈ records.drop 13232,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch827
+  rw [List.drop_drop]
+  exact checkedSuffix828
+
+private theorem checkedSuffix826 :
+    ∀ record ∈ records.drop 13216,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch826
+  rw [List.drop_drop]
+  exact checkedSuffix827
+
+private theorem checkedSuffix825 :
+    ∀ record ∈ records.drop 13200,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch825
+  rw [List.drop_drop]
+  exact checkedSuffix826
+
+private theorem checkedSuffix824 :
+    ∀ record ∈ records.drop 13184,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch824
+  rw [List.drop_drop]
+  exact checkedSuffix825
+
+private theorem checkedSuffix823 :
+    ∀ record ∈ records.drop 13168,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch823
+  rw [List.drop_drop]
+  exact checkedSuffix824
+
+private theorem checkedSuffix822 :
+    ∀ record ∈ records.drop 13152,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch822
+  rw [List.drop_drop]
+  exact checkedSuffix823
+
+private theorem checkedSuffix821 :
+    ∀ record ∈ records.drop 13136,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch821
+  rw [List.drop_drop]
+  exact checkedSuffix822
+
+private theorem checkedSuffix820 :
+    ∀ record ∈ records.drop 13120,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch820
+  rw [List.drop_drop]
+  exact checkedSuffix821
+
+private theorem checkedSuffix819 :
+    ∀ record ∈ records.drop 13104,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch819
+  rw [List.drop_drop]
+  exact checkedSuffix820
+
+private theorem checkedSuffix818 :
+    ∀ record ∈ records.drop 13088,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch818
+  rw [List.drop_drop]
+  exact checkedSuffix819
+
+private theorem checkedSuffix817 :
+    ∀ record ∈ records.drop 13072,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch817
+  rw [List.drop_drop]
+  exact checkedSuffix818
+
+private theorem checkedSuffix816 :
+    ∀ record ∈ records.drop 13056,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch816
+  rw [List.drop_drop]
+  exact checkedSuffix817
+
+private theorem checkedSuffix815 :
+    ∀ record ∈ records.drop 13040,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch815
+  rw [List.drop_drop]
+  exact checkedSuffix816
+
+private theorem checkedSuffix814 :
+    ∀ record ∈ records.drop 13024,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch814
+  rw [List.drop_drop]
+  exact checkedSuffix815
+
+private theorem checkedSuffix813 :
+    ∀ record ∈ records.drop 13008,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch813
+  rw [List.drop_drop]
+  exact checkedSuffix814
+
+private theorem checkedSuffix812 :
+    ∀ record ∈ records.drop 12992,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch812
+  rw [List.drop_drop]
+  exact checkedSuffix813
+
+private theorem checkedSuffix811 :
+    ∀ record ∈ records.drop 12976,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch811
+  rw [List.drop_drop]
+  exact checkedSuffix812
+
+private theorem checkedSuffix810 :
+    ∀ record ∈ records.drop 12960,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch810
+  rw [List.drop_drop]
+  exact checkedSuffix811
+
+private theorem checkedSuffix809 :
+    ∀ record ∈ records.drop 12944,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch809
+  rw [List.drop_drop]
+  exact checkedSuffix810
+
+private theorem checkedSuffix808 :
+    ∀ record ∈ records.drop 12928,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch808
+  rw [List.drop_drop]
+  exact checkedSuffix809
+
+private theorem checkedSuffix807 :
+    ∀ record ∈ records.drop 12912,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch807
+  rw [List.drop_drop]
+  exact checkedSuffix808
+
+private theorem checkedSuffix806 :
+    ∀ record ∈ records.drop 12896,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch806
+  rw [List.drop_drop]
+  exact checkedSuffix807
+
+private theorem checkedSuffix805 :
+    ∀ record ∈ records.drop 12880,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch805
+  rw [List.drop_drop]
+  exact checkedSuffix806
+
+private theorem checkedSuffix804 :
+    ∀ record ∈ records.drop 12864,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch804
+  rw [List.drop_drop]
+  exact checkedSuffix805
+
+private theorem checkedSuffix803 :
+    ∀ record ∈ records.drop 12848,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch803
+  rw [List.drop_drop]
+  exact checkedSuffix804
+
+private theorem checkedSuffix802 :
+    ∀ record ∈ records.drop 12832,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch802
+  rw [List.drop_drop]
+  exact checkedSuffix803
+
+private theorem checkedSuffix801 :
+    ∀ record ∈ records.drop 12816,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch801
+  rw [List.drop_drop]
+  exact checkedSuffix802
+
+private theorem checkedSuffix800 :
+    ∀ record ∈ records.drop 12800,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch800
+  rw [List.drop_drop]
+  exact checkedSuffix801
+
+private theorem checkedSuffix799 :
+    ∀ record ∈ records.drop 12784,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch799
+  rw [List.drop_drop]
+  exact checkedSuffix800
+
+private theorem checkedSuffix798 :
+    ∀ record ∈ records.drop 12768,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch798
+  rw [List.drop_drop]
+  exact checkedSuffix799
+
+private theorem checkedSuffix797 :
+    ∀ record ∈ records.drop 12752,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch797
+  rw [List.drop_drop]
+  exact checkedSuffix798
+
+private theorem checkedSuffix796 :
+    ∀ record ∈ records.drop 12736,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch796
+  rw [List.drop_drop]
+  exact checkedSuffix797
+
+private theorem checkedSuffix795 :
+    ∀ record ∈ records.drop 12720,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch795
+  rw [List.drop_drop]
+  exact checkedSuffix796
+
+private theorem checkedSuffix794 :
+    ∀ record ∈ records.drop 12704,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch794
+  rw [List.drop_drop]
+  exact checkedSuffix795
+
+private theorem checkedSuffix793 :
+    ∀ record ∈ records.drop 12688,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch793
+  rw [List.drop_drop]
+  exact checkedSuffix794
+
+private theorem checkedSuffix792 :
+    ∀ record ∈ records.drop 12672,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch792
+  rw [List.drop_drop]
+  exact checkedSuffix793
+
+private theorem checkedSuffix791 :
+    ∀ record ∈ records.drop 12656,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch791
+  rw [List.drop_drop]
+  exact checkedSuffix792
+
+private theorem checkedSuffix790 :
+    ∀ record ∈ records.drop 12640,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch790
+  rw [List.drop_drop]
+  exact checkedSuffix791
+
+private theorem checkedSuffix789 :
+    ∀ record ∈ records.drop 12624,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch789
+  rw [List.drop_drop]
+  exact checkedSuffix790
+
+private theorem checkedSuffix788 :
+    ∀ record ∈ records.drop 12608,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch788
+  rw [List.drop_drop]
+  exact checkedSuffix789
+
+private theorem checkedSuffix787 :
+    ∀ record ∈ records.drop 12592,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch787
+  rw [List.drop_drop]
+  exact checkedSuffix788
+
+private theorem checkedSuffix786 :
+    ∀ record ∈ records.drop 12576,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch786
+  rw [List.drop_drop]
+  exact checkedSuffix787
+
+private theorem checkedSuffix785 :
+    ∀ record ∈ records.drop 12560,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch785
+  rw [List.drop_drop]
+  exact checkedSuffix786
+
+private theorem checkedSuffix784 :
+    ∀ record ∈ records.drop 12544,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch784
+  rw [List.drop_drop]
+  exact checkedSuffix785
+
+private theorem checkedSuffix783 :
+    ∀ record ∈ records.drop 12528,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch783
+  rw [List.drop_drop]
+  exact checkedSuffix784
+
+private theorem checkedSuffix782 :
+    ∀ record ∈ records.drop 12512,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch782
+  rw [List.drop_drop]
+  exact checkedSuffix783
+
+private theorem checkedSuffix781 :
+    ∀ record ∈ records.drop 12496,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch781
+  rw [List.drop_drop]
+  exact checkedSuffix782
+
+private theorem checkedSuffix780 :
+    ∀ record ∈ records.drop 12480,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch780
+  rw [List.drop_drop]
+  exact checkedSuffix781
+
+private theorem checkedSuffix779 :
+    ∀ record ∈ records.drop 12464,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch779
+  rw [List.drop_drop]
+  exact checkedSuffix780
+
+private theorem checkedSuffix778 :
+    ∀ record ∈ records.drop 12448,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch778
+  rw [List.drop_drop]
+  exact checkedSuffix779
+
+private theorem checkedSuffix777 :
+    ∀ record ∈ records.drop 12432,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch777
+  rw [List.drop_drop]
+  exact checkedSuffix778
+
+private theorem checkedSuffix776 :
+    ∀ record ∈ records.drop 12416,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch776
+  rw [List.drop_drop]
+  exact checkedSuffix777
+
+private theorem checkedSuffix775 :
+    ∀ record ∈ records.drop 12400,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch775
+  rw [List.drop_drop]
+  exact checkedSuffix776
+
+private theorem checkedSuffix774 :
+    ∀ record ∈ records.drop 12384,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch774
+  rw [List.drop_drop]
+  exact checkedSuffix775
+
+private theorem checkedSuffix773 :
+    ∀ record ∈ records.drop 12368,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch773
+  rw [List.drop_drop]
+  exact checkedSuffix774
+
+private theorem checkedSuffix772 :
+    ∀ record ∈ records.drop 12352,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch772
+  rw [List.drop_drop]
+  exact checkedSuffix773
+
+private theorem checkedSuffix771 :
+    ∀ record ∈ records.drop 12336,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch771
+  rw [List.drop_drop]
+  exact checkedSuffix772
+
+private theorem checkedSuffix770 :
+    ∀ record ∈ records.drop 12320,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch770
+  rw [List.drop_drop]
+  exact checkedSuffix771
+
+private theorem checkedSuffix769 :
+    ∀ record ∈ records.drop 12304,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch769
+  rw [List.drop_drop]
+  exact checkedSuffix770
+
+private theorem checkedSuffix768 :
+    ∀ record ∈ records.drop 12288,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch768
+  rw [List.drop_drop]
+  exact checkedSuffix769
+
+private theorem checkedSuffix767 :
+    ∀ record ∈ records.drop 12272,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch767
+  rw [List.drop_drop]
+  exact checkedSuffix768
+
+private theorem checkedSuffix766 :
+    ∀ record ∈ records.drop 12256,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch766
+  rw [List.drop_drop]
+  exact checkedSuffix767
+
+private theorem checkedSuffix765 :
+    ∀ record ∈ records.drop 12240,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch765
+  rw [List.drop_drop]
+  exact checkedSuffix766
+
+private theorem checkedSuffix764 :
+    ∀ record ∈ records.drop 12224,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch764
+  rw [List.drop_drop]
+  exact checkedSuffix765
+
+private theorem checkedSuffix763 :
+    ∀ record ∈ records.drop 12208,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch763
+  rw [List.drop_drop]
+  exact checkedSuffix764
+
+private theorem checkedSuffix762 :
+    ∀ record ∈ records.drop 12192,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch762
+  rw [List.drop_drop]
+  exact checkedSuffix763
+
+private theorem checkedSuffix761 :
+    ∀ record ∈ records.drop 12176,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch761
+  rw [List.drop_drop]
+  exact checkedSuffix762
+
+private theorem checkedSuffix760 :
+    ∀ record ∈ records.drop 12160,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch760
+  rw [List.drop_drop]
+  exact checkedSuffix761
+
+private theorem checkedSuffix759 :
+    ∀ record ∈ records.drop 12144,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch759
+  rw [List.drop_drop]
+  exact checkedSuffix760
+
+private theorem checkedSuffix758 :
+    ∀ record ∈ records.drop 12128,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch758
+  rw [List.drop_drop]
+  exact checkedSuffix759
+
+private theorem checkedSuffix757 :
+    ∀ record ∈ records.drop 12112,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch757
+  rw [List.drop_drop]
+  exact checkedSuffix758
+
+private theorem checkedSuffix756 :
+    ∀ record ∈ records.drop 12096,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch756
+  rw [List.drop_drop]
+  exact checkedSuffix757
+
+private theorem checkedSuffix755 :
+    ∀ record ∈ records.drop 12080,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch755
+  rw [List.drop_drop]
+  exact checkedSuffix756
+
+private theorem checkedSuffix754 :
+    ∀ record ∈ records.drop 12064,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch754
+  rw [List.drop_drop]
+  exact checkedSuffix755
+
+private theorem checkedSuffix753 :
+    ∀ record ∈ records.drop 12048,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch753
+  rw [List.drop_drop]
+  exact checkedSuffix754
+
+private theorem checkedSuffix752 :
+    ∀ record ∈ records.drop 12032,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch752
+  rw [List.drop_drop]
+  exact checkedSuffix753
+
+private theorem checkedSuffix751 :
+    ∀ record ∈ records.drop 12016,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch751
+  rw [List.drop_drop]
+  exact checkedSuffix752
+
+private theorem checkedSuffix750 :
+    ∀ record ∈ records.drop 12000,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch750
+  rw [List.drop_drop]
+  exact checkedSuffix751
+
+private theorem checkedSuffix749 :
+    ∀ record ∈ records.drop 11984,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch749
+  rw [List.drop_drop]
+  exact checkedSuffix750
+
+private theorem checkedSuffix748 :
+    ∀ record ∈ records.drop 11968,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch748
+  rw [List.drop_drop]
+  exact checkedSuffix749
+
+private theorem checkedSuffix747 :
+    ∀ record ∈ records.drop 11952,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch747
+  rw [List.drop_drop]
+  exact checkedSuffix748
+
+private theorem checkedSuffix746 :
+    ∀ record ∈ records.drop 11936,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch746
+  rw [List.drop_drop]
+  exact checkedSuffix747
+
+private theorem checkedSuffix745 :
+    ∀ record ∈ records.drop 11920,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch745
+  rw [List.drop_drop]
+  exact checkedSuffix746
+
+private theorem checkedSuffix744 :
+    ∀ record ∈ records.drop 11904,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch744
+  rw [List.drop_drop]
+  exact checkedSuffix745
+
+private theorem checkedSuffix743 :
+    ∀ record ∈ records.drop 11888,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch743
+  rw [List.drop_drop]
+  exact checkedSuffix744
+
+private theorem checkedSuffix742 :
+    ∀ record ∈ records.drop 11872,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch742
+  rw [List.drop_drop]
+  exact checkedSuffix743
+
+private theorem checkedSuffix741 :
+    ∀ record ∈ records.drop 11856,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch741
+  rw [List.drop_drop]
+  exact checkedSuffix742
+
+private theorem checkedSuffix740 :
+    ∀ record ∈ records.drop 11840,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch740
+  rw [List.drop_drop]
+  exact checkedSuffix741
+
+private theorem checkedSuffix739 :
+    ∀ record ∈ records.drop 11824,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch739
+  rw [List.drop_drop]
+  exact checkedSuffix740
+
+private theorem checkedSuffix738 :
+    ∀ record ∈ records.drop 11808,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch738
+  rw [List.drop_drop]
+  exact checkedSuffix739
+
+private theorem checkedSuffix737 :
+    ∀ record ∈ records.drop 11792,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch737
+  rw [List.drop_drop]
+  exact checkedSuffix738
+
+private theorem checkedSuffix736 :
+    ∀ record ∈ records.drop 11776,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch736
+  rw [List.drop_drop]
+  exact checkedSuffix737
+
+private theorem checkedSuffix735 :
+    ∀ record ∈ records.drop 11760,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch735
+  rw [List.drop_drop]
+  exact checkedSuffix736
+
+private theorem checkedSuffix734 :
+    ∀ record ∈ records.drop 11744,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch734
+  rw [List.drop_drop]
+  exact checkedSuffix735
+
+private theorem checkedSuffix733 :
+    ∀ record ∈ records.drop 11728,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch733
+  rw [List.drop_drop]
+  exact checkedSuffix734
+
+private theorem checkedSuffix732 :
+    ∀ record ∈ records.drop 11712,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch732
+  rw [List.drop_drop]
+  exact checkedSuffix733
+
+private theorem checkedSuffix731 :
+    ∀ record ∈ records.drop 11696,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch731
+  rw [List.drop_drop]
+  exact checkedSuffix732
+
+private theorem checkedSuffix730 :
+    ∀ record ∈ records.drop 11680,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch730
+  rw [List.drop_drop]
+  exact checkedSuffix731
+
+private theorem checkedSuffix729 :
+    ∀ record ∈ records.drop 11664,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch729
+  rw [List.drop_drop]
+  exact checkedSuffix730
+
+private theorem checkedSuffix728 :
+    ∀ record ∈ records.drop 11648,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch728
+  rw [List.drop_drop]
+  exact checkedSuffix729
+
+private theorem checkedSuffix727 :
+    ∀ record ∈ records.drop 11632,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch727
+  rw [List.drop_drop]
+  exact checkedSuffix728
+
+private theorem checkedSuffix726 :
+    ∀ record ∈ records.drop 11616,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch726
+  rw [List.drop_drop]
+  exact checkedSuffix727
+
+private theorem checkedSuffix725 :
+    ∀ record ∈ records.drop 11600,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch725
+  rw [List.drop_drop]
+  exact checkedSuffix726
+
+private theorem checkedSuffix724 :
+    ∀ record ∈ records.drop 11584,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch724
+  rw [List.drop_drop]
+  exact checkedSuffix725
+
+private theorem checkedSuffix723 :
+    ∀ record ∈ records.drop 11568,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch723
+  rw [List.drop_drop]
+  exact checkedSuffix724
+
+private theorem checkedSuffix722 :
+    ∀ record ∈ records.drop 11552,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch722
+  rw [List.drop_drop]
+  exact checkedSuffix723
+
+private theorem checkedSuffix721 :
+    ∀ record ∈ records.drop 11536,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch721
+  rw [List.drop_drop]
+  exact checkedSuffix722
+
+private theorem checkedSuffix720 :
+    ∀ record ∈ records.drop 11520,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch720
+  rw [List.drop_drop]
+  exact checkedSuffix721
+
+private theorem checkedSuffix719 :
+    ∀ record ∈ records.drop 11504,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch719
+  rw [List.drop_drop]
+  exact checkedSuffix720
+
+private theorem checkedSuffix718 :
+    ∀ record ∈ records.drop 11488,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch718
+  rw [List.drop_drop]
+  exact checkedSuffix719
+
+private theorem checkedSuffix717 :
+    ∀ record ∈ records.drop 11472,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch717
+  rw [List.drop_drop]
+  exact checkedSuffix718
+
+private theorem checkedSuffix716 :
+    ∀ record ∈ records.drop 11456,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch716
+  rw [List.drop_drop]
+  exact checkedSuffix717
+
+private theorem checkedSuffix715 :
+    ∀ record ∈ records.drop 11440,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch715
+  rw [List.drop_drop]
+  exact checkedSuffix716
+
+private theorem checkedSuffix714 :
+    ∀ record ∈ records.drop 11424,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch714
+  rw [List.drop_drop]
+  exact checkedSuffix715
+
+private theorem checkedSuffix713 :
+    ∀ record ∈ records.drop 11408,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch713
+  rw [List.drop_drop]
+  exact checkedSuffix714
+
+private theorem checkedSuffix712 :
+    ∀ record ∈ records.drop 11392,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch712
+  rw [List.drop_drop]
+  exact checkedSuffix713
+
+private theorem checkedSuffix711 :
+    ∀ record ∈ records.drop 11376,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch711
+  rw [List.drop_drop]
+  exact checkedSuffix712
+
+private theorem checkedSuffix710 :
+    ∀ record ∈ records.drop 11360,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch710
+  rw [List.drop_drop]
+  exact checkedSuffix711
+
+private theorem checkedSuffix709 :
+    ∀ record ∈ records.drop 11344,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch709
+  rw [List.drop_drop]
+  exact checkedSuffix710
+
+private theorem checkedSuffix708 :
+    ∀ record ∈ records.drop 11328,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch708
+  rw [List.drop_drop]
+  exact checkedSuffix709
+
+private theorem checkedSuffix707 :
+    ∀ record ∈ records.drop 11312,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch707
+  rw [List.drop_drop]
+  exact checkedSuffix708
+
+private theorem checkedSuffix706 :
+    ∀ record ∈ records.drop 11296,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch706
+  rw [List.drop_drop]
+  exact checkedSuffix707
+
+private theorem checkedSuffix705 :
+    ∀ record ∈ records.drop 11280,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch705
+  rw [List.drop_drop]
+  exact checkedSuffix706
+
+private theorem checkedSuffix704 :
+    ∀ record ∈ records.drop 11264,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch704
+  rw [List.drop_drop]
+  exact checkedSuffix705
+
+private theorem checkedSuffix703 :
+    ∀ record ∈ records.drop 11248,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch703
+  rw [List.drop_drop]
+  exact checkedSuffix704
+
+private theorem checkedSuffix702 :
+    ∀ record ∈ records.drop 11232,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch702
+  rw [List.drop_drop]
+  exact checkedSuffix703
+
+private theorem checkedSuffix701 :
+    ∀ record ∈ records.drop 11216,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch701
+  rw [List.drop_drop]
+  exact checkedSuffix702
+
+private theorem checkedSuffix700 :
+    ∀ record ∈ records.drop 11200,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch700
+  rw [List.drop_drop]
+  exact checkedSuffix701
+
+private theorem checkedSuffix699 :
+    ∀ record ∈ records.drop 11184,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch699
+  rw [List.drop_drop]
+  exact checkedSuffix700
+
+private theorem checkedSuffix698 :
+    ∀ record ∈ records.drop 11168,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch698
+  rw [List.drop_drop]
+  exact checkedSuffix699
+
+private theorem checkedSuffix697 :
+    ∀ record ∈ records.drop 11152,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch697
+  rw [List.drop_drop]
+  exact checkedSuffix698
+
+private theorem checkedSuffix696 :
+    ∀ record ∈ records.drop 11136,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch696
+  rw [List.drop_drop]
+  exact checkedSuffix697
+
+private theorem checkedSuffix695 :
+    ∀ record ∈ records.drop 11120,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch695
+  rw [List.drop_drop]
+  exact checkedSuffix696
+
+private theorem checkedSuffix694 :
+    ∀ record ∈ records.drop 11104,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch694
+  rw [List.drop_drop]
+  exact checkedSuffix695
+
+private theorem checkedSuffix693 :
+    ∀ record ∈ records.drop 11088,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch693
+  rw [List.drop_drop]
+  exact checkedSuffix694
+
+private theorem checkedSuffix692 :
+    ∀ record ∈ records.drop 11072,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch692
+  rw [List.drop_drop]
+  exact checkedSuffix693
+
+private theorem checkedSuffix691 :
+    ∀ record ∈ records.drop 11056,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch691
+  rw [List.drop_drop]
+  exact checkedSuffix692
+
+private theorem checkedSuffix690 :
+    ∀ record ∈ records.drop 11040,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch690
+  rw [List.drop_drop]
+  exact checkedSuffix691
+
+private theorem checkedSuffix689 :
+    ∀ record ∈ records.drop 11024,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch689
+  rw [List.drop_drop]
+  exact checkedSuffix690
+
+private theorem checkedSuffix688 :
+    ∀ record ∈ records.drop 11008,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch688
+  rw [List.drop_drop]
+  exact checkedSuffix689
+
+private theorem checkedSuffix687 :
+    ∀ record ∈ records.drop 10992,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch687
+  rw [List.drop_drop]
+  exact checkedSuffix688
+
+private theorem checkedSuffix686 :
+    ∀ record ∈ records.drop 10976,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch686
+  rw [List.drop_drop]
+  exact checkedSuffix687
+
+private theorem checkedSuffix685 :
+    ∀ record ∈ records.drop 10960,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch685
+  rw [List.drop_drop]
+  exact checkedSuffix686
+
+private theorem checkedSuffix684 :
+    ∀ record ∈ records.drop 10944,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch684
+  rw [List.drop_drop]
+  exact checkedSuffix685
+
+private theorem checkedSuffix683 :
+    ∀ record ∈ records.drop 10928,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch683
+  rw [List.drop_drop]
+  exact checkedSuffix684
+
+private theorem checkedSuffix682 :
+    ∀ record ∈ records.drop 10912,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch682
+  rw [List.drop_drop]
+  exact checkedSuffix683
+
+private theorem checkedSuffix681 :
+    ∀ record ∈ records.drop 10896,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch681
+  rw [List.drop_drop]
+  exact checkedSuffix682
+
+private theorem checkedSuffix680 :
+    ∀ record ∈ records.drop 10880,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch680
+  rw [List.drop_drop]
+  exact checkedSuffix681
+
+private theorem checkedSuffix679 :
+    ∀ record ∈ records.drop 10864,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch679
+  rw [List.drop_drop]
+  exact checkedSuffix680
+
+private theorem checkedSuffix678 :
+    ∀ record ∈ records.drop 10848,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch678
+  rw [List.drop_drop]
+  exact checkedSuffix679
+
+private theorem checkedSuffix677 :
+    ∀ record ∈ records.drop 10832,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch677
+  rw [List.drop_drop]
+  exact checkedSuffix678
+
+private theorem checkedSuffix676 :
+    ∀ record ∈ records.drop 10816,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch676
+  rw [List.drop_drop]
+  exact checkedSuffix677
+
+private theorem checkedSuffix675 :
+    ∀ record ∈ records.drop 10800,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch675
+  rw [List.drop_drop]
+  exact checkedSuffix676
+
+private theorem checkedSuffix674 :
+    ∀ record ∈ records.drop 10784,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch674
+  rw [List.drop_drop]
+  exact checkedSuffix675
+
+private theorem checkedSuffix673 :
+    ∀ record ∈ records.drop 10768,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch673
+  rw [List.drop_drop]
+  exact checkedSuffix674
+
+private theorem checkedSuffix672 :
+    ∀ record ∈ records.drop 10752,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch672
+  rw [List.drop_drop]
+  exact checkedSuffix673
+
+private theorem checkedSuffix671 :
+    ∀ record ∈ records.drop 10736,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch671
+  rw [List.drop_drop]
+  exact checkedSuffix672
+
+private theorem checkedSuffix670 :
+    ∀ record ∈ records.drop 10720,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch670
+  rw [List.drop_drop]
+  exact checkedSuffix671
+
+private theorem checkedSuffix669 :
+    ∀ record ∈ records.drop 10704,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch669
+  rw [List.drop_drop]
+  exact checkedSuffix670
+
+private theorem checkedSuffix668 :
+    ∀ record ∈ records.drop 10688,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch668
+  rw [List.drop_drop]
+  exact checkedSuffix669
+
+private theorem checkedSuffix667 :
+    ∀ record ∈ records.drop 10672,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch667
+  rw [List.drop_drop]
+  exact checkedSuffix668
+
+private theorem checkedSuffix666 :
+    ∀ record ∈ records.drop 10656,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch666
+  rw [List.drop_drop]
+  exact checkedSuffix667
+
+private theorem checkedSuffix665 :
+    ∀ record ∈ records.drop 10640,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch665
+  rw [List.drop_drop]
+  exact checkedSuffix666
+
+private theorem checkedSuffix664 :
+    ∀ record ∈ records.drop 10624,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch664
+  rw [List.drop_drop]
+  exact checkedSuffix665
+
+private theorem checkedSuffix663 :
+    ∀ record ∈ records.drop 10608,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch663
+  rw [List.drop_drop]
+  exact checkedSuffix664
+
+private theorem checkedSuffix662 :
+    ∀ record ∈ records.drop 10592,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch662
+  rw [List.drop_drop]
+  exact checkedSuffix663
+
+private theorem checkedSuffix661 :
+    ∀ record ∈ records.drop 10576,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch661
+  rw [List.drop_drop]
+  exact checkedSuffix662
+
+private theorem checkedSuffix660 :
+    ∀ record ∈ records.drop 10560,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch660
+  rw [List.drop_drop]
+  exact checkedSuffix661
+
+private theorem checkedSuffix659 :
+    ∀ record ∈ records.drop 10544,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch659
+  rw [List.drop_drop]
+  exact checkedSuffix660
+
+private theorem checkedSuffix658 :
+    ∀ record ∈ records.drop 10528,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch658
+  rw [List.drop_drop]
+  exact checkedSuffix659
+
+private theorem checkedSuffix657 :
+    ∀ record ∈ records.drop 10512,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch657
+  rw [List.drop_drop]
+  exact checkedSuffix658
+
+private theorem checkedSuffix656 :
+    ∀ record ∈ records.drop 10496,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch656
+  rw [List.drop_drop]
+  exact checkedSuffix657
+
+private theorem checkedSuffix655 :
+    ∀ record ∈ records.drop 10480,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch655
+  rw [List.drop_drop]
+  exact checkedSuffix656
+
+private theorem checkedSuffix654 :
+    ∀ record ∈ records.drop 10464,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch654
+  rw [List.drop_drop]
+  exact checkedSuffix655
+
+private theorem checkedSuffix653 :
+    ∀ record ∈ records.drop 10448,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch653
+  rw [List.drop_drop]
+  exact checkedSuffix654
+
+private theorem checkedSuffix652 :
+    ∀ record ∈ records.drop 10432,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch652
+  rw [List.drop_drop]
+  exact checkedSuffix653
+
+private theorem checkedSuffix651 :
+    ∀ record ∈ records.drop 10416,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch651
+  rw [List.drop_drop]
+  exact checkedSuffix652
+
+private theorem checkedSuffix650 :
+    ∀ record ∈ records.drop 10400,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch650
+  rw [List.drop_drop]
+  exact checkedSuffix651
+
+private theorem checkedSuffix649 :
+    ∀ record ∈ records.drop 10384,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch649
+  rw [List.drop_drop]
+  exact checkedSuffix650
+
+private theorem checkedSuffix648 :
+    ∀ record ∈ records.drop 10368,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch648
+  rw [List.drop_drop]
+  exact checkedSuffix649
+
+private theorem checkedSuffix647 :
+    ∀ record ∈ records.drop 10352,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch647
+  rw [List.drop_drop]
+  exact checkedSuffix648
+
+private theorem checkedSuffix646 :
+    ∀ record ∈ records.drop 10336,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch646
+  rw [List.drop_drop]
+  exact checkedSuffix647
+
+private theorem checkedSuffix645 :
+    ∀ record ∈ records.drop 10320,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch645
+  rw [List.drop_drop]
+  exact checkedSuffix646
+
+private theorem checkedSuffix644 :
+    ∀ record ∈ records.drop 10304,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch644
+  rw [List.drop_drop]
+  exact checkedSuffix645
+
+private theorem checkedSuffix643 :
+    ∀ record ∈ records.drop 10288,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch643
+  rw [List.drop_drop]
+  exact checkedSuffix644
+
+private theorem checkedSuffix642 :
+    ∀ record ∈ records.drop 10272,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch642
+  rw [List.drop_drop]
+  exact checkedSuffix643
+
+private theorem checkedSuffix641 :
+    ∀ record ∈ records.drop 10256,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch641
+  rw [List.drop_drop]
+  exact checkedSuffix642
+
+private theorem checkedSuffix640 :
+    ∀ record ∈ records.drop 10240,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch640
+  rw [List.drop_drop]
+  exact checkedSuffix641
+
+private theorem checkedSuffix639 :
+    ∀ record ∈ records.drop 10224,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch639
+  rw [List.drop_drop]
+  exact checkedSuffix640
+
+private theorem checkedSuffix638 :
+    ∀ record ∈ records.drop 10208,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch638
+  rw [List.drop_drop]
+  exact checkedSuffix639
+
+private theorem checkedSuffix637 :
+    ∀ record ∈ records.drop 10192,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch637
+  rw [List.drop_drop]
+  exact checkedSuffix638
+
+private theorem checkedSuffix636 :
+    ∀ record ∈ records.drop 10176,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch636
+  rw [List.drop_drop]
+  exact checkedSuffix637
+
+private theorem checkedSuffix635 :
+    ∀ record ∈ records.drop 10160,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch635
+  rw [List.drop_drop]
+  exact checkedSuffix636
+
+private theorem checkedSuffix634 :
+    ∀ record ∈ records.drop 10144,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch634
+  rw [List.drop_drop]
+  exact checkedSuffix635
+
+private theorem checkedSuffix633 :
+    ∀ record ∈ records.drop 10128,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch633
+  rw [List.drop_drop]
+  exact checkedSuffix634
+
+private theorem checkedSuffix632 :
+    ∀ record ∈ records.drop 10112,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch632
+  rw [List.drop_drop]
+  exact checkedSuffix633
+
+private theorem checkedSuffix631 :
+    ∀ record ∈ records.drop 10096,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch631
+  rw [List.drop_drop]
+  exact checkedSuffix632
+
+private theorem checkedSuffix630 :
+    ∀ record ∈ records.drop 10080,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch630
+  rw [List.drop_drop]
+  exact checkedSuffix631
+
+private theorem checkedSuffix629 :
+    ∀ record ∈ records.drop 10064,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch629
+  rw [List.drop_drop]
+  exact checkedSuffix630
+
+private theorem checkedSuffix628 :
+    ∀ record ∈ records.drop 10048,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch628
+  rw [List.drop_drop]
+  exact checkedSuffix629
+
+private theorem checkedSuffix627 :
+    ∀ record ∈ records.drop 10032,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch627
+  rw [List.drop_drop]
+  exact checkedSuffix628
+
+private theorem checkedSuffix626 :
+    ∀ record ∈ records.drop 10016,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch626
+  rw [List.drop_drop]
+  exact checkedSuffix627
+
+private theorem checkedSuffix625 :
+    ∀ record ∈ records.drop 10000,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch625
+  rw [List.drop_drop]
+  exact checkedSuffix626
+
+private theorem checkedSuffix624 :
+    ∀ record ∈ records.drop 9984,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch624
+  rw [List.drop_drop]
+  exact checkedSuffix625
+
+private theorem checkedSuffix623 :
+    ∀ record ∈ records.drop 9968,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch623
+  rw [List.drop_drop]
+  exact checkedSuffix624
+
+private theorem checkedSuffix622 :
+    ∀ record ∈ records.drop 9952,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch622
+  rw [List.drop_drop]
+  exact checkedSuffix623
+
+private theorem checkedSuffix621 :
+    ∀ record ∈ records.drop 9936,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch621
+  rw [List.drop_drop]
+  exact checkedSuffix622
+
+private theorem checkedSuffix620 :
+    ∀ record ∈ records.drop 9920,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch620
+  rw [List.drop_drop]
+  exact checkedSuffix621
+
+private theorem checkedSuffix619 :
+    ∀ record ∈ records.drop 9904,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch619
+  rw [List.drop_drop]
+  exact checkedSuffix620
+
+private theorem checkedSuffix618 :
+    ∀ record ∈ records.drop 9888,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch618
+  rw [List.drop_drop]
+  exact checkedSuffix619
+
+private theorem checkedSuffix617 :
+    ∀ record ∈ records.drop 9872,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch617
+  rw [List.drop_drop]
+  exact checkedSuffix618
+
+private theorem checkedSuffix616 :
+    ∀ record ∈ records.drop 9856,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch616
+  rw [List.drop_drop]
+  exact checkedSuffix617
+
+private theorem checkedSuffix615 :
+    ∀ record ∈ records.drop 9840,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch615
+  rw [List.drop_drop]
+  exact checkedSuffix616
+
+private theorem checkedSuffix614 :
+    ∀ record ∈ records.drop 9824,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch614
+  rw [List.drop_drop]
+  exact checkedSuffix615
+
+private theorem checkedSuffix613 :
+    ∀ record ∈ records.drop 9808,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch613
+  rw [List.drop_drop]
+  exact checkedSuffix614
+
+private theorem checkedSuffix612 :
+    ∀ record ∈ records.drop 9792,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch612
+  rw [List.drop_drop]
+  exact checkedSuffix613
+
+private theorem checkedSuffix611 :
+    ∀ record ∈ records.drop 9776,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch611
+  rw [List.drop_drop]
+  exact checkedSuffix612
+
+private theorem checkedSuffix610 :
+    ∀ record ∈ records.drop 9760,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch610
+  rw [List.drop_drop]
+  exact checkedSuffix611
+
+private theorem checkedSuffix609 :
+    ∀ record ∈ records.drop 9744,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch609
+  rw [List.drop_drop]
+  exact checkedSuffix610
+
+private theorem checkedSuffix608 :
+    ∀ record ∈ records.drop 9728,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch608
+  rw [List.drop_drop]
+  exact checkedSuffix609
+
+private theorem checkedSuffix607 :
+    ∀ record ∈ records.drop 9712,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch607
+  rw [List.drop_drop]
+  exact checkedSuffix608
+
+private theorem checkedSuffix606 :
+    ∀ record ∈ records.drop 9696,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch606
+  rw [List.drop_drop]
+  exact checkedSuffix607
+
+private theorem checkedSuffix605 :
+    ∀ record ∈ records.drop 9680,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch605
+  rw [List.drop_drop]
+  exact checkedSuffix606
+
+private theorem checkedSuffix604 :
+    ∀ record ∈ records.drop 9664,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch604
+  rw [List.drop_drop]
+  exact checkedSuffix605
+
+private theorem checkedSuffix603 :
+    ∀ record ∈ records.drop 9648,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch603
+  rw [List.drop_drop]
+  exact checkedSuffix604
+
+private theorem checkedSuffix602 :
+    ∀ record ∈ records.drop 9632,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch602
+  rw [List.drop_drop]
+  exact checkedSuffix603
+
+private theorem checkedSuffix601 :
+    ∀ record ∈ records.drop 9616,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch601
+  rw [List.drop_drop]
+  exact checkedSuffix602
+
+private theorem checkedSuffix600 :
+    ∀ record ∈ records.drop 9600,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch600
+  rw [List.drop_drop]
+  exact checkedSuffix601
+
+private theorem checkedSuffix599 :
+    ∀ record ∈ records.drop 9584,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch599
+  rw [List.drop_drop]
+  exact checkedSuffix600
+
+private theorem checkedSuffix598 :
+    ∀ record ∈ records.drop 9568,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch598
+  rw [List.drop_drop]
+  exact checkedSuffix599
+
+private theorem checkedSuffix597 :
+    ∀ record ∈ records.drop 9552,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch597
+  rw [List.drop_drop]
+  exact checkedSuffix598
+
+private theorem checkedSuffix596 :
+    ∀ record ∈ records.drop 9536,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch596
+  rw [List.drop_drop]
+  exact checkedSuffix597
+
+private theorem checkedSuffix595 :
+    ∀ record ∈ records.drop 9520,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch595
+  rw [List.drop_drop]
+  exact checkedSuffix596
+
+private theorem checkedSuffix594 :
+    ∀ record ∈ records.drop 9504,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch594
+  rw [List.drop_drop]
+  exact checkedSuffix595
+
+private theorem checkedSuffix593 :
+    ∀ record ∈ records.drop 9488,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch593
+  rw [List.drop_drop]
+  exact checkedSuffix594
+
+private theorem checkedSuffix592 :
+    ∀ record ∈ records.drop 9472,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch592
+  rw [List.drop_drop]
+  exact checkedSuffix593
+
+private theorem checkedSuffix591 :
+    ∀ record ∈ records.drop 9456,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch591
+  rw [List.drop_drop]
+  exact checkedSuffix592
+
+private theorem checkedSuffix590 :
+    ∀ record ∈ records.drop 9440,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch590
+  rw [List.drop_drop]
+  exact checkedSuffix591
+
+private theorem checkedSuffix589 :
+    ∀ record ∈ records.drop 9424,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch589
+  rw [List.drop_drop]
+  exact checkedSuffix590
+
+private theorem checkedSuffix588 :
+    ∀ record ∈ records.drop 9408,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch588
+  rw [List.drop_drop]
+  exact checkedSuffix589
+
+private theorem checkedSuffix587 :
+    ∀ record ∈ records.drop 9392,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch587
+  rw [List.drop_drop]
+  exact checkedSuffix588
+
+private theorem checkedSuffix586 :
+    ∀ record ∈ records.drop 9376,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch586
+  rw [List.drop_drop]
+  exact checkedSuffix587
+
+private theorem checkedSuffix585 :
+    ∀ record ∈ records.drop 9360,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch585
+  rw [List.drop_drop]
+  exact checkedSuffix586
+
+private theorem checkedSuffix584 :
+    ∀ record ∈ records.drop 9344,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch584
+  rw [List.drop_drop]
+  exact checkedSuffix585
+
+private theorem checkedSuffix583 :
+    ∀ record ∈ records.drop 9328,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch583
+  rw [List.drop_drop]
+  exact checkedSuffix584
+
+private theorem checkedSuffix582 :
+    ∀ record ∈ records.drop 9312,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch582
+  rw [List.drop_drop]
+  exact checkedSuffix583
+
+private theorem checkedSuffix581 :
+    ∀ record ∈ records.drop 9296,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch581
+  rw [List.drop_drop]
+  exact checkedSuffix582
+
+private theorem checkedSuffix580 :
+    ∀ record ∈ records.drop 9280,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch580
+  rw [List.drop_drop]
+  exact checkedSuffix581
+
+private theorem checkedSuffix579 :
+    ∀ record ∈ records.drop 9264,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch579
+  rw [List.drop_drop]
+  exact checkedSuffix580
+
+private theorem checkedSuffix578 :
+    ∀ record ∈ records.drop 9248,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch578
+  rw [List.drop_drop]
+  exact checkedSuffix579
+
+private theorem checkedSuffix577 :
+    ∀ record ∈ records.drop 9232,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch577
+  rw [List.drop_drop]
+  exact checkedSuffix578
+
+private theorem checkedSuffix576 :
+    ∀ record ∈ records.drop 9216,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch576
+  rw [List.drop_drop]
+  exact checkedSuffix577
+
+private theorem checkedSuffix575 :
+    ∀ record ∈ records.drop 9200,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch575
+  rw [List.drop_drop]
+  exact checkedSuffix576
+
+private theorem checkedSuffix574 :
+    ∀ record ∈ records.drop 9184,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch574
+  rw [List.drop_drop]
+  exact checkedSuffix575
+
+private theorem checkedSuffix573 :
+    ∀ record ∈ records.drop 9168,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch573
+  rw [List.drop_drop]
+  exact checkedSuffix574
+
+private theorem checkedSuffix572 :
+    ∀ record ∈ records.drop 9152,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch572
+  rw [List.drop_drop]
+  exact checkedSuffix573
+
+private theorem checkedSuffix571 :
+    ∀ record ∈ records.drop 9136,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch571
+  rw [List.drop_drop]
+  exact checkedSuffix572
+
+private theorem checkedSuffix570 :
+    ∀ record ∈ records.drop 9120,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch570
+  rw [List.drop_drop]
+  exact checkedSuffix571
+
+private theorem checkedSuffix569 :
+    ∀ record ∈ records.drop 9104,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch569
+  rw [List.drop_drop]
+  exact checkedSuffix570
+
+private theorem checkedSuffix568 :
+    ∀ record ∈ records.drop 9088,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch568
+  rw [List.drop_drop]
+  exact checkedSuffix569
+
+private theorem checkedSuffix567 :
+    ∀ record ∈ records.drop 9072,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch567
+  rw [List.drop_drop]
+  exact checkedSuffix568
+
+private theorem checkedSuffix566 :
+    ∀ record ∈ records.drop 9056,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch566
+  rw [List.drop_drop]
+  exact checkedSuffix567
+
+private theorem checkedSuffix565 :
+    ∀ record ∈ records.drop 9040,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch565
+  rw [List.drop_drop]
+  exact checkedSuffix566
+
+private theorem checkedSuffix564 :
+    ∀ record ∈ records.drop 9024,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch564
+  rw [List.drop_drop]
+  exact checkedSuffix565
+
+private theorem checkedSuffix563 :
+    ∀ record ∈ records.drop 9008,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch563
+  rw [List.drop_drop]
+  exact checkedSuffix564
+
+private theorem checkedSuffix562 :
+    ∀ record ∈ records.drop 8992,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch562
+  rw [List.drop_drop]
+  exact checkedSuffix563
+
+private theorem checkedSuffix561 :
+    ∀ record ∈ records.drop 8976,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch561
+  rw [List.drop_drop]
+  exact checkedSuffix562
+
+private theorem checkedSuffix560 :
+    ∀ record ∈ records.drop 8960,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch560
+  rw [List.drop_drop]
+  exact checkedSuffix561
+
+private theorem checkedSuffix559 :
+    ∀ record ∈ records.drop 8944,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch559
+  rw [List.drop_drop]
+  exact checkedSuffix560
+
+private theorem checkedSuffix558 :
+    ∀ record ∈ records.drop 8928,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch558
+  rw [List.drop_drop]
+  exact checkedSuffix559
+
+private theorem checkedSuffix557 :
+    ∀ record ∈ records.drop 8912,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch557
+  rw [List.drop_drop]
+  exact checkedSuffix558
+
+private theorem checkedSuffix556 :
+    ∀ record ∈ records.drop 8896,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch556
+  rw [List.drop_drop]
+  exact checkedSuffix557
+
+private theorem checkedSuffix555 :
+    ∀ record ∈ records.drop 8880,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch555
+  rw [List.drop_drop]
+  exact checkedSuffix556
+
+private theorem checkedSuffix554 :
+    ∀ record ∈ records.drop 8864,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch554
+  rw [List.drop_drop]
+  exact checkedSuffix555
+
+private theorem checkedSuffix553 :
+    ∀ record ∈ records.drop 8848,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch553
+  rw [List.drop_drop]
+  exact checkedSuffix554
+
+private theorem checkedSuffix552 :
+    ∀ record ∈ records.drop 8832,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch552
+  rw [List.drop_drop]
+  exact checkedSuffix553
+
+private theorem checkedSuffix551 :
+    ∀ record ∈ records.drop 8816,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch551
+  rw [List.drop_drop]
+  exact checkedSuffix552
+
+private theorem checkedSuffix550 :
+    ∀ record ∈ records.drop 8800,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch550
+  rw [List.drop_drop]
+  exact checkedSuffix551
+
+private theorem checkedSuffix549 :
+    ∀ record ∈ records.drop 8784,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch549
+  rw [List.drop_drop]
+  exact checkedSuffix550
+
+private theorem checkedSuffix548 :
+    ∀ record ∈ records.drop 8768,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch548
+  rw [List.drop_drop]
+  exact checkedSuffix549
+
+private theorem checkedSuffix547 :
+    ∀ record ∈ records.drop 8752,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch547
+  rw [List.drop_drop]
+  exact checkedSuffix548
+
+private theorem checkedSuffix546 :
+    ∀ record ∈ records.drop 8736,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch546
+  rw [List.drop_drop]
+  exact checkedSuffix547
+
+private theorem checkedSuffix545 :
+    ∀ record ∈ records.drop 8720,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch545
+  rw [List.drop_drop]
+  exact checkedSuffix546
+
+private theorem checkedSuffix544 :
+    ∀ record ∈ records.drop 8704,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch544
+  rw [List.drop_drop]
+  exact checkedSuffix545
+
+private theorem checkedSuffix543 :
+    ∀ record ∈ records.drop 8688,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch543
+  rw [List.drop_drop]
+  exact checkedSuffix544
+
+private theorem checkedSuffix542 :
+    ∀ record ∈ records.drop 8672,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch542
+  rw [List.drop_drop]
+  exact checkedSuffix543
+
+private theorem checkedSuffix541 :
+    ∀ record ∈ records.drop 8656,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch541
+  rw [List.drop_drop]
+  exact checkedSuffix542
+
+private theorem checkedSuffix540 :
+    ∀ record ∈ records.drop 8640,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch540
+  rw [List.drop_drop]
+  exact checkedSuffix541
+
+private theorem checkedSuffix539 :
+    ∀ record ∈ records.drop 8624,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch539
+  rw [List.drop_drop]
+  exact checkedSuffix540
+
+private theorem checkedSuffix538 :
+    ∀ record ∈ records.drop 8608,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch538
+  rw [List.drop_drop]
+  exact checkedSuffix539
+
+private theorem checkedSuffix537 :
+    ∀ record ∈ records.drop 8592,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch537
+  rw [List.drop_drop]
+  exact checkedSuffix538
+
+private theorem checkedSuffix536 :
+    ∀ record ∈ records.drop 8576,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch536
+  rw [List.drop_drop]
+  exact checkedSuffix537
+
+private theorem checkedSuffix535 :
+    ∀ record ∈ records.drop 8560,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch535
+  rw [List.drop_drop]
+  exact checkedSuffix536
+
+private theorem checkedSuffix534 :
+    ∀ record ∈ records.drop 8544,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch534
+  rw [List.drop_drop]
+  exact checkedSuffix535
+
+private theorem checkedSuffix533 :
+    ∀ record ∈ records.drop 8528,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch533
+  rw [List.drop_drop]
+  exact checkedSuffix534
+
+private theorem checkedSuffix532 :
+    ∀ record ∈ records.drop 8512,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch532
+  rw [List.drop_drop]
+  exact checkedSuffix533
+
+private theorem checkedSuffix531 :
+    ∀ record ∈ records.drop 8496,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch531
+  rw [List.drop_drop]
+  exact checkedSuffix532
+
+private theorem checkedSuffix530 :
+    ∀ record ∈ records.drop 8480,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch530
+  rw [List.drop_drop]
+  exact checkedSuffix531
+
+private theorem checkedSuffix529 :
+    ∀ record ∈ records.drop 8464,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch529
+  rw [List.drop_drop]
+  exact checkedSuffix530
+
+private theorem checkedSuffix528 :
+    ∀ record ∈ records.drop 8448,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch528
+  rw [List.drop_drop]
+  exact checkedSuffix529
+
+private theorem checkedSuffix527 :
+    ∀ record ∈ records.drop 8432,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch527
+  rw [List.drop_drop]
+  exact checkedSuffix528
+
+private theorem checkedSuffix526 :
+    ∀ record ∈ records.drop 8416,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch526
+  rw [List.drop_drop]
+  exact checkedSuffix527
+
+private theorem checkedSuffix525 :
+    ∀ record ∈ records.drop 8400,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch525
+  rw [List.drop_drop]
+  exact checkedSuffix526
+
+private theorem checkedSuffix524 :
+    ∀ record ∈ records.drop 8384,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch524
+  rw [List.drop_drop]
+  exact checkedSuffix525
+
+private theorem checkedSuffix523 :
+    ∀ record ∈ records.drop 8368,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch523
+  rw [List.drop_drop]
+  exact checkedSuffix524
+
+private theorem checkedSuffix522 :
+    ∀ record ∈ records.drop 8352,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch522
+  rw [List.drop_drop]
+  exact checkedSuffix523
+
+private theorem checkedSuffix521 :
+    ∀ record ∈ records.drop 8336,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch521
+  rw [List.drop_drop]
+  exact checkedSuffix522
+
+private theorem checkedSuffix520 :
+    ∀ record ∈ records.drop 8320,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch520
+  rw [List.drop_drop]
+  exact checkedSuffix521
+
+private theorem checkedSuffix519 :
+    ∀ record ∈ records.drop 8304,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch519
+  rw [List.drop_drop]
+  exact checkedSuffix520
+
+private theorem checkedSuffix518 :
+    ∀ record ∈ records.drop 8288,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch518
+  rw [List.drop_drop]
+  exact checkedSuffix519
+
+private theorem checkedSuffix517 :
+    ∀ record ∈ records.drop 8272,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch517
+  rw [List.drop_drop]
+  exact checkedSuffix518
+
+private theorem checkedSuffix516 :
+    ∀ record ∈ records.drop 8256,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch516
+  rw [List.drop_drop]
+  exact checkedSuffix517
+
+private theorem checkedSuffix515 :
+    ∀ record ∈ records.drop 8240,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch515
+  rw [List.drop_drop]
+  exact checkedSuffix516
+
+private theorem checkedSuffix514 :
+    ∀ record ∈ records.drop 8224,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch514
+  rw [List.drop_drop]
+  exact checkedSuffix515
+
+private theorem checkedSuffix513 :
+    ∀ record ∈ records.drop 8208,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch513
+  rw [List.drop_drop]
+  exact checkedSuffix514
+
+private theorem checkedSuffix512 :
+    ∀ record ∈ records.drop 8192,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch512
+  rw [List.drop_drop]
+  exact checkedSuffix513
+
+private theorem checkedSuffix511 :
+    ∀ record ∈ records.drop 8176,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch511
+  rw [List.drop_drop]
+  exact checkedSuffix512
+
+private theorem checkedSuffix510 :
+    ∀ record ∈ records.drop 8160,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch510
+  rw [List.drop_drop]
+  exact checkedSuffix511
+
+private theorem checkedSuffix509 :
+    ∀ record ∈ records.drop 8144,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch509
+  rw [List.drop_drop]
+  exact checkedSuffix510
+
+private theorem checkedSuffix508 :
+    ∀ record ∈ records.drop 8128,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch508
+  rw [List.drop_drop]
+  exact checkedSuffix509
+
+private theorem checkedSuffix507 :
+    ∀ record ∈ records.drop 8112,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch507
+  rw [List.drop_drop]
+  exact checkedSuffix508
+
+private theorem checkedSuffix506 :
+    ∀ record ∈ records.drop 8096,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch506
+  rw [List.drop_drop]
+  exact checkedSuffix507
+
+private theorem checkedSuffix505 :
+    ∀ record ∈ records.drop 8080,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch505
+  rw [List.drop_drop]
+  exact checkedSuffix506
+
+private theorem checkedSuffix504 :
+    ∀ record ∈ records.drop 8064,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch504
+  rw [List.drop_drop]
+  exact checkedSuffix505
+
+private theorem checkedSuffix503 :
+    ∀ record ∈ records.drop 8048,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch503
+  rw [List.drop_drop]
+  exact checkedSuffix504
+
+private theorem checkedSuffix502 :
+    ∀ record ∈ records.drop 8032,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch502
+  rw [List.drop_drop]
+  exact checkedSuffix503
+
+private theorem checkedSuffix501 :
+    ∀ record ∈ records.drop 8016,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch501
+  rw [List.drop_drop]
+  exact checkedSuffix502
+
+private theorem checkedSuffix500 :
+    ∀ record ∈ records.drop 8000,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch500
+  rw [List.drop_drop]
+  exact checkedSuffix501
+
+private theorem checkedSuffix499 :
+    ∀ record ∈ records.drop 7984,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch499
+  rw [List.drop_drop]
+  exact checkedSuffix500
+
+private theorem checkedSuffix498 :
+    ∀ record ∈ records.drop 7968,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch498
+  rw [List.drop_drop]
+  exact checkedSuffix499
+
+private theorem checkedSuffix497 :
+    ∀ record ∈ records.drop 7952,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch497
+  rw [List.drop_drop]
+  exact checkedSuffix498
+
+private theorem checkedSuffix496 :
+    ∀ record ∈ records.drop 7936,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch496
+  rw [List.drop_drop]
+  exact checkedSuffix497
+
+private theorem checkedSuffix495 :
+    ∀ record ∈ records.drop 7920,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch495
+  rw [List.drop_drop]
+  exact checkedSuffix496
+
+private theorem checkedSuffix494 :
+    ∀ record ∈ records.drop 7904,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch494
+  rw [List.drop_drop]
+  exact checkedSuffix495
+
+private theorem checkedSuffix493 :
+    ∀ record ∈ records.drop 7888,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch493
+  rw [List.drop_drop]
+  exact checkedSuffix494
+
+private theorem checkedSuffix492 :
+    ∀ record ∈ records.drop 7872,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch492
+  rw [List.drop_drop]
+  exact checkedSuffix493
+
+private theorem checkedSuffix491 :
+    ∀ record ∈ records.drop 7856,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch491
+  rw [List.drop_drop]
+  exact checkedSuffix492
+
+private theorem checkedSuffix490 :
+    ∀ record ∈ records.drop 7840,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch490
+  rw [List.drop_drop]
+  exact checkedSuffix491
+
+private theorem checkedSuffix489 :
+    ∀ record ∈ records.drop 7824,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch489
+  rw [List.drop_drop]
+  exact checkedSuffix490
+
+private theorem checkedSuffix488 :
+    ∀ record ∈ records.drop 7808,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch488
+  rw [List.drop_drop]
+  exact checkedSuffix489
+
+private theorem checkedSuffix487 :
+    ∀ record ∈ records.drop 7792,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch487
+  rw [List.drop_drop]
+  exact checkedSuffix488
+
+private theorem checkedSuffix486 :
+    ∀ record ∈ records.drop 7776,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch486
+  rw [List.drop_drop]
+  exact checkedSuffix487
+
+private theorem checkedSuffix485 :
+    ∀ record ∈ records.drop 7760,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch485
+  rw [List.drop_drop]
+  exact checkedSuffix486
+
+private theorem checkedSuffix484 :
+    ∀ record ∈ records.drop 7744,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch484
+  rw [List.drop_drop]
+  exact checkedSuffix485
+
+private theorem checkedSuffix483 :
+    ∀ record ∈ records.drop 7728,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch483
+  rw [List.drop_drop]
+  exact checkedSuffix484
+
+private theorem checkedSuffix482 :
+    ∀ record ∈ records.drop 7712,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch482
+  rw [List.drop_drop]
+  exact checkedSuffix483
+
+private theorem checkedSuffix481 :
+    ∀ record ∈ records.drop 7696,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch481
+  rw [List.drop_drop]
+  exact checkedSuffix482
+
+private theorem checkedSuffix480 :
+    ∀ record ∈ records.drop 7680,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch480
+  rw [List.drop_drop]
+  exact checkedSuffix481
+
+private theorem checkedSuffix479 :
+    ∀ record ∈ records.drop 7664,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch479
+  rw [List.drop_drop]
+  exact checkedSuffix480
+
+private theorem checkedSuffix478 :
+    ∀ record ∈ records.drop 7648,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch478
+  rw [List.drop_drop]
+  exact checkedSuffix479
+
+private theorem checkedSuffix477 :
+    ∀ record ∈ records.drop 7632,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch477
+  rw [List.drop_drop]
+  exact checkedSuffix478
+
+private theorem checkedSuffix476 :
+    ∀ record ∈ records.drop 7616,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch476
+  rw [List.drop_drop]
+  exact checkedSuffix477
+
+private theorem checkedSuffix475 :
+    ∀ record ∈ records.drop 7600,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch475
+  rw [List.drop_drop]
+  exact checkedSuffix476
+
+private theorem checkedSuffix474 :
+    ∀ record ∈ records.drop 7584,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch474
+  rw [List.drop_drop]
+  exact checkedSuffix475
+
+private theorem checkedSuffix473 :
+    ∀ record ∈ records.drop 7568,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch473
+  rw [List.drop_drop]
+  exact checkedSuffix474
+
+private theorem checkedSuffix472 :
+    ∀ record ∈ records.drop 7552,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch472
+  rw [List.drop_drop]
+  exact checkedSuffix473
+
+private theorem checkedSuffix471 :
+    ∀ record ∈ records.drop 7536,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch471
+  rw [List.drop_drop]
+  exact checkedSuffix472
+
+private theorem checkedSuffix470 :
+    ∀ record ∈ records.drop 7520,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch470
+  rw [List.drop_drop]
+  exact checkedSuffix471
+
+private theorem checkedSuffix469 :
+    ∀ record ∈ records.drop 7504,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch469
+  rw [List.drop_drop]
+  exact checkedSuffix470
+
+private theorem checkedSuffix468 :
+    ∀ record ∈ records.drop 7488,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch468
+  rw [List.drop_drop]
+  exact checkedSuffix469
+
+private theorem checkedSuffix467 :
+    ∀ record ∈ records.drop 7472,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch467
+  rw [List.drop_drop]
+  exact checkedSuffix468
+
+private theorem checkedSuffix466 :
+    ∀ record ∈ records.drop 7456,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch466
+  rw [List.drop_drop]
+  exact checkedSuffix467
+
+private theorem checkedSuffix465 :
+    ∀ record ∈ records.drop 7440,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch465
+  rw [List.drop_drop]
+  exact checkedSuffix466
+
+private theorem checkedSuffix464 :
+    ∀ record ∈ records.drop 7424,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch464
+  rw [List.drop_drop]
+  exact checkedSuffix465
+
+private theorem checkedSuffix463 :
+    ∀ record ∈ records.drop 7408,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch463
+  rw [List.drop_drop]
+  exact checkedSuffix464
+
+private theorem checkedSuffix462 :
+    ∀ record ∈ records.drop 7392,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch462
+  rw [List.drop_drop]
+  exact checkedSuffix463
+
+private theorem checkedSuffix461 :
+    ∀ record ∈ records.drop 7376,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch461
+  rw [List.drop_drop]
+  exact checkedSuffix462
+
+private theorem checkedSuffix460 :
+    ∀ record ∈ records.drop 7360,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch460
+  rw [List.drop_drop]
+  exact checkedSuffix461
+
+private theorem checkedSuffix459 :
+    ∀ record ∈ records.drop 7344,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch459
+  rw [List.drop_drop]
+  exact checkedSuffix460
+
+private theorem checkedSuffix458 :
+    ∀ record ∈ records.drop 7328,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch458
+  rw [List.drop_drop]
+  exact checkedSuffix459
+
+private theorem checkedSuffix457 :
+    ∀ record ∈ records.drop 7312,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch457
+  rw [List.drop_drop]
+  exact checkedSuffix458
+
+private theorem checkedSuffix456 :
+    ∀ record ∈ records.drop 7296,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch456
+  rw [List.drop_drop]
+  exact checkedSuffix457
+
+private theorem checkedSuffix455 :
+    ∀ record ∈ records.drop 7280,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch455
+  rw [List.drop_drop]
+  exact checkedSuffix456
+
+private theorem checkedSuffix454 :
+    ∀ record ∈ records.drop 7264,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch454
+  rw [List.drop_drop]
+  exact checkedSuffix455
+
+private theorem checkedSuffix453 :
+    ∀ record ∈ records.drop 7248,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch453
+  rw [List.drop_drop]
+  exact checkedSuffix454
+
+private theorem checkedSuffix452 :
+    ∀ record ∈ records.drop 7232,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch452
+  rw [List.drop_drop]
+  exact checkedSuffix453
+
+private theorem checkedSuffix451 :
+    ∀ record ∈ records.drop 7216,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch451
+  rw [List.drop_drop]
+  exact checkedSuffix452
+
+private theorem checkedSuffix450 :
+    ∀ record ∈ records.drop 7200,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch450
+  rw [List.drop_drop]
+  exact checkedSuffix451
+
+private theorem checkedSuffix449 :
+    ∀ record ∈ records.drop 7184,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch449
+  rw [List.drop_drop]
+  exact checkedSuffix450
+
+private theorem checkedSuffix448 :
+    ∀ record ∈ records.drop 7168,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch448
+  rw [List.drop_drop]
+  exact checkedSuffix449
+
+private theorem checkedSuffix447 :
+    ∀ record ∈ records.drop 7152,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch447
+  rw [List.drop_drop]
+  exact checkedSuffix448
+
+private theorem checkedSuffix446 :
+    ∀ record ∈ records.drop 7136,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch446
+  rw [List.drop_drop]
+  exact checkedSuffix447
+
+private theorem checkedSuffix445 :
+    ∀ record ∈ records.drop 7120,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch445
+  rw [List.drop_drop]
+  exact checkedSuffix446
+
+private theorem checkedSuffix444 :
+    ∀ record ∈ records.drop 7104,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch444
+  rw [List.drop_drop]
+  exact checkedSuffix445
+
+private theorem checkedSuffix443 :
+    ∀ record ∈ records.drop 7088,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch443
+  rw [List.drop_drop]
+  exact checkedSuffix444
+
+private theorem checkedSuffix442 :
+    ∀ record ∈ records.drop 7072,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch442
+  rw [List.drop_drop]
+  exact checkedSuffix443
+
+private theorem checkedSuffix441 :
+    ∀ record ∈ records.drop 7056,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch441
+  rw [List.drop_drop]
+  exact checkedSuffix442
+
+private theorem checkedSuffix440 :
+    ∀ record ∈ records.drop 7040,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch440
+  rw [List.drop_drop]
+  exact checkedSuffix441
+
+private theorem checkedSuffix439 :
+    ∀ record ∈ records.drop 7024,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch439
+  rw [List.drop_drop]
+  exact checkedSuffix440
+
+private theorem checkedSuffix438 :
+    ∀ record ∈ records.drop 7008,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch438
+  rw [List.drop_drop]
+  exact checkedSuffix439
+
+private theorem checkedSuffix437 :
+    ∀ record ∈ records.drop 6992,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch437
+  rw [List.drop_drop]
+  exact checkedSuffix438
+
+private theorem checkedSuffix436 :
+    ∀ record ∈ records.drop 6976,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch436
+  rw [List.drop_drop]
+  exact checkedSuffix437
+
+private theorem checkedSuffix435 :
+    ∀ record ∈ records.drop 6960,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch435
+  rw [List.drop_drop]
+  exact checkedSuffix436
+
+private theorem checkedSuffix434 :
+    ∀ record ∈ records.drop 6944,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch434
+  rw [List.drop_drop]
+  exact checkedSuffix435
+
+private theorem checkedSuffix433 :
+    ∀ record ∈ records.drop 6928,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch433
+  rw [List.drop_drop]
+  exact checkedSuffix434
+
+private theorem checkedSuffix432 :
+    ∀ record ∈ records.drop 6912,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch432
+  rw [List.drop_drop]
+  exact checkedSuffix433
+
+private theorem checkedSuffix431 :
+    ∀ record ∈ records.drop 6896,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch431
+  rw [List.drop_drop]
+  exact checkedSuffix432
+
+private theorem checkedSuffix430 :
+    ∀ record ∈ records.drop 6880,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch430
+  rw [List.drop_drop]
+  exact checkedSuffix431
+
+private theorem checkedSuffix429 :
+    ∀ record ∈ records.drop 6864,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch429
+  rw [List.drop_drop]
+  exact checkedSuffix430
+
+private theorem checkedSuffix428 :
+    ∀ record ∈ records.drop 6848,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch428
+  rw [List.drop_drop]
+  exact checkedSuffix429
+
+private theorem checkedSuffix427 :
+    ∀ record ∈ records.drop 6832,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch427
+  rw [List.drop_drop]
+  exact checkedSuffix428
+
+private theorem checkedSuffix426 :
+    ∀ record ∈ records.drop 6816,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch426
+  rw [List.drop_drop]
+  exact checkedSuffix427
+
+private theorem checkedSuffix425 :
+    ∀ record ∈ records.drop 6800,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch425
+  rw [List.drop_drop]
+  exact checkedSuffix426
+
+private theorem checkedSuffix424 :
+    ∀ record ∈ records.drop 6784,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch424
+  rw [List.drop_drop]
+  exact checkedSuffix425
+
+private theorem checkedSuffix423 :
+    ∀ record ∈ records.drop 6768,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch423
+  rw [List.drop_drop]
+  exact checkedSuffix424
+
+private theorem checkedSuffix422 :
+    ∀ record ∈ records.drop 6752,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch422
+  rw [List.drop_drop]
+  exact checkedSuffix423
+
+private theorem checkedSuffix421 :
+    ∀ record ∈ records.drop 6736,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch421
+  rw [List.drop_drop]
+  exact checkedSuffix422
+
+private theorem checkedSuffix420 :
+    ∀ record ∈ records.drop 6720,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch420
+  rw [List.drop_drop]
+  exact checkedSuffix421
+
+private theorem checkedSuffix419 :
+    ∀ record ∈ records.drop 6704,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch419
+  rw [List.drop_drop]
+  exact checkedSuffix420
+
+private theorem checkedSuffix418 :
+    ∀ record ∈ records.drop 6688,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch418
+  rw [List.drop_drop]
+  exact checkedSuffix419
+
+private theorem checkedSuffix417 :
+    ∀ record ∈ records.drop 6672,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch417
+  rw [List.drop_drop]
+  exact checkedSuffix418
+
+private theorem checkedSuffix416 :
+    ∀ record ∈ records.drop 6656,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch416
+  rw [List.drop_drop]
+  exact checkedSuffix417
+
+private theorem checkedSuffix415 :
+    ∀ record ∈ records.drop 6640,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch415
+  rw [List.drop_drop]
+  exact checkedSuffix416
+
+private theorem checkedSuffix414 :
+    ∀ record ∈ records.drop 6624,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch414
+  rw [List.drop_drop]
+  exact checkedSuffix415
+
+private theorem checkedSuffix413 :
+    ∀ record ∈ records.drop 6608,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch413
+  rw [List.drop_drop]
+  exact checkedSuffix414
+
+private theorem checkedSuffix412 :
+    ∀ record ∈ records.drop 6592,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch412
+  rw [List.drop_drop]
+  exact checkedSuffix413
+
+private theorem checkedSuffix411 :
+    ∀ record ∈ records.drop 6576,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch411
+  rw [List.drop_drop]
+  exact checkedSuffix412
+
+private theorem checkedSuffix410 :
+    ∀ record ∈ records.drop 6560,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch410
+  rw [List.drop_drop]
+  exact checkedSuffix411
+
+private theorem checkedSuffix409 :
+    ∀ record ∈ records.drop 6544,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch409
+  rw [List.drop_drop]
+  exact checkedSuffix410
+
+private theorem checkedSuffix408 :
+    ∀ record ∈ records.drop 6528,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch408
+  rw [List.drop_drop]
+  exact checkedSuffix409
+
+private theorem checkedSuffix407 :
+    ∀ record ∈ records.drop 6512,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch407
+  rw [List.drop_drop]
+  exact checkedSuffix408
+
+private theorem checkedSuffix406 :
+    ∀ record ∈ records.drop 6496,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch406
+  rw [List.drop_drop]
+  exact checkedSuffix407
+
+private theorem checkedSuffix405 :
+    ∀ record ∈ records.drop 6480,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch405
+  rw [List.drop_drop]
+  exact checkedSuffix406
+
+private theorem checkedSuffix404 :
+    ∀ record ∈ records.drop 6464,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch404
+  rw [List.drop_drop]
+  exact checkedSuffix405
+
+private theorem checkedSuffix403 :
+    ∀ record ∈ records.drop 6448,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch403
+  rw [List.drop_drop]
+  exact checkedSuffix404
+
+private theorem checkedSuffix402 :
+    ∀ record ∈ records.drop 6432,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch402
+  rw [List.drop_drop]
+  exact checkedSuffix403
+
+private theorem checkedSuffix401 :
+    ∀ record ∈ records.drop 6416,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch401
+  rw [List.drop_drop]
+  exact checkedSuffix402
+
+private theorem checkedSuffix400 :
+    ∀ record ∈ records.drop 6400,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedPilot400
+  rw [List.drop_drop]
+  exact checkedSuffix401
+
+private theorem checkedSuffix399 :
+    ∀ record ∈ records.drop 6384,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch399
+  rw [List.drop_drop]
+  exact checkedSuffix400
+
+private theorem checkedSuffix398 :
+    ∀ record ∈ records.drop 6368,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch398
+  rw [List.drop_drop]
+  exact checkedSuffix399
+
+private theorem checkedSuffix397 :
+    ∀ record ∈ records.drop 6352,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch397
+  rw [List.drop_drop]
+  exact checkedSuffix398
+
+private theorem checkedSuffix396 :
+    ∀ record ∈ records.drop 6336,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch396
+  rw [List.drop_drop]
+  exact checkedSuffix397
+
+private theorem checkedSuffix395 :
+    ∀ record ∈ records.drop 6320,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch395
+  rw [List.drop_drop]
+  exact checkedSuffix396
+
+private theorem checkedSuffix394 :
+    ∀ record ∈ records.drop 6304,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch394
+  rw [List.drop_drop]
+  exact checkedSuffix395
+
+private theorem checkedSuffix393 :
+    ∀ record ∈ records.drop 6288,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch393
+  rw [List.drop_drop]
+  exact checkedSuffix394
+
+private theorem checkedSuffix392 :
+    ∀ record ∈ records.drop 6272,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch392
+  rw [List.drop_drop]
+  exact checkedSuffix393
+
+private theorem checkedSuffix391 :
+    ∀ record ∈ records.drop 6256,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch391
+  rw [List.drop_drop]
+  exact checkedSuffix392
+
+private theorem checkedSuffix390 :
+    ∀ record ∈ records.drop 6240,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch390
+  rw [List.drop_drop]
+  exact checkedSuffix391
+
+private theorem checkedSuffix389 :
+    ∀ record ∈ records.drop 6224,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch389
+  rw [List.drop_drop]
+  exact checkedSuffix390
+
+private theorem checkedSuffix388 :
+    ∀ record ∈ records.drop 6208,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch388
+  rw [List.drop_drop]
+  exact checkedSuffix389
+
+private theorem checkedSuffix387 :
+    ∀ record ∈ records.drop 6192,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch387
+  rw [List.drop_drop]
+  exact checkedSuffix388
+
+private theorem checkedSuffix386 :
+    ∀ record ∈ records.drop 6176,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch386
+  rw [List.drop_drop]
+  exact checkedSuffix387
+
+private theorem checkedSuffix385 :
+    ∀ record ∈ records.drop 6160,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch385
+  rw [List.drop_drop]
+  exact checkedSuffix386
+
+private theorem checkedSuffix384 :
+    ∀ record ∈ records.drop 6144,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch384
+  rw [List.drop_drop]
+  exact checkedSuffix385
+
+private theorem checkedSuffix383 :
+    ∀ record ∈ records.drop 6128,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch383
+  rw [List.drop_drop]
+  exact checkedSuffix384
+
+private theorem checkedSuffix382 :
+    ∀ record ∈ records.drop 6112,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch382
+  rw [List.drop_drop]
+  exact checkedSuffix383
+
+private theorem checkedSuffix381 :
+    ∀ record ∈ records.drop 6096,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch381
+  rw [List.drop_drop]
+  exact checkedSuffix382
+
+private theorem checkedSuffix380 :
+    ∀ record ∈ records.drop 6080,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch380
+  rw [List.drop_drop]
+  exact checkedSuffix381
+
+private theorem checkedSuffix379 :
+    ∀ record ∈ records.drop 6064,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch379
+  rw [List.drop_drop]
+  exact checkedSuffix380
+
+private theorem checkedSuffix378 :
+    ∀ record ∈ records.drop 6048,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch378
+  rw [List.drop_drop]
+  exact checkedSuffix379
+
+private theorem checkedSuffix377 :
+    ∀ record ∈ records.drop 6032,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch377
+  rw [List.drop_drop]
+  exact checkedSuffix378
+
+private theorem checkedSuffix376 :
+    ∀ record ∈ records.drop 6016,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch376
+  rw [List.drop_drop]
+  exact checkedSuffix377
+
+private theorem checkedSuffix375 :
+    ∀ record ∈ records.drop 6000,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch375
+  rw [List.drop_drop]
+  exact checkedSuffix376
+
+private theorem checkedSuffix374 :
+    ∀ record ∈ records.drop 5984,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch374
+  rw [List.drop_drop]
+  exact checkedSuffix375
+
+private theorem checkedSuffix373 :
+    ∀ record ∈ records.drop 5968,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch373
+  rw [List.drop_drop]
+  exact checkedSuffix374
+
+private theorem checkedSuffix372 :
+    ∀ record ∈ records.drop 5952,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch372
+  rw [List.drop_drop]
+  exact checkedSuffix373
+
+private theorem checkedSuffix371 :
+    ∀ record ∈ records.drop 5936,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch371
+  rw [List.drop_drop]
+  exact checkedSuffix372
+
+private theorem checkedSuffix370 :
+    ∀ record ∈ records.drop 5920,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch370
+  rw [List.drop_drop]
+  exact checkedSuffix371
+
+private theorem checkedSuffix369 :
+    ∀ record ∈ records.drop 5904,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch369
+  rw [List.drop_drop]
+  exact checkedSuffix370
+
+private theorem checkedSuffix368 :
+    ∀ record ∈ records.drop 5888,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch368
+  rw [List.drop_drop]
+  exact checkedSuffix369
+
+private theorem checkedSuffix367 :
+    ∀ record ∈ records.drop 5872,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch367
+  rw [List.drop_drop]
+  exact checkedSuffix368
+
+private theorem checkedSuffix366 :
+    ∀ record ∈ records.drop 5856,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch366
+  rw [List.drop_drop]
+  exact checkedSuffix367
+
+private theorem checkedSuffix365 :
+    ∀ record ∈ records.drop 5840,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch365
+  rw [List.drop_drop]
+  exact checkedSuffix366
+
+private theorem checkedSuffix364 :
+    ∀ record ∈ records.drop 5824,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch364
+  rw [List.drop_drop]
+  exact checkedSuffix365
+
+private theorem checkedSuffix363 :
+    ∀ record ∈ records.drop 5808,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch363
+  rw [List.drop_drop]
+  exact checkedSuffix364
+
+private theorem checkedSuffix362 :
+    ∀ record ∈ records.drop 5792,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch362
+  rw [List.drop_drop]
+  exact checkedSuffix363
+
+private theorem checkedSuffix361 :
+    ∀ record ∈ records.drop 5776,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch361
+  rw [List.drop_drop]
+  exact checkedSuffix362
+
+private theorem checkedSuffix360 :
+    ∀ record ∈ records.drop 5760,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch360
+  rw [List.drop_drop]
+  exact checkedSuffix361
+
+private theorem checkedSuffix359 :
+    ∀ record ∈ records.drop 5744,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch359
+  rw [List.drop_drop]
+  exact checkedSuffix360
+
+private theorem checkedSuffix358 :
+    ∀ record ∈ records.drop 5728,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch358
+  rw [List.drop_drop]
+  exact checkedSuffix359
+
+private theorem checkedSuffix357 :
+    ∀ record ∈ records.drop 5712,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch357
+  rw [List.drop_drop]
+  exact checkedSuffix358
+
+private theorem checkedSuffix356 :
+    ∀ record ∈ records.drop 5696,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch356
+  rw [List.drop_drop]
+  exact checkedSuffix357
+
+private theorem checkedSuffix355 :
+    ∀ record ∈ records.drop 5680,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch355
+  rw [List.drop_drop]
+  exact checkedSuffix356
+
+private theorem checkedSuffix354 :
+    ∀ record ∈ records.drop 5664,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch354
+  rw [List.drop_drop]
+  exact checkedSuffix355
+
+private theorem checkedSuffix353 :
+    ∀ record ∈ records.drop 5648,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch353
+  rw [List.drop_drop]
+  exact checkedSuffix354
+
+private theorem checkedSuffix352 :
+    ∀ record ∈ records.drop 5632,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch352
+  rw [List.drop_drop]
+  exact checkedSuffix353
+
+private theorem checkedSuffix351 :
+    ∀ record ∈ records.drop 5616,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch351
+  rw [List.drop_drop]
+  exact checkedSuffix352
+
+private theorem checkedSuffix350 :
+    ∀ record ∈ records.drop 5600,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch350
+  rw [List.drop_drop]
+  exact checkedSuffix351
+
+private theorem checkedSuffix349 :
+    ∀ record ∈ records.drop 5584,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch349
+  rw [List.drop_drop]
+  exact checkedSuffix350
+
+private theorem checkedSuffix348 :
+    ∀ record ∈ records.drop 5568,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch348
+  rw [List.drop_drop]
+  exact checkedSuffix349
+
+private theorem checkedSuffix347 :
+    ∀ record ∈ records.drop 5552,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch347
+  rw [List.drop_drop]
+  exact checkedSuffix348
+
+private theorem checkedSuffix346 :
+    ∀ record ∈ records.drop 5536,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch346
+  rw [List.drop_drop]
+  exact checkedSuffix347
+
+private theorem checkedSuffix345 :
+    ∀ record ∈ records.drop 5520,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch345
+  rw [List.drop_drop]
+  exact checkedSuffix346
+
+private theorem checkedSuffix344 :
+    ∀ record ∈ records.drop 5504,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch344
+  rw [List.drop_drop]
+  exact checkedSuffix345
+
+private theorem checkedSuffix343 :
+    ∀ record ∈ records.drop 5488,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch343
+  rw [List.drop_drop]
+  exact checkedSuffix344
+
+private theorem checkedSuffix342 :
+    ∀ record ∈ records.drop 5472,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch342
+  rw [List.drop_drop]
+  exact checkedSuffix343
+
+private theorem checkedSuffix341 :
+    ∀ record ∈ records.drop 5456,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch341
+  rw [List.drop_drop]
+  exact checkedSuffix342
+
+private theorem checkedSuffix340 :
+    ∀ record ∈ records.drop 5440,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch340
+  rw [List.drop_drop]
+  exact checkedSuffix341
+
+private theorem checkedSuffix339 :
+    ∀ record ∈ records.drop 5424,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch339
+  rw [List.drop_drop]
+  exact checkedSuffix340
+
+private theorem checkedSuffix338 :
+    ∀ record ∈ records.drop 5408,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch338
+  rw [List.drop_drop]
+  exact checkedSuffix339
+
+private theorem checkedSuffix337 :
+    ∀ record ∈ records.drop 5392,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch337
+  rw [List.drop_drop]
+  exact checkedSuffix338
+
+private theorem checkedSuffix336 :
+    ∀ record ∈ records.drop 5376,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch336
+  rw [List.drop_drop]
+  exact checkedSuffix337
+
+private theorem checkedSuffix335 :
+    ∀ record ∈ records.drop 5360,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch335
+  rw [List.drop_drop]
+  exact checkedSuffix336
+
+private theorem checkedSuffix334 :
+    ∀ record ∈ records.drop 5344,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch334
+  rw [List.drop_drop]
+  exact checkedSuffix335
+
+private theorem checkedSuffix333 :
+    ∀ record ∈ records.drop 5328,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch333
+  rw [List.drop_drop]
+  exact checkedSuffix334
+
+private theorem checkedSuffix332 :
+    ∀ record ∈ records.drop 5312,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch332
+  rw [List.drop_drop]
+  exact checkedSuffix333
+
+private theorem checkedSuffix331 :
+    ∀ record ∈ records.drop 5296,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch331
+  rw [List.drop_drop]
+  exact checkedSuffix332
+
+private theorem checkedSuffix330 :
+    ∀ record ∈ records.drop 5280,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch330
+  rw [List.drop_drop]
+  exact checkedSuffix331
+
+private theorem checkedSuffix329 :
+    ∀ record ∈ records.drop 5264,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch329
+  rw [List.drop_drop]
+  exact checkedSuffix330
+
+private theorem checkedSuffix328 :
+    ∀ record ∈ records.drop 5248,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch328
+  rw [List.drop_drop]
+  exact checkedSuffix329
+
+private theorem checkedSuffix327 :
+    ∀ record ∈ records.drop 5232,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch327
+  rw [List.drop_drop]
+  exact checkedSuffix328
+
+private theorem checkedSuffix326 :
+    ∀ record ∈ records.drop 5216,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch326
+  rw [List.drop_drop]
+  exact checkedSuffix327
+
+private theorem checkedSuffix325 :
+    ∀ record ∈ records.drop 5200,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch325
+  rw [List.drop_drop]
+  exact checkedSuffix326
+
+private theorem checkedSuffix324 :
+    ∀ record ∈ records.drop 5184,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch324
+  rw [List.drop_drop]
+  exact checkedSuffix325
+
+private theorem checkedSuffix323 :
+    ∀ record ∈ records.drop 5168,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch323
+  rw [List.drop_drop]
+  exact checkedSuffix324
+
+private theorem checkedSuffix322 :
+    ∀ record ∈ records.drop 5152,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch322
+  rw [List.drop_drop]
+  exact checkedSuffix323
+
+private theorem checkedSuffix321 :
+    ∀ record ∈ records.drop 5136,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch321
+  rw [List.drop_drop]
+  exact checkedSuffix322
+
+private theorem checkedSuffix320 :
+    ∀ record ∈ records.drop 5120,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch320
+  rw [List.drop_drop]
+  exact checkedSuffix321
+
+private theorem checkedSuffix319 :
+    ∀ record ∈ records.drop 5104,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch319
+  rw [List.drop_drop]
+  exact checkedSuffix320
+
+private theorem checkedSuffix318 :
+    ∀ record ∈ records.drop 5088,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch318
+  rw [List.drop_drop]
+  exact checkedSuffix319
+
+private theorem checkedSuffix317 :
+    ∀ record ∈ records.drop 5072,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch317
+  rw [List.drop_drop]
+  exact checkedSuffix318
+
+private theorem checkedSuffix316 :
+    ∀ record ∈ records.drop 5056,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch316
+  rw [List.drop_drop]
+  exact checkedSuffix317
+
+private theorem checkedSuffix315 :
+    ∀ record ∈ records.drop 5040,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch315
+  rw [List.drop_drop]
+  exact checkedSuffix316
+
+private theorem checkedSuffix314 :
+    ∀ record ∈ records.drop 5024,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch314
+  rw [List.drop_drop]
+  exact checkedSuffix315
+
+private theorem checkedSuffix313 :
+    ∀ record ∈ records.drop 5008,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch313
+  rw [List.drop_drop]
+  exact checkedSuffix314
+
+private theorem checkedSuffix312 :
+    ∀ record ∈ records.drop 4992,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch312
+  rw [List.drop_drop]
+  exact checkedSuffix313
+
+private theorem checkedSuffix311 :
+    ∀ record ∈ records.drop 4976,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch311
+  rw [List.drop_drop]
+  exact checkedSuffix312
+
+private theorem checkedSuffix310 :
+    ∀ record ∈ records.drop 4960,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch310
+  rw [List.drop_drop]
+  exact checkedSuffix311
+
+private theorem checkedSuffix309 :
+    ∀ record ∈ records.drop 4944,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch309
+  rw [List.drop_drop]
+  exact checkedSuffix310
+
+private theorem checkedSuffix308 :
+    ∀ record ∈ records.drop 4928,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch308
+  rw [List.drop_drop]
+  exact checkedSuffix309
+
+private theorem checkedSuffix307 :
+    ∀ record ∈ records.drop 4912,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch307
+  rw [List.drop_drop]
+  exact checkedSuffix308
+
+private theorem checkedSuffix306 :
+    ∀ record ∈ records.drop 4896,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch306
+  rw [List.drop_drop]
+  exact checkedSuffix307
+
+private theorem checkedSuffix305 :
+    ∀ record ∈ records.drop 4880,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch305
+  rw [List.drop_drop]
+  exact checkedSuffix306
+
+private theorem checkedSuffix304 :
+    ∀ record ∈ records.drop 4864,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch304
+  rw [List.drop_drop]
+  exact checkedSuffix305
+
+private theorem checkedSuffix303 :
+    ∀ record ∈ records.drop 4848,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch303
+  rw [List.drop_drop]
+  exact checkedSuffix304
+
+private theorem checkedSuffix302 :
+    ∀ record ∈ records.drop 4832,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch302
+  rw [List.drop_drop]
+  exact checkedSuffix303
+
+private theorem checkedSuffix301 :
+    ∀ record ∈ records.drop 4816,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch301
+  rw [List.drop_drop]
+  exact checkedSuffix302
+
+private theorem checkedSuffix300 :
+    ∀ record ∈ records.drop 4800,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch300
+  rw [List.drop_drop]
+  exact checkedSuffix301
+
+private theorem checkedSuffix299 :
+    ∀ record ∈ records.drop 4784,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch299
+  rw [List.drop_drop]
+  exact checkedSuffix300
+
+private theorem checkedSuffix298 :
+    ∀ record ∈ records.drop 4768,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch298
+  rw [List.drop_drop]
+  exact checkedSuffix299
+
+private theorem checkedSuffix297 :
+    ∀ record ∈ records.drop 4752,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch297
+  rw [List.drop_drop]
+  exact checkedSuffix298
+
+private theorem checkedSuffix296 :
+    ∀ record ∈ records.drop 4736,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch296
+  rw [List.drop_drop]
+  exact checkedSuffix297
+
+private theorem checkedSuffix295 :
+    ∀ record ∈ records.drop 4720,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch295
+  rw [List.drop_drop]
+  exact checkedSuffix296
+
+private theorem checkedSuffix294 :
+    ∀ record ∈ records.drop 4704,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch294
+  rw [List.drop_drop]
+  exact checkedSuffix295
+
+private theorem checkedSuffix293 :
+    ∀ record ∈ records.drop 4688,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch293
+  rw [List.drop_drop]
+  exact checkedSuffix294
+
+private theorem checkedSuffix292 :
+    ∀ record ∈ records.drop 4672,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch292
+  rw [List.drop_drop]
+  exact checkedSuffix293
+
+private theorem checkedSuffix291 :
+    ∀ record ∈ records.drop 4656,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch291
+  rw [List.drop_drop]
+  exact checkedSuffix292
+
+private theorem checkedSuffix290 :
+    ∀ record ∈ records.drop 4640,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch290
+  rw [List.drop_drop]
+  exact checkedSuffix291
+
+private theorem checkedSuffix289 :
+    ∀ record ∈ records.drop 4624,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch289
+  rw [List.drop_drop]
+  exact checkedSuffix290
+
+private theorem checkedSuffix288 :
+    ∀ record ∈ records.drop 4608,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch288
+  rw [List.drop_drop]
+  exact checkedSuffix289
+
+private theorem checkedSuffix287 :
+    ∀ record ∈ records.drop 4592,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch287
+  rw [List.drop_drop]
+  exact checkedSuffix288
+
+private theorem checkedSuffix286 :
+    ∀ record ∈ records.drop 4576,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch286
+  rw [List.drop_drop]
+  exact checkedSuffix287
+
+private theorem checkedSuffix285 :
+    ∀ record ∈ records.drop 4560,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch285
+  rw [List.drop_drop]
+  exact checkedSuffix286
+
+private theorem checkedSuffix284 :
+    ∀ record ∈ records.drop 4544,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch284
+  rw [List.drop_drop]
+  exact checkedSuffix285
+
+private theorem checkedSuffix283 :
+    ∀ record ∈ records.drop 4528,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch283
+  rw [List.drop_drop]
+  exact checkedSuffix284
+
+private theorem checkedSuffix282 :
+    ∀ record ∈ records.drop 4512,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch282
+  rw [List.drop_drop]
+  exact checkedSuffix283
+
+private theorem checkedSuffix281 :
+    ∀ record ∈ records.drop 4496,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch281
+  rw [List.drop_drop]
+  exact checkedSuffix282
+
+private theorem checkedSuffix280 :
+    ∀ record ∈ records.drop 4480,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch280
+  rw [List.drop_drop]
+  exact checkedSuffix281
+
+private theorem checkedSuffix279 :
+    ∀ record ∈ records.drop 4464,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch279
+  rw [List.drop_drop]
+  exact checkedSuffix280
+
+private theorem checkedSuffix278 :
+    ∀ record ∈ records.drop 4448,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch278
+  rw [List.drop_drop]
+  exact checkedSuffix279
+
+private theorem checkedSuffix277 :
+    ∀ record ∈ records.drop 4432,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch277
+  rw [List.drop_drop]
+  exact checkedSuffix278
+
+private theorem checkedSuffix276 :
+    ∀ record ∈ records.drop 4416,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch276
+  rw [List.drop_drop]
+  exact checkedSuffix277
+
+private theorem checkedSuffix275 :
+    ∀ record ∈ records.drop 4400,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch275
+  rw [List.drop_drop]
+  exact checkedSuffix276
+
+private theorem checkedSuffix274 :
+    ∀ record ∈ records.drop 4384,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch274
+  rw [List.drop_drop]
+  exact checkedSuffix275
+
+private theorem checkedSuffix273 :
+    ∀ record ∈ records.drop 4368,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch273
+  rw [List.drop_drop]
+  exact checkedSuffix274
+
+private theorem checkedSuffix272 :
+    ∀ record ∈ records.drop 4352,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch272
+  rw [List.drop_drop]
+  exact checkedSuffix273
+
+private theorem checkedSuffix271 :
+    ∀ record ∈ records.drop 4336,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch271
+  rw [List.drop_drop]
+  exact checkedSuffix272
+
+private theorem checkedSuffix270 :
+    ∀ record ∈ records.drop 4320,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch270
+  rw [List.drop_drop]
+  exact checkedSuffix271
+
+private theorem checkedSuffix269 :
+    ∀ record ∈ records.drop 4304,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch269
+  rw [List.drop_drop]
+  exact checkedSuffix270
+
+private theorem checkedSuffix268 :
+    ∀ record ∈ records.drop 4288,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch268
+  rw [List.drop_drop]
+  exact checkedSuffix269
+
+private theorem checkedSuffix267 :
+    ∀ record ∈ records.drop 4272,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch267
+  rw [List.drop_drop]
+  exact checkedSuffix268
+
+private theorem checkedSuffix266 :
+    ∀ record ∈ records.drop 4256,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch266
+  rw [List.drop_drop]
+  exact checkedSuffix267
+
+private theorem checkedSuffix265 :
+    ∀ record ∈ records.drop 4240,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch265
+  rw [List.drop_drop]
+  exact checkedSuffix266
+
+private theorem checkedSuffix264 :
+    ∀ record ∈ records.drop 4224,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch264
+  rw [List.drop_drop]
+  exact checkedSuffix265
+
+private theorem checkedSuffix263 :
+    ∀ record ∈ records.drop 4208,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch263
+  rw [List.drop_drop]
+  exact checkedSuffix264
+
+private theorem checkedSuffix262 :
+    ∀ record ∈ records.drop 4192,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch262
+  rw [List.drop_drop]
+  exact checkedSuffix263
+
+private theorem checkedSuffix261 :
+    ∀ record ∈ records.drop 4176,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch261
+  rw [List.drop_drop]
+  exact checkedSuffix262
+
+private theorem checkedSuffix260 :
+    ∀ record ∈ records.drop 4160,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch260
+  rw [List.drop_drop]
+  exact checkedSuffix261
+
+private theorem checkedSuffix259 :
+    ∀ record ∈ records.drop 4144,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch259
+  rw [List.drop_drop]
+  exact checkedSuffix260
+
+private theorem checkedSuffix258 :
+    ∀ record ∈ records.drop 4128,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch258
+  rw [List.drop_drop]
+  exact checkedSuffix259
+
+private theorem checkedSuffix257 :
+    ∀ record ∈ records.drop 4112,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch257
+  rw [List.drop_drop]
+  exact checkedSuffix258
+
+private theorem checkedSuffix256 :
+    ∀ record ∈ records.drop 4096,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch256
+  rw [List.drop_drop]
+  exact checkedSuffix257
+
+private theorem checkedSuffix255 :
+    ∀ record ∈ records.drop 4080,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch255
+  rw [List.drop_drop]
+  exact checkedSuffix256
+
+private theorem checkedSuffix254 :
+    ∀ record ∈ records.drop 4064,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch254
+  rw [List.drop_drop]
+  exact checkedSuffix255
+
+private theorem checkedSuffix253 :
+    ∀ record ∈ records.drop 4048,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch253
+  rw [List.drop_drop]
+  exact checkedSuffix254
+
+private theorem checkedSuffix252 :
+    ∀ record ∈ records.drop 4032,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch252
+  rw [List.drop_drop]
+  exact checkedSuffix253
+
+private theorem checkedSuffix251 :
+    ∀ record ∈ records.drop 4016,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch251
+  rw [List.drop_drop]
+  exact checkedSuffix252
+
+private theorem checkedSuffix250 :
+    ∀ record ∈ records.drop 4000,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch250
+  rw [List.drop_drop]
+  exact checkedSuffix251
+
+private theorem checkedSuffix249 :
+    ∀ record ∈ records.drop 3984,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch249
+  rw [List.drop_drop]
+  exact checkedSuffix250
+
+private theorem checkedSuffix248 :
+    ∀ record ∈ records.drop 3968,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch248
+  rw [List.drop_drop]
+  exact checkedSuffix249
+
+private theorem checkedSuffix247 :
+    ∀ record ∈ records.drop 3952,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch247
+  rw [List.drop_drop]
+  exact checkedSuffix248
+
+private theorem checkedSuffix246 :
+    ∀ record ∈ records.drop 3936,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch246
+  rw [List.drop_drop]
+  exact checkedSuffix247
+
+private theorem checkedSuffix245 :
+    ∀ record ∈ records.drop 3920,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch245
+  rw [List.drop_drop]
+  exact checkedSuffix246
+
+private theorem checkedSuffix244 :
+    ∀ record ∈ records.drop 3904,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch244
+  rw [List.drop_drop]
+  exact checkedSuffix245
+
+private theorem checkedSuffix243 :
+    ∀ record ∈ records.drop 3888,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch243
+  rw [List.drop_drop]
+  exact checkedSuffix244
+
+private theorem checkedSuffix242 :
+    ∀ record ∈ records.drop 3872,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch242
+  rw [List.drop_drop]
+  exact checkedSuffix243
+
+private theorem checkedSuffix241 :
+    ∀ record ∈ records.drop 3856,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch241
+  rw [List.drop_drop]
+  exact checkedSuffix242
+
+private theorem checkedSuffix240 :
+    ∀ record ∈ records.drop 3840,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch240
+  rw [List.drop_drop]
+  exact checkedSuffix241
+
+private theorem checkedSuffix239 :
+    ∀ record ∈ records.drop 3824,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch239
+  rw [List.drop_drop]
+  exact checkedSuffix240
+
+private theorem checkedSuffix238 :
+    ∀ record ∈ records.drop 3808,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch238
+  rw [List.drop_drop]
+  exact checkedSuffix239
+
+private theorem checkedSuffix237 :
+    ∀ record ∈ records.drop 3792,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch237
+  rw [List.drop_drop]
+  exact checkedSuffix238
+
+private theorem checkedSuffix236 :
+    ∀ record ∈ records.drop 3776,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch236
+  rw [List.drop_drop]
+  exact checkedSuffix237
+
+private theorem checkedSuffix235 :
+    ∀ record ∈ records.drop 3760,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch235
+  rw [List.drop_drop]
+  exact checkedSuffix236
+
+private theorem checkedSuffix234 :
+    ∀ record ∈ records.drop 3744,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch234
+  rw [List.drop_drop]
+  exact checkedSuffix235
+
+private theorem checkedSuffix233 :
+    ∀ record ∈ records.drop 3728,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch233
+  rw [List.drop_drop]
+  exact checkedSuffix234
+
+private theorem checkedSuffix232 :
+    ∀ record ∈ records.drop 3712,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch232
+  rw [List.drop_drop]
+  exact checkedSuffix233
+
+private theorem checkedSuffix231 :
+    ∀ record ∈ records.drop 3696,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch231
+  rw [List.drop_drop]
+  exact checkedSuffix232
+
+private theorem checkedSuffix230 :
+    ∀ record ∈ records.drop 3680,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch230
+  rw [List.drop_drop]
+  exact checkedSuffix231
+
+private theorem checkedSuffix229 :
+    ∀ record ∈ records.drop 3664,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch229
+  rw [List.drop_drop]
+  exact checkedSuffix230
+
+private theorem checkedSuffix228 :
+    ∀ record ∈ records.drop 3648,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch228
+  rw [List.drop_drop]
+  exact checkedSuffix229
+
+private theorem checkedSuffix227 :
+    ∀ record ∈ records.drop 3632,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch227
+  rw [List.drop_drop]
+  exact checkedSuffix228
+
+private theorem checkedSuffix226 :
+    ∀ record ∈ records.drop 3616,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch226
+  rw [List.drop_drop]
+  exact checkedSuffix227
+
+private theorem checkedSuffix225 :
+    ∀ record ∈ records.drop 3600,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch225
+  rw [List.drop_drop]
+  exact checkedSuffix226
+
+private theorem checkedSuffix224 :
+    ∀ record ∈ records.drop 3584,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch224
+  rw [List.drop_drop]
+  exact checkedSuffix225
+
+private theorem checkedSuffix223 :
+    ∀ record ∈ records.drop 3568,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch223
+  rw [List.drop_drop]
+  exact checkedSuffix224
+
+private theorem checkedSuffix222 :
+    ∀ record ∈ records.drop 3552,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch222
+  rw [List.drop_drop]
+  exact checkedSuffix223
+
+private theorem checkedSuffix221 :
+    ∀ record ∈ records.drop 3536,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch221
+  rw [List.drop_drop]
+  exact checkedSuffix222
+
+private theorem checkedSuffix220 :
+    ∀ record ∈ records.drop 3520,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch220
+  rw [List.drop_drop]
+  exact checkedSuffix221
+
+private theorem checkedSuffix219 :
+    ∀ record ∈ records.drop 3504,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch219
+  rw [List.drop_drop]
+  exact checkedSuffix220
+
+private theorem checkedSuffix218 :
+    ∀ record ∈ records.drop 3488,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch218
+  rw [List.drop_drop]
+  exact checkedSuffix219
+
+private theorem checkedSuffix217 :
+    ∀ record ∈ records.drop 3472,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch217
+  rw [List.drop_drop]
+  exact checkedSuffix218
+
+private theorem checkedSuffix216 :
+    ∀ record ∈ records.drop 3456,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch216
+  rw [List.drop_drop]
+  exact checkedSuffix217
+
+private theorem checkedSuffix215 :
+    ∀ record ∈ records.drop 3440,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch215
+  rw [List.drop_drop]
+  exact checkedSuffix216
+
+private theorem checkedSuffix214 :
+    ∀ record ∈ records.drop 3424,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch214
+  rw [List.drop_drop]
+  exact checkedSuffix215
+
+private theorem checkedSuffix213 :
+    ∀ record ∈ records.drop 3408,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch213
+  rw [List.drop_drop]
+  exact checkedSuffix214
+
+private theorem checkedSuffix212 :
+    ∀ record ∈ records.drop 3392,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch212
+  rw [List.drop_drop]
+  exact checkedSuffix213
+
+private theorem checkedSuffix211 :
+    ∀ record ∈ records.drop 3376,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch211
+  rw [List.drop_drop]
+  exact checkedSuffix212
+
+private theorem checkedSuffix210 :
+    ∀ record ∈ records.drop 3360,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch210
+  rw [List.drop_drop]
+  exact checkedSuffix211
+
+private theorem checkedSuffix209 :
+    ∀ record ∈ records.drop 3344,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch209
+  rw [List.drop_drop]
+  exact checkedSuffix210
+
+private theorem checkedSuffix208 :
+    ∀ record ∈ records.drop 3328,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch208
+  rw [List.drop_drop]
+  exact checkedSuffix209
+
+private theorem checkedSuffix207 :
+    ∀ record ∈ records.drop 3312,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch207
+  rw [List.drop_drop]
+  exact checkedSuffix208
+
+private theorem checkedSuffix206 :
+    ∀ record ∈ records.drop 3296,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch206
+  rw [List.drop_drop]
+  exact checkedSuffix207
+
+private theorem checkedSuffix205 :
+    ∀ record ∈ records.drop 3280,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch205
+  rw [List.drop_drop]
+  exact checkedSuffix206
+
+private theorem checkedSuffix204 :
+    ∀ record ∈ records.drop 3264,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch204
+  rw [List.drop_drop]
+  exact checkedSuffix205
+
+private theorem checkedSuffix203 :
+    ∀ record ∈ records.drop 3248,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 groupedBatch203
+  rw [List.drop_drop]
+  exact checkedSuffix204
+
+private theorem checkedSuffix202 :
+    ∀ record ∈ records.drop 3232,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch202)
+  rw [List.drop_drop]
+  exact checkedSuffix203
+
+private theorem checkedSuffix201 :
+    ∀ record ∈ records.drop 3216,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch201)
+  rw [List.drop_drop]
+  exact checkedSuffix202
+
+private theorem checkedSuffix200 :
+    ∀ record ∈ records.drop 3200,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch200)
+  rw [List.drop_drop]
+  exact checkedSuffix201
+
+private theorem checkedSuffix199 :
+    ∀ record ∈ records.drop 3184,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch199)
+  rw [List.drop_drop]
+  exact checkedSuffix200
+
+private theorem checkedSuffix198 :
+    ∀ record ∈ records.drop 3168,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch198)
+  rw [List.drop_drop]
+  exact checkedSuffix199
+
+private theorem checkedSuffix197 :
+    ∀ record ∈ records.drop 3152,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch197)
+  rw [List.drop_drop]
+  exact checkedSuffix198
+
+private theorem checkedSuffix196 :
+    ∀ record ∈ records.drop 3136,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch196)
+  rw [List.drop_drop]
+  exact checkedSuffix197
+
+private theorem checkedSuffix195 :
+    ∀ record ∈ records.drop 3120,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch195)
+  rw [List.drop_drop]
+  exact checkedSuffix196
+
+private theorem checkedSuffix194 :
+    ∀ record ∈ records.drop 3104,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch194)
+  rw [List.drop_drop]
+  exact checkedSuffix195
+
+private theorem checkedSuffix193 :
+    ∀ record ∈ records.drop 3088,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch193)
+  rw [List.drop_drop]
+  exact checkedSuffix194
+
+private theorem checkedSuffix192 :
+    ∀ record ∈ records.drop 3072,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch192)
+  rw [List.drop_drop]
+  exact checkedSuffix193
+
+private theorem checkedSuffix191 :
+    ∀ record ∈ records.drop 3056,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch191)
+  rw [List.drop_drop]
+  exact checkedSuffix192
+
+private theorem checkedSuffix190 :
+    ∀ record ∈ records.drop 3040,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch190)
+  rw [List.drop_drop]
+  exact checkedSuffix191
+
+private theorem checkedSuffix189 :
+    ∀ record ∈ records.drop 3024,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch189)
+  rw [List.drop_drop]
+  exact checkedSuffix190
+
+private theorem checkedSuffix188 :
+    ∀ record ∈ records.drop 3008,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch188)
+  rw [List.drop_drop]
+  exact checkedSuffix189
+
+private theorem checkedSuffix187 :
+    ∀ record ∈ records.drop 2992,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch187)
+  rw [List.drop_drop]
+  exact checkedSuffix188
+
+private theorem checkedSuffix186 :
+    ∀ record ∈ records.drop 2976,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch186)
+  rw [List.drop_drop]
+  exact checkedSuffix187
+
+private theorem checkedSuffix185 :
+    ∀ record ∈ records.drop 2960,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch185)
+  rw [List.drop_drop]
+  exact checkedSuffix186
+
+private theorem checkedSuffix184 :
+    ∀ record ∈ records.drop 2944,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch184)
+  rw [List.drop_drop]
+  exact checkedSuffix185
+
+private theorem checkedSuffix183 :
+    ∀ record ∈ records.drop 2928,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch183)
+  rw [List.drop_drop]
+  exact checkedSuffix184
+
+private theorem checkedSuffix182 :
+    ∀ record ∈ records.drop 2912,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch182)
+  rw [List.drop_drop]
+  exact checkedSuffix183
+
+private theorem checkedSuffix181 :
+    ∀ record ∈ records.drop 2896,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch181)
+  rw [List.drop_drop]
+  exact checkedSuffix182
+
+private theorem checkedSuffix180 :
+    ∀ record ∈ records.drop 2880,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch180)
+  rw [List.drop_drop]
+  exact checkedSuffix181
+
+private theorem checkedSuffix179 :
+    ∀ record ∈ records.drop 2864,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch179)
+  rw [List.drop_drop]
+  exact checkedSuffix180
+
+private theorem checkedSuffix178 :
+    ∀ record ∈ records.drop 2848,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch178)
+  rw [List.drop_drop]
+  exact checkedSuffix179
+
+private theorem checkedSuffix177 :
+    ∀ record ∈ records.drop 2832,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch177)
+  rw [List.drop_drop]
+  exact checkedSuffix178
+
+private theorem checkedSuffix176 :
+    ∀ record ∈ records.drop 2816,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch176)
+  rw [List.drop_drop]
+  exact checkedSuffix177
+
+private theorem checkedSuffix175 :
+    ∀ record ∈ records.drop 2800,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch175)
+  rw [List.drop_drop]
+  exact checkedSuffix176
+
+private theorem checkedSuffix174 :
+    ∀ record ∈ records.drop 2784,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch174)
+  rw [List.drop_drop]
+  exact checkedSuffix175
+
+private theorem checkedSuffix173 :
+    ∀ record ∈ records.drop 2768,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch173)
+  rw [List.drop_drop]
+  exact checkedSuffix174
+
+private theorem checkedSuffix172 :
+    ∀ record ∈ records.drop 2752,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch172)
+  rw [List.drop_drop]
+  exact checkedSuffix173
+
+private theorem checkedSuffix171 :
+    ∀ record ∈ records.drop 2736,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch171)
+  rw [List.drop_drop]
+  exact checkedSuffix172
+
+private theorem checkedSuffix170 :
+    ∀ record ∈ records.drop 2720,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch170)
+  rw [List.drop_drop]
+  exact checkedSuffix171
+
+private theorem checkedSuffix169 :
+    ∀ record ∈ records.drop 2704,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch169)
+  rw [List.drop_drop]
+  exact checkedSuffix170
+
+private theorem checkedSuffix168 :
+    ∀ record ∈ records.drop 2688,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch168)
+  rw [List.drop_drop]
+  exact checkedSuffix169
+
+private theorem checkedSuffix167 :
+    ∀ record ∈ records.drop 2672,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch167)
+  rw [List.drop_drop]
+  exact checkedSuffix168
+
+private theorem checkedSuffix166 :
+    ∀ record ∈ records.drop 2656,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch166)
+  rw [List.drop_drop]
+  exact checkedSuffix167
+
+private theorem checkedSuffix165 :
+    ∀ record ∈ records.drop 2640,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch165)
+  rw [List.drop_drop]
+  exact checkedSuffix166
+
+private theorem checkedSuffix164 :
+    ∀ record ∈ records.drop 2624,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch164)
+  rw [List.drop_drop]
+  exact checkedSuffix165
+
+private theorem checkedSuffix163 :
+    ∀ record ∈ records.drop 2608,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch163)
+  rw [List.drop_drop]
+  exact checkedSuffix164
+
+private theorem checkedSuffix162 :
+    ∀ record ∈ records.drop 2592,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch162)
+  rw [List.drop_drop]
+  exact checkedSuffix163
+
+private theorem checkedSuffix161 :
+    ∀ record ∈ records.drop 2576,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch161)
+  rw [List.drop_drop]
+  exact checkedSuffix162
+
+private theorem checkedSuffix160 :
+    ∀ record ∈ records.drop 2560,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch160)
+  rw [List.drop_drop]
+  exact checkedSuffix161
+
+private theorem checkedSuffix159 :
+    ∀ record ∈ records.drop 2544,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch159)
+  rw [List.drop_drop]
+  exact checkedSuffix160
+
+private theorem checkedSuffix158 :
+    ∀ record ∈ records.drop 2528,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch158)
+  rw [List.drop_drop]
+  exact checkedSuffix159
+
+private theorem checkedSuffix157 :
+    ∀ record ∈ records.drop 2512,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch157)
+  rw [List.drop_drop]
+  exact checkedSuffix158
+
+private theorem checkedSuffix156 :
+    ∀ record ∈ records.drop 2496,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch156)
+  rw [List.drop_drop]
+  exact checkedSuffix157
+
+private theorem checkedSuffix155 :
+    ∀ record ∈ records.drop 2480,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch155)
+  rw [List.drop_drop]
+  exact checkedSuffix156
+
+private theorem checkedSuffix154 :
+    ∀ record ∈ records.drop 2464,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch154)
+  rw [List.drop_drop]
+  exact checkedSuffix155
+
+private theorem checkedSuffix153 :
+    ∀ record ∈ records.drop 2448,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch153)
+  rw [List.drop_drop]
+  exact checkedSuffix154
+
+private theorem checkedSuffix152 :
+    ∀ record ∈ records.drop 2432,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch152)
+  rw [List.drop_drop]
+  exact checkedSuffix153
+
+private theorem checkedSuffix151 :
+    ∀ record ∈ records.drop 2416,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch151)
+  rw [List.drop_drop]
+  exact checkedSuffix152
+
+private theorem checkedSuffix150 :
+    ∀ record ∈ records.drop 2400,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch150)
+  rw [List.drop_drop]
+  exact checkedSuffix151
+
+private theorem checkedSuffix149 :
+    ∀ record ∈ records.drop 2384,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch149)
+  rw [List.drop_drop]
+  exact checkedSuffix150
+
+private theorem checkedSuffix148 :
+    ∀ record ∈ records.drop 2368,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch148)
+  rw [List.drop_drop]
+  exact checkedSuffix149
+
+private theorem checkedSuffix147 :
+    ∀ record ∈ records.drop 2352,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch147)
+  rw [List.drop_drop]
+  exact checkedSuffix148
+
+private theorem checkedSuffix146 :
+    ∀ record ∈ records.drop 2336,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch146)
+  rw [List.drop_drop]
+  exact checkedSuffix147
+
+private theorem checkedSuffix145 :
+    ∀ record ∈ records.drop 2320,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch145)
+  rw [List.drop_drop]
+  exact checkedSuffix146
+
+private theorem checkedSuffix144 :
+    ∀ record ∈ records.drop 2304,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch144)
+  rw [List.drop_drop]
+  exact checkedSuffix145
+
+private theorem checkedSuffix143 :
+    ∀ record ∈ records.drop 2288,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch143)
+  rw [List.drop_drop]
+  exact checkedSuffix144
+
+private theorem checkedSuffix142 :
+    ∀ record ∈ records.drop 2272,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch142)
+  rw [List.drop_drop]
+  exact checkedSuffix143
+
+private theorem checkedSuffix141 :
+    ∀ record ∈ records.drop 2256,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch141)
+  rw [List.drop_drop]
+  exact checkedSuffix142
+
+private theorem checkedSuffix140 :
+    ∀ record ∈ records.drop 2240,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch140)
+  rw [List.drop_drop]
+  exact checkedSuffix141
+
+private theorem checkedSuffix139 :
+    ∀ record ∈ records.drop 2224,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch139)
+  rw [List.drop_drop]
+  exact checkedSuffix140
+
+private theorem checkedSuffix138 :
+    ∀ record ∈ records.drop 2208,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch138)
+  rw [List.drop_drop]
+  exact checkedSuffix139
+
+private theorem checkedSuffix137 :
+    ∀ record ∈ records.drop 2192,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch137)
+  rw [List.drop_drop]
+  exact checkedSuffix138
+
+private theorem checkedSuffix136 :
+    ∀ record ∈ records.drop 2176,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch136)
+  rw [List.drop_drop]
+  exact checkedSuffix137
+
+private theorem checkedSuffix135 :
+    ∀ record ∈ records.drop 2160,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch135)
+  rw [List.drop_drop]
+  exact checkedSuffix136
+
+private theorem checkedSuffix134 :
+    ∀ record ∈ records.drop 2144,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch134)
+  rw [List.drop_drop]
+  exact checkedSuffix135
+
+private theorem checkedSuffix133 :
+    ∀ record ∈ records.drop 2128,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch133)
+  rw [List.drop_drop]
+  exact checkedSuffix134
+
+private theorem checkedSuffix132 :
+    ∀ record ∈ records.drop 2112,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch132)
+  rw [List.drop_drop]
+  exact checkedSuffix133
+
+private theorem checkedSuffix131 :
+    ∀ record ∈ records.drop 2096,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch131)
+  rw [List.drop_drop]
+  exact checkedSuffix132
+
+private theorem checkedSuffix130 :
+    ∀ record ∈ records.drop 2080,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch130)
+  rw [List.drop_drop]
+  exact checkedSuffix131
+
+private theorem checkedSuffix129 :
+    ∀ record ∈ records.drop 2064,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch129)
+  rw [List.drop_drop]
+  exact checkedSuffix130
+
+private theorem checkedSuffix128 :
+    ∀ record ∈ records.drop 2048,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch128)
+  rw [List.drop_drop]
+  exact checkedSuffix129
+
+private theorem checkedSuffix127 :
+    ∀ record ∈ records.drop 2032,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch127)
+  rw [List.drop_drop]
+  exact checkedSuffix128
+
+private theorem checkedSuffix126 :
+    ∀ record ∈ records.drop 2016,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch126)
+  rw [List.drop_drop]
+  exact checkedSuffix127
+
+private theorem checkedSuffix125 :
+    ∀ record ∈ records.drop 2000,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch125)
+  rw [List.drop_drop]
+  exact checkedSuffix126
+
+private theorem checkedSuffix124 :
+    ∀ record ∈ records.drop 1984,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch124)
+  rw [List.drop_drop]
+  exact checkedSuffix125
+
+private theorem checkedSuffix123 :
+    ∀ record ∈ records.drop 1968,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch123)
+  rw [List.drop_drop]
+  exact checkedSuffix124
+
+private theorem checkedSuffix122 :
+    ∀ record ∈ records.drop 1952,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch122)
+  rw [List.drop_drop]
+  exact checkedSuffix123
+
+private theorem checkedSuffix121 :
+    ∀ record ∈ records.drop 1936,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch121)
+  rw [List.drop_drop]
+  exact checkedSuffix122
+
+private theorem checkedSuffix120 :
+    ∀ record ∈ records.drop 1920,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch120)
+  rw [List.drop_drop]
+  exact checkedSuffix121
+
+private theorem checkedSuffix119 :
+    ∀ record ∈ records.drop 1904,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch119)
+  rw [List.drop_drop]
+  exact checkedSuffix120
+
+private theorem checkedSuffix118 :
+    ∀ record ∈ records.drop 1888,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch118)
+  rw [List.drop_drop]
+  exact checkedSuffix119
+
+private theorem checkedSuffix117 :
+    ∀ record ∈ records.drop 1872,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch117)
+  rw [List.drop_drop]
+  exact checkedSuffix118
+
+private theorem checkedSuffix116 :
+    ∀ record ∈ records.drop 1856,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch116)
+  rw [List.drop_drop]
+  exact checkedSuffix117
+
+private theorem checkedSuffix115 :
+    ∀ record ∈ records.drop 1840,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch115)
+  rw [List.drop_drop]
+  exact checkedSuffix116
+
+private theorem checkedSuffix114 :
+    ∀ record ∈ records.drop 1824,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch114)
+  rw [List.drop_drop]
+  exact checkedSuffix115
+
+private theorem checkedSuffix113 :
+    ∀ record ∈ records.drop 1808,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch113)
+  rw [List.drop_drop]
+  exact checkedSuffix114
+
+private theorem checkedSuffix112 :
+    ∀ record ∈ records.drop 1792,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch112)
+  rw [List.drop_drop]
+  exact checkedSuffix113
+
+private theorem checkedSuffix111 :
+    ∀ record ∈ records.drop 1776,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch111)
+  rw [List.drop_drop]
+  exact checkedSuffix112
+
+private theorem checkedSuffix110 :
+    ∀ record ∈ records.drop 1760,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch110)
+  rw [List.drop_drop]
+  exact checkedSuffix111
+
+private theorem checkedSuffix109 :
+    ∀ record ∈ records.drop 1744,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch109)
+  rw [List.drop_drop]
+  exact checkedSuffix110
+
+private theorem checkedSuffix108 :
+    ∀ record ∈ records.drop 1728,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch108)
+  rw [List.drop_drop]
+  exact checkedSuffix109
+
+private theorem checkedSuffix107 :
+    ∀ record ∈ records.drop 1712,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch107)
+  rw [List.drop_drop]
+  exact checkedSuffix108
+
+private theorem checkedSuffix106 :
+    ∀ record ∈ records.drop 1696,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch106)
+  rw [List.drop_drop]
+  exact checkedSuffix107
+
+private theorem checkedSuffix105 :
+    ∀ record ∈ records.drop 1680,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch105)
+  rw [List.drop_drop]
+  exact checkedSuffix106
+
+private theorem checkedSuffix104 :
+    ∀ record ∈ records.drop 1664,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch104)
+  rw [List.drop_drop]
+  exact checkedSuffix105
+
+private theorem checkedSuffix103 :
+    ∀ record ∈ records.drop 1648,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch103)
+  rw [List.drop_drop]
+  exact checkedSuffix104
+
+private theorem checkedSuffix102 :
+    ∀ record ∈ records.drop 1632,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch102)
+  rw [List.drop_drop]
+  exact checkedSuffix103
+
+private theorem checkedSuffix101 :
+    ∀ record ∈ records.drop 1616,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch101)
+  rw [List.drop_drop]
+  exact checkedSuffix102
+
+private theorem checkedSuffix100 :
+    ∀ record ∈ records.drop 1600,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch100)
+  rw [List.drop_drop]
+  exact checkedSuffix101
+
+private theorem checkedSuffix099 :
+    ∀ record ∈ records.drop 1584,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch099)
+  rw [List.drop_drop]
+  exact checkedSuffix100
+
+private theorem checkedSuffix098 :
+    ∀ record ∈ records.drop 1568,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch098)
+  rw [List.drop_drop]
+  exact checkedSuffix099
+
+private theorem checkedSuffix097 :
+    ∀ record ∈ records.drop 1552,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch097)
+  rw [List.drop_drop]
+  exact checkedSuffix098
+
+private theorem checkedSuffix096 :
+    ∀ record ∈ records.drop 1536,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch096)
+  rw [List.drop_drop]
+  exact checkedSuffix097
+
+private theorem checkedSuffix095 :
+    ∀ record ∈ records.drop 1520,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch095)
+  rw [List.drop_drop]
+  exact checkedSuffix096
+
+private theorem checkedSuffix094 :
+    ∀ record ∈ records.drop 1504,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch094)
+  rw [List.drop_drop]
+  exact checkedSuffix095
+
+private theorem checkedSuffix093 :
+    ∀ record ∈ records.drop 1488,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch093)
+  rw [List.drop_drop]
+  exact checkedSuffix094
+
+private theorem checkedSuffix092 :
+    ∀ record ∈ records.drop 1472,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch092)
+  rw [List.drop_drop]
+  exact checkedSuffix093
+
+private theorem checkedSuffix091 :
+    ∀ record ∈ records.drop 1456,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch091)
+  rw [List.drop_drop]
+  exact checkedSuffix092
+
+private theorem checkedSuffix090 :
+    ∀ record ∈ records.drop 1440,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch090)
+  rw [List.drop_drop]
+  exact checkedSuffix091
+
+private theorem checkedSuffix089 :
+    ∀ record ∈ records.drop 1424,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch089)
+  rw [List.drop_drop]
+  exact checkedSuffix090
+
+private theorem checkedSuffix088 :
+    ∀ record ∈ records.drop 1408,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch088)
+  rw [List.drop_drop]
+  exact checkedSuffix089
+
+private theorem checkedSuffix087 :
+    ∀ record ∈ records.drop 1392,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch087)
+  rw [List.drop_drop]
+  exact checkedSuffix088
+
+private theorem checkedSuffix086 :
+    ∀ record ∈ records.drop 1376,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch086)
+  rw [List.drop_drop]
+  exact checkedSuffix087
+
+private theorem checkedSuffix085 :
+    ∀ record ∈ records.drop 1360,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch085)
+  rw [List.drop_drop]
+  exact checkedSuffix086
+
+private theorem checkedSuffix084 :
+    ∀ record ∈ records.drop 1344,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch084)
+  rw [List.drop_drop]
+  exact checkedSuffix085
+
+private theorem checkedSuffix083 :
+    ∀ record ∈ records.drop 1328,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch083)
+  rw [List.drop_drop]
+  exact checkedSuffix084
+
+private theorem checkedSuffix082 :
+    ∀ record ∈ records.drop 1312,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch082)
+  rw [List.drop_drop]
+  exact checkedSuffix083
+
+private theorem checkedSuffix081 :
+    ∀ record ∈ records.drop 1296,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch081)
+  rw [List.drop_drop]
+  exact checkedSuffix082
+
+private theorem checkedSuffix080 :
+    ∀ record ∈ records.drop 1280,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch080)
+  rw [List.drop_drop]
+  exact checkedSuffix081
+
+private theorem checkedSuffix079 :
+    ∀ record ∈ records.drop 1264,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch079)
+  rw [List.drop_drop]
+  exact checkedSuffix080
+
+private theorem checkedSuffix078 :
+    ∀ record ∈ records.drop 1248,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch078)
+  rw [List.drop_drop]
+  exact checkedSuffix079
+
+private theorem checkedSuffix077 :
+    ∀ record ∈ records.drop 1232,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch077)
+  rw [List.drop_drop]
+  exact checkedSuffix078
+
+private theorem checkedSuffix076 :
+    ∀ record ∈ records.drop 1216,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch076)
+  rw [List.drop_drop]
+  exact checkedSuffix077
+
+private theorem checkedSuffix075 :
+    ∀ record ∈ records.drop 1200,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch075)
+  rw [List.drop_drop]
+  exact checkedSuffix076
+
+private theorem checkedSuffix074 :
+    ∀ record ∈ records.drop 1184,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch074)
+  rw [List.drop_drop]
+  exact checkedSuffix075
+
+private theorem checkedSuffix073 :
+    ∀ record ∈ records.drop 1168,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch073)
+  rw [List.drop_drop]
+  exact checkedSuffix074
+
+private theorem checkedSuffix072 :
+    ∀ record ∈ records.drop 1152,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch072)
+  rw [List.drop_drop]
+  exact checkedSuffix073
+
+private theorem checkedSuffix071 :
+    ∀ record ∈ records.drop 1136,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch071)
+  rw [List.drop_drop]
+  exact checkedSuffix072
+
+private theorem checkedSuffix070 :
+    ∀ record ∈ records.drop 1120,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch070)
+  rw [List.drop_drop]
+  exact checkedSuffix071
+
+private theorem checkedSuffix069 :
+    ∀ record ∈ records.drop 1104,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch069)
+  rw [List.drop_drop]
+  exact checkedSuffix070
+
+private theorem checkedSuffix068 :
+    ∀ record ∈ records.drop 1088,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch068)
+  rw [List.drop_drop]
+  exact checkedSuffix069
+
+private theorem checkedSuffix067 :
+    ∀ record ∈ records.drop 1072,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch067)
+  rw [List.drop_drop]
+  exact checkedSuffix068
+
+private theorem checkedSuffix066 :
+    ∀ record ∈ records.drop 1056,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch066)
+  rw [List.drop_drop]
+  exact checkedSuffix067
+
+private theorem checkedSuffix065 :
+    ∀ record ∈ records.drop 1040,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch065)
+  rw [List.drop_drop]
+  exact checkedSuffix066
+
+private theorem checkedSuffix064 :
+    ∀ record ∈ records.drop 1024,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch064)
+  rw [List.drop_drop]
+  exact checkedSuffix065
+
+private theorem checkedSuffix063 :
+    ∀ record ∈ records.drop 1008,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch063)
+  rw [List.drop_drop]
+  exact checkedSuffix064
+
+private theorem checkedSuffix062 :
+    ∀ record ∈ records.drop 992,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch062)
+  rw [List.drop_drop]
+  exact checkedSuffix063
+
+private theorem checkedSuffix061 :
+    ∀ record ∈ records.drop 976,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch061)
+  rw [List.drop_drop]
+  exact checkedSuffix062
+
+private theorem checkedSuffix060 :
+    ∀ record ∈ records.drop 960,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch060)
+  rw [List.drop_drop]
+  exact checkedSuffix061
+
+private theorem checkedSuffix059 :
+    ∀ record ∈ records.drop 944,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch059)
+  rw [List.drop_drop]
+  exact checkedSuffix060
+
+private theorem checkedSuffix058 :
+    ∀ record ∈ records.drop 928,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch058)
+  rw [List.drop_drop]
+  exact checkedSuffix059
+
+private theorem checkedSuffix057 :
+    ∀ record ∈ records.drop 912,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch057)
+  rw [List.drop_drop]
+  exact checkedSuffix058
+
+private theorem checkedSuffix056 :
+    ∀ record ∈ records.drop 896,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch056)
+  rw [List.drop_drop]
+  exact checkedSuffix057
+
+private theorem checkedSuffix055 :
+    ∀ record ∈ records.drop 880,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch055)
+  rw [List.drop_drop]
+  exact checkedSuffix056
+
+private theorem checkedSuffix054 :
+    ∀ record ∈ records.drop 864,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch054)
+  rw [List.drop_drop]
+  exact checkedSuffix055
+
+private theorem checkedSuffix053 :
+    ∀ record ∈ records.drop 848,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch053)
+  rw [List.drop_drop]
+  exact checkedSuffix054
+
+private theorem checkedSuffix052 :
+    ∀ record ∈ records.drop 832,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch052)
+  rw [List.drop_drop]
+  exact checkedSuffix053
+
+private theorem checkedSuffix051 :
+    ∀ record ∈ records.drop 816,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch051)
+  rw [List.drop_drop]
+  exact checkedSuffix052
+
+private theorem checkedSuffix050 :
+    ∀ record ∈ records.drop 800,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch050)
+  rw [List.drop_drop]
+  exact checkedSuffix051
+
+private theorem checkedSuffix049 :
+    ∀ record ∈ records.drop 784,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch049)
+  rw [List.drop_drop]
+  exact checkedSuffix050
+
+private theorem checkedSuffix048 :
+    ∀ record ∈ records.drop 768,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch048)
+  rw [List.drop_drop]
+  exact checkedSuffix049
+
+private theorem checkedSuffix047 :
+    ∀ record ∈ records.drop 752,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch047)
+  rw [List.drop_drop]
+  exact checkedSuffix048
+
+private theorem checkedSuffix046 :
+    ∀ record ∈ records.drop 736,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch046)
+  rw [List.drop_drop]
+  exact checkedSuffix047
+
+private theorem checkedSuffix045 :
+    ∀ record ∈ records.drop 720,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch045)
+  rw [List.drop_drop]
+  exact checkedSuffix046
+
+private theorem checkedSuffix044 :
+    ∀ record ∈ records.drop 704,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch044)
+  rw [List.drop_drop]
+  exact checkedSuffix045
+
+private theorem checkedSuffix043 :
+    ∀ record ∈ records.drop 688,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch043)
+  rw [List.drop_drop]
+  exact checkedSuffix044
+
+private theorem checkedSuffix042 :
+    ∀ record ∈ records.drop 672,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch042)
+  rw [List.drop_drop]
+  exact checkedSuffix043
+
+private theorem checkedSuffix041 :
+    ∀ record ∈ records.drop 656,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch041)
+  rw [List.drop_drop]
+  exact checkedSuffix042
+
+private theorem checkedSuffix040 :
+    ∀ record ∈ records.drop 640,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch040)
+  rw [List.drop_drop]
+  exact checkedSuffix041
+
+private theorem checkedSuffix039 :
+    ∀ record ∈ records.drop 624,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch039)
+  rw [List.drop_drop]
+  exact checkedSuffix040
+
+private theorem checkedSuffix038 :
+    ∀ record ∈ records.drop 608,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch038)
+  rw [List.drop_drop]
+  exact checkedSuffix039
+
+private theorem checkedSuffix037 :
+    ∀ record ∈ records.drop 592,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch037)
+  rw [List.drop_drop]
+  exact checkedSuffix038
+
+private theorem checkedSuffix036 :
+    ∀ record ∈ records.drop 576,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch036)
+  rw [List.drop_drop]
+  exact checkedSuffix037
+
+private theorem checkedSuffix035 :
+    ∀ record ∈ records.drop 560,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch035)
+  rw [List.drop_drop]
+  exact checkedSuffix036
+
+private theorem checkedSuffix034 :
+    ∀ record ∈ records.drop 544,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch034)
+  rw [List.drop_drop]
+  exact checkedSuffix035
+
+private theorem checkedSuffix033 :
+    ∀ record ∈ records.drop 528,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch033)
+  rw [List.drop_drop]
+  exact checkedSuffix034
+
+private theorem checkedSuffix032 :
+    ∀ record ∈ records.drop 512,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch032)
+  rw [List.drop_drop]
+  exact checkedSuffix033
+
+private theorem checkedSuffix031 :
+    ∀ record ∈ records.drop 496,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch031)
+  rw [List.drop_drop]
+  exact checkedSuffix032
+
+private theorem checkedSuffix030 :
+    ∀ record ∈ records.drop 480,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch030)
+  rw [List.drop_drop]
+  exact checkedSuffix031
+
+private theorem checkedSuffix029 :
+    ∀ record ∈ records.drop 464,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch029)
+  rw [List.drop_drop]
+  exact checkedSuffix030
+
+private theorem checkedSuffix028 :
+    ∀ record ∈ records.drop 448,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch028)
+  rw [List.drop_drop]
+  exact checkedSuffix029
+
+private theorem checkedSuffix027 :
+    ∀ record ∈ records.drop 432,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch027)
+  rw [List.drop_drop]
+  exact checkedSuffix028
+
+private theorem checkedSuffix026 :
+    ∀ record ∈ records.drop 416,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch026)
+  rw [List.drop_drop]
+  exact checkedSuffix027
+
+private theorem checkedSuffix025 :
+    ∀ record ∈ records.drop 400,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch025)
+  rw [List.drop_drop]
+  exact checkedSuffix026
+
+private theorem checkedSuffix024 :
+    ∀ record ∈ records.drop 384,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch024)
+  rw [List.drop_drop]
+  exact checkedSuffix025
+
+private theorem checkedSuffix023 :
+    ∀ record ∈ records.drop 368,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch023)
+  rw [List.drop_drop]
+  exact checkedSuffix024
+
+private theorem checkedSuffix022 :
+    ∀ record ∈ records.drop 352,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch022)
+  rw [List.drop_drop]
+  exact checkedSuffix023
+
+private theorem checkedSuffix021 :
+    ∀ record ∈ records.drop 336,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch021)
+  rw [List.drop_drop]
+  exact checkedSuffix022
+
+private theorem checkedSuffix020 :
+    ∀ record ∈ records.drop 320,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch020)
+  rw [List.drop_drop]
+  exact checkedSuffix021
+
+private theorem checkedSuffix019 :
+    ∀ record ∈ records.drop 304,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch019)
+  rw [List.drop_drop]
+  exact checkedSuffix020
+
+private theorem checkedSuffix018 :
+    ∀ record ∈ records.drop 288,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch018)
+  rw [List.drop_drop]
+  exact checkedSuffix019
+
+private theorem checkedSuffix017 :
+    ∀ record ∈ records.drop 272,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch017)
+  rw [List.drop_drop]
+  exact checkedSuffix018
+
+private theorem checkedSuffix016 :
+    ∀ record ∈ records.drop 256,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch016)
+  rw [List.drop_drop]
+  exact checkedSuffix017
+
+private theorem checkedSuffix015 :
+    ∀ record ∈ records.drop 240,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch015)
+  rw [List.drop_drop]
+  exact checkedSuffix016
+
+private theorem checkedSuffix014 :
+    ∀ record ∈ records.drop 224,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch014)
+  rw [List.drop_drop]
+  exact checkedSuffix015
+
+private theorem checkedSuffix013 :
+    ∀ record ∈ records.drop 208,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch013)
+  rw [List.drop_drop]
+  exact checkedSuffix014
+
+private theorem checkedSuffix012 :
+    ∀ record ∈ records.drop 192,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch012)
+  rw [List.drop_drop]
+  exact checkedSuffix013
+
+private theorem checkedSuffix011 :
+    ∀ record ∈ records.drop 176,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch011)
+  rw [List.drop_drop]
+  exact checkedSuffix012
+
+private theorem checkedSuffix010 :
+    ∀ record ∈ records.drop 160,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch010)
+  rw [List.drop_drop]
+  exact checkedSuffix011
+
+private theorem checkedSuffix009 :
+    ∀ record ∈ records.drop 144,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch009)
+  rw [List.drop_drop]
+  exact checkedSuffix010
+
+private theorem checkedSuffix008 :
+    ∀ record ∈ records.drop 128,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch008)
+  rw [List.drop_drop]
+  exact checkedSuffix009
+
+private theorem checkedSuffix007 :
+    ∀ record ∈ records.drop 112,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch007)
+  rw [List.drop_drop]
+  exact checkedSuffix008
+
+private theorem checkedSuffix006 :
+    ∀ record ∈ records.drop 96,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch006)
+  rw [List.drop_drop]
+  exact checkedSuffix007
+
+private theorem checkedSuffix005 :
+    ∀ record ∈ records.drop 80,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch005)
+  rw [List.drop_drop]
+  exact checkedSuffix006
+
+private theorem checkedSuffix004 :
+    ∀ record ∈ records.drop 64,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch004)
+  rw [List.drop_drop]
+  exact checkedSuffix005
+
+private theorem checkedSuffix003 :
+    ∀ record ∈ records.drop 48,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch003)
+  rw [List.drop_drop]
+  exact checkedSuffix004
+
+private theorem checkedSuffix002 :
+    ∀ record ∈ records.drop 32,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch002)
+  rw [List.drop_drop]
+  exact checkedSuffix003
+
+private theorem checkedSuffix001 :
+    ∀ record ∈ records.drop 16,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch001)
+  rw [List.drop_drop]
+  exact checkedSuffix002
+
+private theorem checkedSuffix000 :
+    ∀ record ∈ records.drop 0,
+      (shifted.map fun z => (z : ZMod record.1)).det = (expected : ZMod record.1) := by
+  apply castResiduesOfTakeDrop _ 16 (fastResidueBatchCovers _ _ verifiedBatch000)
+  rw [List.drop_drop]
+  exact checkedSuffix001
+
+theorem exactUnitaryDeterminantGrouped : shifted.det = expected :=
+  determinantFromPrimeCastResidues (by simpa only [List.drop_zero] using checkedSuffix000)
+
+#print axioms exactUnitaryDeterminantGrouped
+
+end K124.EisensteinUnitaryCRT5

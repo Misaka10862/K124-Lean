@@ -1,0 +1,14 @@
+Lean 4.33.1 on the LZU HPC instance, with the pinned Mathlib.
+MODULE_OK GaussianC4HeckeCertificate (dimension 122)
+MODULE_OK GaussianC8HeckeCertificate (dimension 123)
+MODULE_OK GaussianJplusHeckeCertificate (dimension 121)
+MODULE_OK GaussianJminusHeckeCertificate (dimension 121)
+Each module checks the LU identity after forming the shifted square
+from the recorded unshifted Hecke matrix, and checks the pivot gcds.
+Each has two axiom audits, for reducedDeterminantIsUnit and
+determinantPrimeToCandidateDivisor. They use propext, Classical.choice,
+Quot.sound, and two declarations from native_decide evaluating
+factorization and pivotsCoprime. The data checks trust Lean's native evaluation.
+C4_T3.txt SHA-256 d446b997bec131d8ec5785d1afd75c036f0c87640796b97ccafeac51e8eae6c9
+C8_T3.txt SHA-256 a5ade5f90f2f1f23e8e1a7a2fbf49bc9a0cf08fb8892f4338bd1e73b9e4d4053
+J_T3.txt SHA-256 ae2da1db89c9c1d6a696c7f04eab3dafceb289499c0a96d0c7b677a2d82c9734

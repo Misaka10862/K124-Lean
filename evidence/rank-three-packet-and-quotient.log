@@ -1,0 +1,21 @@
+Lean 4.33.1, Linux HPC, 2026-11-26 22:43–22:52 CST.
+Remote logs:
+continuation-k124-rank-three-global-v9.log
+continuation-k124-rank-three-packet-v2.log
+continuation-k124-hecke-antisymmetry-v2.log
+continuation-k124-unitary-invariant-lift-v1.log
+continuation-k124-finite-cyclotomic-comparison-v2.log
+
+MODULE_OK RankThreeSatakeAtProbe
+MODULE_OK RankThreeCuspidalPacketData
+MODULE_OK HeckeAntisymmetry
+MODULE_OK UnitaryInvariantLift
+MODULE_OK FiniteAbelianPrimeQuotient
+'K124.rankThreeGloballySpherical62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rankThreeCuspidalPacketData62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.invariantVectorLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.negativeInvariantVectorLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+At 22:54 CST:
+MODULE_OK FiniteGroupCyclotomicComparison62
+The axiom audit for K124.primeNotDvdOrderOfCyclotomicComparison62 contains no sorryAx. It includes dependencies from the verified native matrix computations.

@@ -1,0 +1,5 @@
+Lean 4.33.1, Linux HPC isolated workspace, round 35 rank-v60.
+8862ece069c2b8e65545f99b19d36bc719d82cde9467bd6b29c3f24d28e9dd5e  BlichfeldtShortVector.lean
+MODULE_OK BlichfeldtShortVector 286320 bytes
+'K124.blichfeldtShortVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.blichfeldtUnitVector' depends on axioms: [propext, Classical.choice, Quot.sound]

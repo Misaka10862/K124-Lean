@@ -1,0 +1,43 @@
+Lean 4.33.1, Linux HPC isolated workspace
+Verified source group, observed 2026-11-26 21:59 CST
+SHA-256 of ordered sha256sum output: db99ef7cf9fd42432502d2187f4798444ae9e36133279ba0df183fc7d10094cd
+SHA-256 of the sorted unique MODULE_OK lines: 9bccc27876d73af9b11a180d6d47d9fe1235185d5136ea3f241cab1266dafdaf
+
+MODULE_OK CoboundaryFromCentralElement
+MODULE_OK CyclotomicFrobeniusConjugation
+MODULE_OK CyclotomicKernelFixedField
+MODULE_OK CyclotomicPrincipalPrime
+MODULE_OK FiniteQuotientCocycles
+MODULE_OK FrobeniusCentralModuloInertia
+MODULE_OK HilbertRestrictionLocal
+MODULE_OK RankThreeAttachment
+MODULE_OK RationalCyclotomicResidue
+MODULE_OK RationalRestrictionContinuous
+MODULE_OK ResidualAtTwo62
+MODULE_OK ResidualAtTwoArithmetic62
+MODULE_OK ResidualLocalCoboundary
+MODULE_OK ResidualSelmerFromCyclotomicKernel
+MODULE_OK SelmerFromCyclotomicClassCharacter
+
+Selected theorem receipts
+'K124.residualCoboundaryAtTwo62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.notVanishOfResidualAtLarge62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.notVanishOfCyclotomicKernelCharacter62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.notVanishOfCyclotomicClassCharacter62' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Original remote logs
+continuation-tmpfs-residual-two-core-v1.log
+continuation-k124-residue-quotient-v2.log
+continuation-k124-residue-local-two-v2.log
+continuation-k124-residue-local-two-v3.log
+continuation-k124-cyclotomic-field-v2.log
+continuation-k124-cyclotomic-field-v3.log
+continuation-k124-cyclotomic-class-char-v4.log
+continuation-tmpfs-rank-three-attachment-v4.log
+continuation-k124-cyclotomic-class-char-v7.log
+continuation-k124-class-transport-v7.log
+
+Live-job checkpoint, observed 2026-11-26 22:00 CST
+CorGKOf import replay: 1577 / 1706 rebuilt or reused modules at 21:59, driver PID 30587 live.
+Exact determinant CRT: q=2 116 batches, q=5 115 batches. Every counted batch has a nonempty .olean and MODULE_OK in its own log. 3696 determinant residues, final reconstruction modules pending.
+The same CRT dispatcher PID 2998 was increased from 16 to 24 workers. Driver PID 2722 remained live.

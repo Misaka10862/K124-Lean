@@ -1,0 +1,23 @@
+Lean 4.33.1 on the LZU HPC instance, observed 2026-11-26 17:20 Asia/Shanghai.
+The matching driver is eisenstein-fast-full-v1.log.
+Both optimized four-residue pilots passed
+Generated 1236 batch modules
+The following distinct RESIDUE_BATCH_OK receipts were present.
+EisensteinUnitaryFastCRT2Batch000
+EisensteinUnitaryFastCRT2Batch001
+EisensteinUnitaryFastCRT2Batch002
+EisensteinUnitaryFastCRT2Batch003
+EisensteinUnitaryFastCRT2Batch004
+EisensteinUnitaryFastCRT2Batch005
+EisensteinUnitaryFastCRT2Batch006
+EisensteinUnitaryFastCRT2Batch007
+EisensteinUnitaryFastCRT2Batch008
+EisensteinUnitaryFastCRT2Batch009
+EisensteinUnitaryFastCRT2Batch010
+EisensteinUnitaryFastCRT2Batch011
+EisensteinUnitaryFastCRT2Batch012
+EisensteinUnitaryFastCRT2Batch013
+EisensteinUnitaryFastCRT2Batch014
+EisensteinUnitaryFastCRT2Batch015
+Batch size 16. Coverage is the first 256 recorded q=2 residues.
+The checks use native_decide. The exact CRT aggregation remains pending.

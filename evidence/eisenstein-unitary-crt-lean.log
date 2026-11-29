@@ -1,0 +1,26 @@
+Lean 4.33.1 on the LZU HPC instance.
+MODULE_OK VerifiedRowDeterminant
+MODULE_OK RankTwoScaledRoots
+MODULE_OK EisensteinUnitaryCRT2
+MODULE_OK EisensteinUnitaryCRT5
+MODULE_OK EisensteinUnitaryPilot2
+MODULE_OK EisensteinUnitaryPilot5
+Both concrete CRT modules check every recorded modulus is prime, the actual
+absolute column sums, the proposed determinant bound, the product bound,
+and the congruence of the proposed determinant with every saved residue.
+The pilot modules execute the certified row reduction on each actual
+550-order shifted matrix over the first reconstruction prime 8388593.
+They prove that the computed determinant agrees with the recorded residue.
+Both pilot build logs contain no sorryAx. Their numeric computations use
+native_decide. The full determinant statement still requires validating
+every remaining matrix residue.
+MODULE_OK EisensteinUnitaryBatchPilot2
+MODULE_OK EisensteinUnitaryBatchPilot5
+MODULE_OK EisensteinUnitaryFastCRT2
+MODULE_OK EisensteinUnitaryFastCRT5
+MODULE_OK EisensteinUnitaryFastPilot2
+MODULE_OK EisensteinUnitaryFastPilot5
+The ordinary and optimized reducers each verified the first four recorded
+matrix residues for each of the two actual shifted matrices. The full
+optimized replay generated 1236 independent batch modules and started.
+The full output and exact signed determinants have no success receipt yet.

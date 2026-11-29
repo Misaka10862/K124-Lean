@@ -1,0 +1,16 @@
+[
+  {
+    "weight": 63,
+    "dimension": 20,
+    "precision": 105,
+    "matched_coefficients": 2120,
+    "basis_change_sha256": "0e66360ea8fb1e261a72aefb5f181d9be56a3fc049709fcfefa2f5abad269e0f"
+  },
+  {
+    "weight": 125,
+    "dimension": 40,
+    "precision": 205,
+    "matched_coefficients": 8240,
+    "basis_change_sha256": "e1f4ccb19c76547526b502f7ddc2cc5e65bc72c5bda0cf3e1ca20252e2a0b8e2"
+  }
+]

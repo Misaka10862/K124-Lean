@@ -1,0 +1,6 @@
+Lean 4.33.1, LZU HPC, verified-row-det-fast-v2.log.
+MODULE_OK VerifiedRowDeterminantFast
+The algorithm reuses the inverse pivot and skips updates only for rows
+with zero coefficient or entries where the eliminated pivot row has zero
+prefix. The proof verifies that the row operations preserve the determinant
+and that a successful upper-triangular check yields the exact determinant.

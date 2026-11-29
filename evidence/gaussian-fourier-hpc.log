@@ -1,0 +1,48 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+HPC result directory gaussian-classical-lean.0mFaZY
+MODULE_OK CuspFormAtDivisibleLevel 147288 bytes
+d3fc8011409bd55b215fd3d0441047dee6056c2359f7528567777e42659bb87c  CuspFormAtDivisibleLevel.lean
+'K124.cuspFormAtDivisibleLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.hasCharOfDivisibleLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK RaisedLevelFourierSpan 78208 bytes
+6ba72ad2f91b6fee678cad4ac9026b66a17a8bb9d18125c6dbf2ac5e85c587c3  RaisedLevelFourierSpan.lean
+'K124.newformFourierSpanOfDivisibleLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.newformCharValueOfDivisibleLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.oddNewformCharacterAtDivisibleLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK GaussianOddCharacters 129776 bytes
+37dd46b58b8c990c6c35c66d1bede5f85859f5dafd56ef470464712f9c913a54  GaussianOddCharacters.lean
+'K124.gaussianLevelEightOddCharacterCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianLevelSixteenOddCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK GaussianC4Fourier 3206104 bytes
+eeabac53e04b0e84b6ab31786cacab66c8cd62b6bd26e425b18e151ba4d9fef7  GaussianC4Fourier.lean
+'K124.GaussianC4Fourier.heckeRowsAt3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ checkedRowsAt3._native.native_decide.ax_1_1]
+'K124.GaussianC4Fourier.determinantOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ below._native.native_decide.ax_1_1,
+ diag._native.native_decide.ax_1_1]
+MODULE_OK GaussianC8Fourier 3330816 bytes
+c6deb8a3196013217001bbfbd3d9634e25d754a299b85b618b08bdc4d34e7734  GaussianC8Fourier.lean
+'K124.GaussianC8Fourier.heckeRowsAt3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ checkedRowsAt3._native.native_decide.ax_1_1]
+'K124.GaussianC8Fourier.determinantOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ below._native.native_decide.ax_1_1,
+ diag._native.native_decide.ax_1_1]
+MODULE_OK GaussianJplusFourier 1938344 bytes
+bb07b386dab7c9b9d1661f0d16c200ff2b43638866741e1ced0e8ba6bd832de4  GaussianJplusFourier.lean
+'K124.GaussianJplusFourier.heckeRowsAt3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ checkedRowsAt3._native.native_decide.ax_1_1]
+'K124.GaussianJplusFourier.determinantOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ below._native.native_decide.ax_1_1,
+ diag._native.native_decide.ax_1_1]

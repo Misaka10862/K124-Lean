@@ -1,0 +1,2 @@
+'UpperTheory.V.U3.eta_killsMu' depends on axioms: [propext, Classical.choice, Quot.sound]
+ETA_LEMMA_OK

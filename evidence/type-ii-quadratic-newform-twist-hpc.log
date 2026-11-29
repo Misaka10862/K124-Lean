@@ -1,0 +1,12 @@
+Lean 4.33.1, Linux HPC isolated workspace.
+
+Original snapshot round26, type-ii-v38.
+deddf069da30052a61bb7f54bffdb08e916036fc0a38cec37a23e90f3f463c31  ActualQuadraticNewformTwist.lean
+MODULE_OK ActualQuadraticNewformTwist 544168 bytes
+ActualQuadraticNewformTwist.lean:43:70: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualQuadraticNewformTwist.lean:43:70: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'K124.newformExistsForQuadraticTwist' depends on axioms: [propext, Classical.choice, Quot.sound]

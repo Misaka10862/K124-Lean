@@ -1,0 +1,4 @@
+Lean 4.33.1 on the LZU HPC instance.
+MODULE_OK TypeIIInertProbe
+'K124.typeIIUnramifiedAtInertProbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.admissibleTypeIITraceAtInertProbe' depends on axioms: [propext, Classical.choice, Quot.sound]

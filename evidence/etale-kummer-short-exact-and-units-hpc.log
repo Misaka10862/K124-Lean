@@ -1,0 +1,20 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 eeae0791a5af409e78aff2d2d2454f9edb775077709f0ce7d4726ec2a79fd0b1.
+
+rank-v463
+c6d326982a2c0be705da3c2bb7a667ab037fb1b8da8c0eb41000972da3f7cff0  EtaleKummerExact.lean
+MODULE_OK EtaleKummerExact 500648 bytes
+'K124.etaleKummerInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleKummerPresheafComplex_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleKummerSheafComplex_shortExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleKummerSheafComplex_rootsIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v464
+32d4f988dc366e1aea882749bfea9e295547682d9974bde796c930ce2a079520  EtaleUnitsRepresentable.lean
+MODULE_OK EtaleUnitsRepresentable 210408 bytes
+'K124.laurentHomEquivUnits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleUnitsPresheaf_isSheaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleUnitsSheafIsoPresheaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

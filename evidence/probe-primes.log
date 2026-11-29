@@ -1,0 +1,3 @@
+'K124.gaussianPrimeThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinPrimesTwoAndFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+PROBE_PRIMES_OK

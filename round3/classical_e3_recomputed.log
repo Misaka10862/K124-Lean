@@ -1,0 +1,10 @@
+Constructing weight 63
+J probe 2 dimension 20 digits 1494
+J probe 5 dimension 20 digits 3467
+Constructing weight 125
+C probe 2 dimension 40 digits 2987
+C probe 5 dimension 40 digits 6934
+Stored classical_e3_recomputed.json elapsed 11.741453560999844
+gcd C digits 471
+gcd J digits 201
+gcd CJ digits 671

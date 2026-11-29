@@ -1,0 +1,8 @@
+Lean 4.33.1 on the LZU HPC instance, gaussian-trace-exclusion-v7.log.
+GAUSSIAN_SELMER_COMPARISON_OK
+The two theorem audits include the native_decide declarations from the
+four classical matrix certificates. The build log contains no sorryAx.
+K124.gaussianStrictSelmerVanishingOfSpectralComparison uses the actual
+strict Selmer class and the actual admissible predicates. Its inputs
+include OneCharU_s, the spectral comparison, and unitary-pencil
+indivisibility.

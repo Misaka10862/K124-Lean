@@ -1,0 +1,42 @@
+Lean 4.33.1, Linux HPC, 2026-11-27 CST.
+Extracted from the grouped replays and the exact aggregator log.
+
+MODULE_OK VerifiedGroupedRowDeterminant
+MODULE_OK GroupedDeterminantResidues
+MODULE_OK GroupedDeterminantFallback
+All three soundness audits: propext, Classical.choice, Quot.sound.
+MODULE_OK EisensteinGroupedPilot2
+MODULE_OK EisensteinGroupedPilot5
+Each pilot covers 16 actual determinant residues. The compiler checks
+use native_decide.
+
+MODULE_OK EisensteinUnitaryGroupedCRT2
+MODULE_OK EisensteinUnitaryGroupedCRT2Exact
+q=2: 3264 legacy residues, 2677 grouped residues, 16 pilot residues.
+Total: 5957. Each count requires a nonempty object and an exact success line.
+K124.EisensteinUnitaryCRT2.exactUnitaryDeterminantGrouped:
+379 native_decide axioms, propext, Classical.choice, Quot.sound.
+
+MODULE_OK EisensteinUnitaryGroupedCRT5
+MODULE_OK EisensteinUnitaryGroupedCRT5Exact
+q=5: 3248 legacy residues, 10542 grouped residues, 16 pilot residues.
+Total: 13806. At 01:11 CST, every batch had its object and success line.
+K124.EisensteinUnitaryCRT5.exactUnitaryDeterminantGrouped:
+869 native_decide axioms, propext, Classical.choice, Quot.sound.
+GROUPED_CRT_EXACT_OK
+
+MODULE_OK ThreeProbeExactReplay62
+Nonempty compiler object, recorded 01:12 CST.
+K124.strictSelmerVanishing62WithVerifiedDeterminants:
+1340 native_decide axioms, propext, Classical.choice, Quot.sound.
+K124.primeNotDvdOrderOfCanonicalCyclotomicComparison62Exact:
+1326 native_decide axioms, propext, Classical.choice, Quot.sound.
+
+Remote log names:
+continuation-k124-grouped-determinant-core-v2.log
+continuation-k124-grouped-determinant-q2-pilot-v2.log
+continuation-k124-grouped-determinant-q5-pilot-v2.log
+continuation-grouped-crt-v2/preflight-v3.log
+continuation-grouped-crt-v2/logs/EisensteinUnitaryGroupedCRT2Exact.log
+continuation-grouped-crt-v2/logs/EisensteinUnitaryGroupedCRT5Exact.log
+continuation-k124-three-probe-exact-v1.log

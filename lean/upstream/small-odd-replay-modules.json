@@ -1,0 +1,30 @@
+{
+  "core": [
+    "WeightAboveFive62",
+    "SmallOddPrimeSplit62",
+    "ResidualSelmerAboveFive",
+    "ResidualSelmerKernelAboveFive",
+    "CyclotomicClassCharacterAboveFive",
+    "CyclotomicPrimeClassAboveFive",
+    "CyclotomicClassEigenvectorAboveFive",
+    "EisensteinAtUnobstructedPrime62",
+    "ThreeProbeClassComparisonAbove83"
+  ],
+  "with_regularity": [
+    "RegularClassNumbers62",
+    "OddCyclotomicClassVanishing62"
+  ],
+  "sha256": {
+    "WeightAboveFive62": "774b11d142b55755b1042ef5e6c91c5069b524f522e6c513073301fc18b6ef89",
+    "SmallOddPrimeSplit62": "cdf5c16ad0b3ecb8235ac249113c350a6e42f97e17ba4d8ed79cc7512f837b18",
+    "ResidualSelmerAboveFive": "7ac988bf30a11399050e3935b22a358be3c8c069bbcc16dc19de2c439b59cc15",
+    "ResidualSelmerKernelAboveFive": "d9ea884d9e52ba6abbe483a572a5172d7d91b22187b13ef0cc68e160e6d7f04d",
+    "CyclotomicClassCharacterAboveFive": "9cb16a06d9892d6bd6b1c04f6e641f25cb10efa76c5927de57845c087121aa3a",
+    "CyclotomicPrimeClassAboveFive": "83ddb1ef6dd70fa9f3f25e5d43f85683fc010688e594991e2ce79c8738259a8e",
+    "CyclotomicClassEigenvectorAboveFive": "10dbf62188450821eafec8ee1aa4bdb66fee671608dbd280fe6ca756e2fa772a",
+    "EisensteinAtUnobstructedPrime62": "940d0188c5cfd371a15c09a8c20f0391cf6625667b1ffc65e1befa4653ba7d72",
+    "ThreeProbeClassComparisonAbove83": "38b75b445a8f22dd35159fe8df18bde94442f7306e70300d99fa4d86b06c23eb",
+    "RegularClassNumbers62": "9125f44210479c6af23d14d8796067b1cae9091ab9e2dcee10dfcc0cc601440a",
+    "OddCyclotomicClassVanishing62": "8a0bf26b91815c4588babd32d1f5af21db5fb9de0954e3813c5a95f55f408dc6"
+  }
+}

@@ -1,0 +1,24 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 6e3fd43165f2d39f203525196a54014fd67f2c2e10410a3e6b2b94b1068179ac.
+
+rank-v493
+1da30a89d0b812c3053da9a33d6be17e7d77044b0b3e1ab71ef7017c7a673c86  UnitaryPolynomialHighestWeight.lean
+MODULE_OK UnitaryPolynomialHighestWeight 362976 bytes
+'K124.UnitaryPolynomial.glThreePolynomialQuotient_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.glThreeWeightVector_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.glThreeWeightVector_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v494
+329e2f362b171d2460da8cd6dd7a7db9526e9c82bfc2841f5295632ddf3be94f  RankThreeConjugateSatakeSeparation.lean
+MODULE_OK RankThreeConjugateSatakeSeparation 79304 bytes
+'K124.exists_conjugateSatake_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v497
+61bb6785081e9eff90cfb899980d7042a79a6ea60b325472f7a88ea2534d10dc  UnitaryWeightAtUpperBorel.lean
+MODULE_OK UnitaryWeightAtUpperBorel 91488 bytes
+'K124.UnitaryPolynomial.glThreeWeightVector_upperTriangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.glThreeWeightVector_weight61' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

@@ -1,0 +1,41 @@
+[
+  {
+    "level": 8,
+    "weight": 125,
+    "character": -4,
+    "dimension": 122,
+    "fourier_rows": 367,
+    "fourier_columns": 122,
+    "fourier_entries_checked": 44774,
+    "hecke_equations_checked": 14884,
+    "fourier_row_sha256": "d3545b0d1989dcbe317543813b4d49bb5ffa73a9434f6796c78d346d6c915635",
+    "lean_source_sha256": "eeabac53e04b0e84b6ab31786cacab66c8cd62b6bd26e425b18e151ba4d9fef7",
+    "hecke_matrix_sha256": "d446b997bec131d8ec5785d1afd75c036f0c87640796b97ccafeac51e8eae6c9"
+  },
+  {
+    "level": 8,
+    "weight": 125,
+    "character": -8,
+    "dimension": 123,
+    "fourier_rows": 370,
+    "fourier_columns": 123,
+    "fourier_entries_checked": 45510,
+    "hecke_equations_checked": 15129,
+    "fourier_row_sha256": "69008af43d1018acf5fc0a255e0f396206d023b49dd1405f9ba430da6cb195c8",
+    "lean_source_sha256": "c6deb8a3196013217001bbfbd3d9634e25d754a299b85b618b08bdc4d34e7734",
+    "hecke_matrix_sha256": "a5ade5f90f2f1f23e8e1a7a2fbf49bc9a0cf08fb8892f4338bd1e73b9e4d4053"
+  },
+  {
+    "level": 16,
+    "weight": 63,
+    "character": -4,
+    "dimension": 121,
+    "fourier_rows": 364,
+    "fourier_columns": 121,
+    "fourier_entries_checked": 44044,
+    "hecke_equations_checked": 14641,
+    "fourier_row_sha256": "3868c4e3a090fd3af06bb00e6287d4fadb2286c2d5c07d98a699b79ffc465fb1",
+    "lean_source_sha256": "bb07b386dab7c9b9d1661f0d16c200ff2b43638866741e1ced0e8ba6bd832de4",
+    "hecke_matrix_sha256": "ae2da1db89c9c1d6a696c7f04eab3dafceb289499c0a96d0c7b677a2d82c9734"
+  }
+]

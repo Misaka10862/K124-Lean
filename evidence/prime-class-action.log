@@ -1,0 +1,4 @@
+Lean 4.33.1 in the Linux HPC workspace, observed 2026-11-26 22:05 CST
+Remote log: continuation-k124-class-action-and-local-api-v2.log
+'K124.notVanishOfPrimeClassAction62' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK SelmerFromPrimeClassAction

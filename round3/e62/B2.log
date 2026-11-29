@@ -1,0 +1,23 @@
+q=2 rows=25/550 seconds=0.0850726
+q=2 rows=50/550 seconds=0.160068
+q=2 rows=75/550 seconds=0.236723
+q=2 rows=100/550 seconds=0.327833
+q=2 rows=125/550 seconds=0.399191
+q=2 rows=150/550 seconds=0.468461
+q=2 rows=175/550 seconds=0.55815
+q=2 rows=200/550 seconds=0.645384
+q=2 rows=225/550 seconds=0.732835
+q=2 rows=250/550 seconds=0.814623
+q=2 rows=275/550 seconds=0.900587
+q=2 rows=300/550 seconds=1.0028
+q=2 rows=325/550 seconds=1.08359
+q=2 rows=350/550 seconds=1.17426
+q=2 rows=375/550 seconds=1.25139
+q=2 rows=400/550 seconds=1.34449
+q=2 rows=425/550 seconds=1.44218
+q=2 rows=450/550 seconds=1.51532
+q=2 rows=475/550 seconds=1.59473
+q=2 rows=500/550 seconds=1.67601
+q=2 rows=525/550 seconds=1.75639
+q=2 rows=550/550 seconds=1.83368
+COMPLETE q=2 dimension=550 elapsed=2.05585

@@ -1,0 +1,11 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+HPC result directory rank-three-spectrum-lean.uW74gb
+MODULE_OK RankThreeRamifiedLatticeBasis 1494968 bytes
+35adb4811dbb5f3a12cf8a634b81debb6919bb990d4e0b7621ad7347b89db6bc  RankThreeRamifiedLatticeBasis.lean
+'K124.integralBasisOfHyperbolicPair3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianIntegralBasis3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinIntegralBasis3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.exists_padicIntTwoSquareEqNegSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.exists_padicIntThreeSquareEqNegTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianIntegralBasisOfPadicMap3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinIntegralBasisOfPadicMap3' depends on axioms: [propext, Classical.choice, Quot.sound]

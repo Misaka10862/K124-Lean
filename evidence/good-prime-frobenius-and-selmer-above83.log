@@ -1,0 +1,45 @@
+Lean 4.33.1, Linux HPC, 2026-11-26–27 CST.
+Extracted from the successful remote replay logs.
+
+MODULE_OK ClassicalProbeCharacters
+MODULE_OK NewformActualFrobenius
+MODULE_OK RationalProbeAtValuation
+MODULE_OK RankTwoHeckePolynomial
+MODULE_OK NewformHeckeAtProbeTrace
+MODULE_OK TypeIIActualFrobenius
+MODULE_OK FourierCoefficientSpan
+MODULE_OK TypeIIQuadraticTwistAtProbe
+All printed axioms: propext, Classical.choice, Quot.sound.
+
+MODULE_OK EisensteinTypeIIProbe62
+The two matrix conclusions inherit the verified Fourier-table evaluation.
+
+MODULE_OK GaussianAdditionalCandidate643
+MODULE_OK GaussianAdditionalCandidate277036009
+The five shifted determinant residues at 643 are 92, 562, 139, 243, 597
+in the order C4, C8, Jplus, Jminus and the unitary pencil.
+At 277036009 they are 139342335, 250036615, 261615960, 166366521, 18888996.
+MODULE_OK SmallPrimeCover62
+MODULE_OK GaussianProbePrimeUnits62
+MODULE_OK StrictProbesAbove83
+MODULE_OK GaussianTraceWithPrimeUnits62
+MODULE_OK ThreeProbeSelmerAbove83
+The pointwise and good-prime mathematical implications have the three
+standard axioms. The arithmetic and Selmer assembly inherit the
+executed native_decide checks. The final audit contains no sorryAx.
+
+Remote log names:
+continuation-k124-classical-probe-characters-v1.log
+continuation-k124-newform-actual-frobenius-v3.log
+continuation-k124-rank-two-probe-algebra-v2.log (RationalProbeAtValuation)
+continuation-k124-rank-two-probe-algebra-v5.log (RankTwoHeckePolynomial)
+continuation-k124-newform-hecke-at-probe-v6.log
+continuation-k124-actual-typeii-frob-v2.log
+continuation-k124-eisenstein-typeii-probe-v1.log
+continuation-k124-fourier-span-v4.log
+continuation-k124-typeii-quadratic-v2.log
+continuation-k124-gaussian-extra-643-v2.log
+continuation-k124-gaussian-extra-277036009-v2.log
+continuation-k124-small-prime-cover-v1.log
+continuation-k124-small-prime-selmer-v1.log (StrictProbesAbove83)
+continuation-k124-small-prime-selmer-v2.log

@@ -1,0 +1,27 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 dda629ceeb72b3124c335d5a7da33a6c86c685a299c614ad5353ae0e0d86f6fb.
+
+rank-v230
+1752534812fcfc02cdb6b2f88291c37d45344b0a3bc14e1d762863ccaeac4d43  HermitianIsotropicLineCharts.lean
+MODULE_OK HermitianIsotropicLineCharts 1011576 bytes
+'HermitianIsotropicLineCharts.chartsEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HermitianIsotropicLineCharts.trace_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HermitianIsotropicLineCharts.card_isotropicLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HermitianIsotropicLineCharts.card_isotropicLine_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v233
+e78b85541690ce62a38d06c8dcd960bea38399b81875c9f98679786e7a43aadf  UnitaryInertWittBasis.lean
+MODULE_OK UnitaryInertWittBasis 468632 bytes
+'K124.UnitaryNeighbors.integralWittBasisOfNormTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.eisensteinInertWittBasisTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.eisensteinInertWittBasisFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v234
+d0445aace32d3fff265f7bbce96096cce35efda87511e14fcb1690ff49650838  UnitaryWittNeighborFactorization.lean
+MODULE_OK UnitaryWittNeighborFactorization 2473624 bytes
+'K124.UnitaryNeighbors.Witt.wittNeighborStep_mat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.Witt.mem_wittNeighborDoubleCoset' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

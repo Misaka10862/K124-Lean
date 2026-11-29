@@ -1,0 +1,17 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 913f316bd492b0c664ce58bd418b7a89777147d375be525c1131f1f621771297.
+
+rank-v264
+f91a34dda3a8d3213032abda966977560d4dfdf4aaa26e08896f0a47f1710bc7  UnitaryWittOrbitBound.lean
+MODULE_OK UnitaryWittOrbitBound 1167480 bytes
+'K124.UnitaryNeighbors.wittNeighborHeckeCosets_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v268
+302edd19ccabf52522be5503a033b59eb686e03467dbe0d3240b4d6031d33b47  FiniteUnitaryProbeProjection.lean
+MODULE_OK FiniteUnitaryProbeProjection 303032 bytes
+'K124.UnitaryNeighbors.pLoc_conjFin_at_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.finiteUnitaryAtFixedProbe_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.finiteUnitaryAtFixedProbe_mem_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

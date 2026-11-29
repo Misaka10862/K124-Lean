@@ -1,0 +1,12 @@
+Lean 4.33.1, Linux HPC.
+
+rank-v89
+944d4dabb53254eb9575a0c75bcf8e6c408c2741081e0ef4287dd093e3f64988  RationalUnitaryBasisOfIntegralGram.lean
+MODULE_OK RationalUnitaryBasisOfIntegralGram 191408 bytes
+'K124.rationalUnitaryBasisOfIntegralGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+rank-v91
+0256f9911171d4ae7daae75ea38998c2e22fc2f74ecdd1f016ef1e850c8c24c6  HermitianGramValuations.lean
+MODULE_OK HermitianGramValuations 157344 bytes
+'K124.integralMatrixOfValuations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rationalUnitaryBasisOfGramValuations' depends on axioms: [propext, Classical.choice, Quot.sound]

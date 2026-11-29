@@ -1,0 +1,17 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 b3d36ab93f5e6bb8d86ec634e3d0857f1bdd833eb3ae5eaae192e3bbb99aabe2.
+
+rank-v235
+63600d4d92424dfccfaa13d4b8f1be093a648e1404ea9cdfe965d2809f8fdda3  RankThreeRamifiedCompletionIwasawa.lean
+MODULE_OK RankThreeRamifiedCompletionIwasawa 424912 bytes
+'K124.cmConjAtFixedCompletion_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.valued_cmConjAtFixedCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.cmConjAtFixedCompletion_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.padicBaseIntegersAtPlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.cmConjAtFixedCompletion_fixesPadicIntegers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianDyadicCompletionIntegralBasis3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinRamifiedCompletionIntegralBasis3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianDyadicFullLatticeIwasawa3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinRamifiedFullLatticeIwasawa3' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

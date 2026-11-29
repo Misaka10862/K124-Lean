@@ -1,0 +1,38 @@
+Linux HPC, 2026-11-27 CST, Lean 4.33.1.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Alpöge sources at 7cbf7a0c32fca1badf05931879a37c3f8a2b03b4 with the recorded patch.
+Success markers, nonempty module objects and source SHA-256 verified in the isolated project.
+
+'K124.fixesSixRootsOfSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelSixCharacterValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelSixCharacterTrivialOfValueOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelSixInertiaInvolutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK EisensteinTypeIITameInertia
+560ad7faece67e6c5c6fff0d1fbad5b183b09175294719afd9d3764c467e4947  EisensteinTypeIITameInertia.lean
+OLEAN_PRESENT EisensteinTypeIITameInertia
+'K124.newformDeterminantUnitValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.weight125NewformDeterminantMinusOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK NewformDeterminantNontrivial
+83a4017b0dcd89db6d89bd96bf27ec7ea888e442551085dc864404bba1e3b163  NewformDeterminantNontrivial.lean
+OLEAN_PRESENT NewformDeterminantNontrivial
+'K124.levelSixDeterminantAtCoefficientPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelSixUnramifiedAwayFromThreeAndCoefficientPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.levelSixDeterminantUnramifiedOutsideThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK EisensteinTypeIIDeterminantLocal
+5ae5ca43b0e108f6ed808fa81fe9261a3c692cfc98824676703747debbd1c328  EisensteinTypeIIDeterminantLocal.lean
+OLEAN_PRESENT EisensteinTypeIIDeterminantLocal
+'K124.cyclotomicCharacterKernelIsOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.cyclotomicCharacterTrivialOfAllFiniteInertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK FiniteCyclotomicCharacterInertia
+3d79f8812127feb847064cb577a2226f6b1a49ee4915bee85f8ab3c1ad90a4fd  FiniteCyclotomicCharacterInertia.lean
+OLEAN_PRESENT FiniteCyclotomicCharacterInertia
+'K124.levelSixDeterminantNontrivialOnThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.weight125TypeIIDeterminantNontrivialOnThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.weight125TypeIIInertiaAtThreeCharacters' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK EisensteinTypeIIThreeInertia
+22825a3928f94dc15bd0acb10a8e40a81439df424c686740db08652aa3538aa2  EisensteinTypeIIThreeInertia.lean
+OLEAN_PRESENT EisensteinTypeIIThreeInertia
+'K124.typeIILevelThreeOfAlternateAttachment' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK TypeIILevelFromLevelThreeAttachment
+478576e11a585b75ab9d021a17bf2b96605ebae5412b961f8a19f508aee85458  TypeIILevelFromLevelThreeAttachment.lean
+OLEAN_PRESENT TypeIILevelFromLevelThreeAttachment (343032 bytes)

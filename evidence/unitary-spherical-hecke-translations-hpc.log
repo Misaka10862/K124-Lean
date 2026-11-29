@@ -1,0 +1,11 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 4cb7fe2bbe7fd52240d3c4b3550dfa75b8387c2d9f110fbb8f5f4624ec5a8541.
+
+rank-v472
+6e34aed428c96a0854d663ab75b3a079863da637868e14021d705fdaaebbefdf  UnitarySphericalHeckeTranslations.lean
+MODULE_OK UnitarySphericalHeckeTranslations 811800 bytes
+'K124.UnitaryNeighbors.sphericalRightTranslationEigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.storedAdelicRepresentative_atProbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.storedSphericalRightTranslationEigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

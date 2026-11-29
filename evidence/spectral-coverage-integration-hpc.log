@@ -1,0 +1,69 @@
+Lean 4.33.1, Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw spectral integration archive SHA-256 073e831e7f185b3ee3d125ded329896d110330b649b8f7b0d26acec9b2ea9ec6.
+Supplied spectral proof archive SHA-256 9c6e24dbcb7910a61d9956848823ad943bb36a7b574b41f502e9524a13012c7b.
+The two compiled evaluations inherited by the Eisenstein proofs are the modulus primality and the previously checked rank certificate.
+Replay v139 used launch-k124-continuation-rank.sh with cached v130 and v129.
+Replay v143 used launch-k124-joined-rank-v120.sh with the v51 cohomology closure and verified roots v139 v130 v129 v121.
+Replay v144 used the same joined launcher and the verified rank roots v116 v111 v110 v102 v100 v97 v95 v94 v92 v91 v89 v88 v84 v83 v81 v75 v71 v69 v65 v62 v61 v60 v57.
+
+rank-v139
+aa82eb85c2e13f9cddad0e848ed7177209105203f405f52e631d884e35f21fcf  SpectralPencil.lean
+MODULE_OK SpectralPencil 251344 bytes
+'K124.SpectralPencil.eval_pencilPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.SpectralPencil.pencil_root_of_mapped_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.SpectralPencil.isUnit_sub_of_mapped_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.SpectralPencil.isUnit_of_integer_residue_certificate' depends on axioms: [propext, Quot.sound]
+'K124.SpectralPencil.isUnit_sub_from_integer_residue_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+a3b1b5238a4de54dba1aabbd55373b85b9248b38d632207daac7c9c1836090a9  HeckeEvaluationCoordinates.lean
+MODULE_OK HeckeEvaluationCoordinates 445088 bytes
+'K124.HeckeEvaluationCoordinates.synthesis_bijective_of_finrank_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.HeckeEvaluationCoordinates.scaled_operator_eq_of_matrix_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.HeckeEvaluationCoordinates.pencilEigenvectorOfEvaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.HeckeEvaluationCoordinates.unitDifferenceOfEvaluationResidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v143
+7118444f32bf402587e45f6a66f7c92cbc0cf35ded040d45e961ad0dcf27704b  HeckeNegativeSubspace.lean
+MODULE_OK HeckeNegativeSubspace 212032 bytes
+'K124.negativeHeckeEigenvectorOfDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.negativeHeckeEigenvectorOfSeparator' depends on axioms: [propext, Classical.choice, Quot.sound]
+9e6546bcf519f42fb12e9b549b64fce57757e813c09251637c67bf2eb3b719ad  ConcreteProbeEvaluation62.lean
+MODULE_OK ConcreteProbeEvaluation62 161504 bytes
+'K124.gaussianUnitarySpectralTraceOfEvaluation62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinUnitarySpectralTraceOfEvaluation62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EisensteinRecovery.instFactPrimeOfNatNat_eisensteinRecoveryRank._native.native_decide.ax_1,
+ K124.EisensteinRecovery.evaluationFullRankCheck._native.native_decide.ax_1_1✝]
+'K124.eisensteinRecoveredActionOfEvaluation62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EisensteinRecovery.instFactPrimeOfNatNat_eisensteinRecoveryRank._native.native_decide.ax_1,
+ K124.EisensteinRecovery.evaluationFullRankCheck._native.native_decide.ax_1_1✝]
+17a2e1338c374888781fe819b49252e35cff87afc9dff2f9cb3eb2f0d8330a58  ProbeNegativeTransfer62.lean
+MODULE_OK ProbeNegativeTransfer62 164656 bytes
+'K124.gaussianUnitarySpectralTraceOfSeparator62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinUnitarySpectralTraceOfSeparator62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EisensteinRecovery.instFactPrimeOfNatNat_eisensteinRecoveryRank._native.native_decide.ax_1,
+ K124.EisensteinRecovery.evaluationFullRankCheck._native.native_decide.ax_1_1✝]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v144
+b22f5447a9d5e59e77279d8946eb8be1394fa9dd3084bd39d728b012efc13cd2  UnitaryRightCosetHecke.lean
+MODULE_OK UnitaryRightCosetHecke 282392 bytes
+'K124.rightCosetHecke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rightCosetHeckeEvalOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

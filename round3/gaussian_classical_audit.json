@@ -1,0 +1,124 @@
+[
+  {
+    "level": 8,
+    "weight": 125,
+    "character": -4,
+    "dimension": 122,
+    "sturm": 125,
+    "highest_vanishing_eta_exponents": [
+      0,
+      4,
+      -238,
+      484
+    ],
+    "hauptmodul_eta_exponents": [
+      4,
+      -2,
+      2,
+      -4
+    ],
+    "eta_divisors": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "top_eta_cusp_orders": {
+      "1": "1",
+      "2": "1",
+      "4": "1",
+      "8": "122"
+    },
+    "hauptmodul_cusp_orders": {
+      "1": "1",
+      "2": "0",
+      "4": "0",
+      "8": "-1"
+    },
+    "modularity_congruences_and_character_verified": true,
+    "independent_Euler_product_coefficients_match": true
+  },
+  {
+    "level": 8,
+    "weight": 125,
+    "character": -8,
+    "dimension": 123,
+    "sturm": 125,
+    "highest_vanishing_eta_exponents": [
+      2,
+      1,
+      -243,
+      490
+    ],
+    "hauptmodul_eta_exponents": [
+      4,
+      -2,
+      2,
+      -4
+    ],
+    "eta_divisors": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "top_eta_cusp_orders": {
+      "1": "1",
+      "2": "1/2",
+      "4": "1/2",
+      "8": "123"
+    },
+    "hauptmodul_cusp_orders": {
+      "1": "1",
+      "2": "0",
+      "4": "0",
+      "8": "-1"
+    },
+    "modularity_congruences_and_character_verified": true,
+    "independent_Euler_product_coefficients_match": true
+  },
+  {
+    "level": 16,
+    "weight": 63,
+    "character": -4,
+    "dimension": 121,
+    "sturm": 126,
+    "highest_vanishing_eta_exponents": [
+      0,
+      0,
+      6,
+      -120,
+      240
+    ],
+    "hauptmodul_eta_exponents": [
+      2,
+      -1,
+      0,
+      1,
+      -2
+    ],
+    "eta_divisors": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "top_eta_cusp_orders": {
+      "1": "1",
+      "2": "1",
+      "4": "1",
+      "8": "1",
+      "16": "121"
+    },
+    "hauptmodul_cusp_orders": {
+      "1": "1",
+      "2": "0",
+      "4": "0",
+      "8": "0",
+      "16": "-1"
+    },
+    "modularity_congruences_and_character_verified": true,
+    "independent_Euler_product_coefficients_match": true
+  }
+]

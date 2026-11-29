@@ -1,0 +1,5 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+EtaCuspQProfile source SHA-256 8d96260a51abcb8cffa895bde98bba43b89d9bdcfac8211b1098fc36df7433f7, olean bytes 352432
+'K124.etaOfAffineAtQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaProductCuspQProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaProductTranslatedZeroAtCusp' depends on axioms: [propext, Classical.choice, Quot.sound]

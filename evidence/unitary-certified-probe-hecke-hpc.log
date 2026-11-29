@@ -1,0 +1,47 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 8d44ec5ed4ac7717c5b242fdeb7cc8da19885996f87452125676d9f278aca9d7.
+
+rank-v279
+632c7a2a8a4cd9eb97c2d46e192ca2363731f01d862973760b1af27324f835cd  UnitaryStoredHeckeTrace.lean
+MODULE_OK UnitaryStoredHeckeTrace 622344 bytes
+'K124.UnitaryNeighbors.numeratorValues_paired_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.evaluate_storedRightCosetHecke' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v280
+16b186b2ec248944e51c552d7df315f804a259ecc68607ceb6cf980e5f0478bf  FiniteUnitaryProbeInsertion.lean
+MODULE_OK FiniteUnitaryProbeInsertion 282096 bytes
+'K124.UnitaryNeighbors.finiteUnitaryAtFixedProbe_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.finiteUnitaryInsertAtFixedProbe_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.finiteUnitaryIntegralAtFixedProbe_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v281
+7d68bcfe25081437a2f61a4f64855c94c4d6ddc7fc46188a3c9d12c666235685  UnitaryProbeLocalExhaustion.lean
+MODULE_OK UnitaryProbeLocalExhaustion 843960 bytes
+'K124.UnitaryNeighbors.probeLocalHeckeCosets_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.Probe2.localHecke_exhaustive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe2.distinctCosets._native.native_decide.ax_1_1,
+ Probe2.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.localHecke_exhaustive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe3.distinctCosets._native.native_decide.ax_1_1,
+ Probe3.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.localHecke_exhaustive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe5.distinctCosets._native.native_decide.ax_1_1,
+ Probe5.unitaryNumerators._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v282
+7f2e9574ec21bf8d1495155e625d13efe29bb14a9c69b005f4d411f007a0a961  UnitaryStoredAdelicHecke.lean
+MODULE_OK UnitaryStoredAdelicHecke 429816 bytes
+'K124.UnitaryNeighbors.storedAdelicHeckeReindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

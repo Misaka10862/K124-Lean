@@ -1,0 +1,17 @@
+Lean 4.33.1, Linux HPC, 2026-11-26 23:01–23:15 CST.
+Remote logs:
+continuation-k124-class-group-ideal-transport-v2.log
+continuation-k124-class-group-action-v2.log
+continuation-k124-class-group-action-v5.log
+continuation-k124-class-group-action-v7.log
+
+MODULE_OK ClassGroupIdealTransport
+MODULE_OK ClassGroupRingAction
+MODULE_OK ClassGroupResidueAction
+MODULE_OK CyclotomicClassGroupAction
+'K124.classGroupMulEquiv_mk0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.cyclotomicClassGroupAction_on_prime_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+At 23:17 CST:
+MODULE_OK FiniteGroupCanonicalComparison62
+K124.primeNotDvdOrderOfCanonicalCyclotomicComparison62 has no sorryAx. It inherits dependencies from the verified native matrix computations.

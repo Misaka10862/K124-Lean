@@ -1,0 +1,16 @@
+Lean 4.33.1 on the LZU HPC instance.
+MODULE_OK DeterminantAbsLU
+MODULE_OK EisensteinProbe2TypeII (dimension 40)
+MODULE_OK EisensteinProbe2AdjointPlus (dimension 20)
+MODULE_OK EisensteinProbe2AdjointMinus (dimension 20)
+MODULE_OK EisensteinProbe5TypeII (dimension 40)
+MODULE_OK EisensteinProbe5AdjointPlus (dimension 20)
+MODULE_OK EisensteinProbe5AdjointMinus (dimension 20)
+MODULE_OK EisensteinClassicalDeterminants
+The shifted squares of the recorded matrices are formed in Lean over Int.
+The factorization and diagonal-product data checks run with native_decide
+over the rationals. The four final theorems give the exact natural constants
+c2, j2, c5, j5 used in obstructionGcd. Their native computation dependencies
+appear in the axiom audits. The equality multiplying the adjoint determinant
+magnitudes uses kernel evaluation.
+classical_e3_recomputed.json SHA-256 65b62ae468d6732cd5bb4902ec6bda3019834d1835e6b3b2aafd2d4ee2afcb1e

@@ -1,0 +1,60 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 0f00a3e4bac25a1b79bfb9fbf4bb904c05a42c7c71c1458ca67d4196022b9c41.
+
+rank-v325
+cdd0189b84fbbf8328288bb50c6116dd67ff355476a6e3c69ba1136f8327927d  UnitaryStoredHeckeActionMatrix.lean
+MODULE_OK UnitaryStoredHeckeActionMatrix 319296 bytes
+'K124.UnitaryNeighbors.storedRightCosetHecke_actionMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.Probe2.heckeNegative62_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe2.distinctCosets._native.native_decide.ax_1_1,
+ Probe2.exhaustivePairing._native.native_decide.ax_1_1,
+ Probe2.matchedConjugates._native.native_decide.ax_1_1,
+ Probe2.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe2.actionMatrix62_of_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe2.distinctCosets._native.native_decide.ax_1_1,
+ Probe2.exhaustivePairing._native.native_decide.ax_1_1,
+ Probe2.matchedConjugates._native.native_decide.ax_1_1,
+ Probe2.unitaryNumerators._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.points._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.terms._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.heckeNegative62_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe3.distinctCosets._native.native_decide.ax_1_1,
+ Probe3.exhaustivePairing._native.native_decide.ax_1_1,
+ Probe3.matchedConjugates._native.native_decide.ax_1_1,
+ Probe3.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.actionMatrix62_of_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe3.distinctCosets._native.native_decide.ax_1_1,
+ Probe3.exhaustivePairing._native.native_decide.ax_1_1,
+ Probe3.matchedConjugates._native.native_decide.ax_1_1,
+ Probe3.unitaryNumerators._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.points._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.terms._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.heckeNegative62_val' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe5.distinctCosets._native.native_decide.ax_1_1,
+ Probe5.exhaustivePairing._native.native_decide.ax_1_1,
+ Probe5.matchedConjugates._native.native_decide.ax_1_1,
+ Probe5.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.actionMatrix62_of_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe5.distinctCosets._native.native_decide.ax_1_1,
+ Probe5.exhaustivePairing._native.native_decide.ax_1_1,
+ Probe5.matchedConjugates._native.native_decide.ax_1_1,
+ Probe5.unitaryNumerators._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.points._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.terms._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK

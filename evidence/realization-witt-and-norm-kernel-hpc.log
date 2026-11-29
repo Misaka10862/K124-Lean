@@ -1,0 +1,25 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 940c6f5b44bb4775618c229373d3d0355462502359691d09ebb734f74451c6fe.
+
+rank-v412
+6a567340bb91a3879bb0abc3582d5e74254414c32fa08130fea3a5a0615e1980  SimplicialRealizationFunctorial.lean
+MODULE_OK SimplicialRealizationFunctorial 273736 bytes
+'K124.SimplicialRealization.realizationMap_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.SimplicialRealization.classifyingMap_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.SimplicialRealization.basedHomotopyMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.SimplicialRealization.classifyingHomotopyMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v416
+e4ce1d1d78a42733b0358d91e8c92303fc697cc99c40dae31740c38c0e4c1946  UnitaryProbeFirstColumn.lean
+MODULE_OK UnitaryProbeFirstColumn 965176 bytes
+'K124.UnitaryNeighbors.wittBasisWithReferenceColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v417
+d965edc8d03c1f99a20c52f4c8fe4c41b0dc682ff6014706674b0104f0abb482  PrincipalUnitNormKernel.lean
+MODULE_OK PrincipalUnitNormKernel 134144 bytes
+'K124.principalUnitNormKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.principalUnitCharacter_trivialOnNormKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

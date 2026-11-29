@@ -1,0 +1,4 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+AbsoluteRestrictionToGs source SHA-256 a4dffc5b0bc8d8645cf7c2da8b7fca20421a5028d54ef6295995d864e98a2f60, olean bytes 312168
+'K124.restrictAbsoluteToGs_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.restrictAbsoluteToGs_eq_one_of_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]

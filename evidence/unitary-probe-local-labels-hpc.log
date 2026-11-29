@@ -1,0 +1,58 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 bb3c9d42ab7456becf2a5b91be4b61f13a9875ad69942416302284e72fff31cf.
+
+rank-v242
+7541bef1f13bf676458a1c9b4eea069c67c77255ebbb18392c6b00ebe56a7134  UnitaryProbeResidueFields.lean
+MODULE_OK UnitaryProbeResidueFields 694288 bytes
+'K124.UnitaryNeighbors.probeResidue_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.probeResidue_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.probeResidueConj_eq_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.probeResidue_line_and_trace_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.gaussianProbe_residue_card_and_frobenius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryNeighbors.eisensteinProbe_residue_card_and_frobenius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v243
+15de1999249c75ee63bfa5d5cadb9ab3cccad9b5b5469adad7c0a328510ba67a  UnitaryProbeLocalDistinct.lean
+MODULE_OK UnitaryProbeLocalDistinct 617376 bytes
+'K124.UnitaryNeighbors.probeLocalCosets_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.storedLocalHeckeEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.Probe2.localHeckeEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe2.distinctCosets._native.native_decide.ax_1_1,
+ Probe2.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.localHeckeEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe3.distinctCosets._native.native_decide.ax_1_1,
+ Probe3.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.localHeckeEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe5.distinctCosets._native.native_decide.ax_1_1,
+ Probe5.unitaryNumerators._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v245
+a3fad337020d56cbeba6322cedf32dcd092e97337adc9a75765d124838c5564d  WittPrimitiveIsotropicColumns.lean
+MODULE_OK WittPrimitiveIsotropicColumns 775848 bytes
+'WittPrimitiveIsotropicColumns.reducedColumn_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittPrimitiveIsotropicColumns.reducedColumn_isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittPrimitiveIsotropicColumns.normalizedColumn_reduction_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittPrimitiveIsotropicColumns.realizedIsotropicPoint_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WittPrimitiveIsotropicColumns.normalizedColumn_eq_reference_add_pi_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WittPrimitiveIsotropicColumns.reference_add_pi_correction_isotropic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WittPrimitiveIsotropicColumns.dvd_normalized_pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

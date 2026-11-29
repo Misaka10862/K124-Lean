@@ -1,0 +1,10 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 b95d83915f92f9e2580abdb1eb9571d207992fb9e25ccca528cd90987e0e4331.
+
+rank-v425
+700ffa45ac5d1d2b8d6b3e47a07e7ce1b06a6cc054a3a81d173a870421e13971  RationalEtaleStalkCyclotomic.lean
+MODULE_OK RationalEtaleStalkCyclotomic 222584 bytes
+'K124.rationalEtaleStalkCoordinate_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rationalEtaleStalkCoordinate_restricted_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

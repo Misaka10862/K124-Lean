@@ -1,0 +1,16 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 089a68b7d803640af9665bb9c8a2427644a067586f1eda20e12c557c8de3c18b.
+
+rank-v397
+fa71c98e02d904a2a950f6afc299d60706e5aadce80bac328b0d64f5323031c9  EtaleRootsModuleStalk.lean
+MODULE_OK EtaleRootsModuleStalk 459048 bytes
+'K124.affineRootModuleStalkHom_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.affineRootModuleStalkEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v398
+c758c903d0ed1d934e5dc2258951d5ebdae1cffbb1c829897ecdbdbc6d7fd079  RankTwoProjectiveInertia.lean
+MODULE_OK RankTwoProjectiveInertia 407864 bytes
+'K124.rankTwoProjectiveInertiaCentralizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

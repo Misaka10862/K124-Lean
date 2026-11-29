@@ -1,0 +1,4 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+MODULE_OK ClassDualWeightProjection 181288 bytes
+83f550adcf04e59e0a54373ae9a33d1dcd128dfc0dfda73a5e9636d9e7f83d90  ClassDualWeightProjection.lean
+'K124.equivariantFunctionalEqZeroOfZeroWeightSpace' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,45 @@
+Lean 4.33.1, Linux HPC isolated workspace.
+
+Original snapshot round25, gaussian-v37.
+89dea01a4f0b695442e957351e05faf82e6d3d5e41ea3eef494ee7e88612195d  FiniteCuspNormBound.lean
+MODULE_OK FiniteCuspNormBound 399568 bytes
+FiniteCuspNormBound.lean:18:28: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FiniteCuspNormBound.lean:18:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FiniteCuspNormBound.lean:57:2: warning: Unused tactic linter: `change
+  (((T ^ n : SL(2, ℤ)).val 1 0 : ℤ) : ℂ) * (τ : ℂ) + (((T ^ n : SL(2, ℤ)).val 1 1 : ℤ) : ℂ) = 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FiniteCuspNormBound.lean:97:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'K124.qExpansionOrderOfMultiplePeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.cuspEqZeroOfFiniteNormBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Original snapshot round25, gaussian-v37.
+cc4e8995bfe2bd73947b1b4b580142bb67d27836e3bc53a1dc1ebe2bf9541140  GaussianModularGroupTables.lean
+MODULE_OK GaussianModularGroupTables 1216888 bytes
+'K124.gaussianEightParabolicGeneration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianEightCuspCoverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianEightCuspFactorizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianSixteenParabolicGeneration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianSixteenCuspCoverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianSixteenCuspFactorizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Original snapshot round25, gaussian-v37.
+7b522b68a637de08d1876aad0c6beaa0f1851bdcde672fa2c21618ef00f7a4ab  GaussianCuspBounds.lean
+MODULE_OK GaussianCuspBounds 150848 bytes
+GaussianCuspBounds.lean:59:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'K124.gaussianC4EqZeroOfVanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianC8EqZeroOfVanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianJplusEqZeroOfVanishing' depends on axioms: [propext, Classical.choice, Quot.sound]

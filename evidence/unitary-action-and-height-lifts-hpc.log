@@ -1,0 +1,44 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 6b5cef3860e5954807bf8334c92fc5af441ccda75fecda683023ce54da6b259b.
+
+rank-v379
+eb4828987dcbe85a319570f52cd5883969c557faf17750fe68463f2a600b7787  UnitaryProbeTwoCertifiedAction.lean
+MODULE_OK UnitaryProbeTwoCertifiedAction 45392 bytes
+'K124.UnitaryNeighbors.Probe2.certifiedActionMatrix62' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ distinctCosets._native.native_decide.ax_1_1,
+ exhaustivePairing._native.native_decide.ax_1_1,
+ matchedConjugates._native.native_decide.ax_1_1,
+ unitaryNumerators._native.native_decide.ax_1_1,
+ StoredActionRows2.block_00._native.native_decide.ax_1_1,
+ StoredActionRows2.block_01._native.native_decide.ax_1_1,
+ StoredActionRows2.block_02._native.native_decide.ax_1_1,
+ StoredActionRows2.block_03._native.native_decide.ax_1_1,
+ StoredActionRows2.block_04._native.native_decide.ax_1_1,
+ StoredActionRows2.block_05._native.native_decide.ax_1_1,
+ StoredActionRows2.block_06._native.native_decide.ax_1_1,
+ StoredActionRows2.block_07._native.native_decide.ax_1_1,
+ StoredActionRows2.block_08._native.native_decide.ax_1_1,
+ StoredActionRows2.block_09._native.native_decide.ax_1_1,
+ StoredActionRows2.block_10._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.points._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.terms._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v371
+1a7f58dfd4e74a520f24253f345a06339653a972337fac0e5a91e967ed1fc51b  PadicProbeHeightLifts.lean
+MODULE_OK PadicProbeHeightLifts 347464 bytes
+'K124.UnitaryNeighbors.heightRootTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.heightRootThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.heightRootFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v372
+3319895f221bf987a8239fe2f3001552ff14fd7aa18dc01e65fd28b18c9be8c5  ProbeHeightDivisibility.lean
+MODULE_OK ProbeHeightDivisibility 129160 bytes
+'K124.UnitaryNeighbors.rowDivisibility_of_congruent_coord' depends on axioms: [propext, Quot.sound]
+'K124.UnitaryNeighbors.primitive_image_not_divisible_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

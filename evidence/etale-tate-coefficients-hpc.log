@@ -1,0 +1,28 @@
+Lean 4.33.1, Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw round51 archive SHA-256 2831b43d3524900cd68977c97b696616ce9c0c90e7ebdfd83112097ef07911d9.
+
+rank-v129
+1fb9839425468c6a0e7dc9c6c1d4587da0f9150331680daec0d3404011e5b2a0  EtaleCyclotomicTwist.lean
+MODULE_OK EtaleCyclotomicTwist 664032 bytes
+'K124.commRingRootsOfUnity' depends on axioms: [propext, Quot.sound]
+'K124.etaleTateSheaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.isUnit_in_integerPrimeInvertedRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.integerEtaleH2Twist63' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v130
+8a84083f68f7382a51d2861b49089ddb3bdbe9c5b4b1018ecd17ba1a5e9f03e9  EtaleKummerPolynomial.lean
+MODULE_OK EtaleKummerPolynomial 274224 bytes
+'K124.kummerRootAlgebra_finite_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.kummerRootAlgebra_etale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.kummerRoot_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.kummerRootSpec_etale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.kummerRootSpec_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.kummerRootSpec_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.kummerRootUnit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+a0bffec65a7f0817a7a54bb30e0bfbc21bb2f0de6a515d6eb1d68db156910bf0  EtaleKummerCover.lean
+MODULE_OK EtaleKummerCover 328632 bytes
+'K124.exists_kummerUnitCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaleUnit_locally_hasRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

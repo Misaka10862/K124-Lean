@@ -1,0 +1,4 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+CyclotomicClassFunctional source SHA-256 ccfd93fdda3dff95167dd7c755552ccd483520ebb1c44dc10749c47e9baffb8c, olean bytes 422608
+'K124.existsClassFunctionalOfCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.classFunctionalEquivariantOfPrimeClasses62' depends on axioms: [propext, Classical.choice, Quot.sound]

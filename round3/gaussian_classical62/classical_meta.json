@@ -1,0 +1,83 @@
+[
+  {
+    "level": 8,
+    "weight": 125,
+    "character": -4,
+    "dimension": 122,
+    "sturm": 125,
+    "highest_vanishing_eta_exponents": [
+      0,
+      4,
+      -238,
+      484
+    ],
+    "hauptmodul_eta_exponents": [
+      4,
+      -2,
+      2,
+      -4
+    ],
+    "eta_divisors": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "all_Hecke_coefficients_through_Sturm_checked": true
+  },
+  {
+    "level": 8,
+    "weight": 125,
+    "character": -8,
+    "dimension": 123,
+    "sturm": 125,
+    "highest_vanishing_eta_exponents": [
+      2,
+      1,
+      -243,
+      490
+    ],
+    "hauptmodul_eta_exponents": [
+      4,
+      -2,
+      2,
+      -4
+    ],
+    "eta_divisors": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "all_Hecke_coefficients_through_Sturm_checked": true
+  },
+  {
+    "level": 16,
+    "weight": 63,
+    "character": -4,
+    "dimension": 121,
+    "sturm": 126,
+    "highest_vanishing_eta_exponents": [
+      0,
+      0,
+      6,
+      -120,
+      240
+    ],
+    "hauptmodul_eta_exponents": [
+      2,
+      -1,
+      0,
+      1,
+      -2
+    ],
+    "eta_divisors": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "all_Hecke_coefficients_through_Sturm_checked": true
+  }
+]

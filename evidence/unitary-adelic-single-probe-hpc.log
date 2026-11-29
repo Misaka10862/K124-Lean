@@ -1,0 +1,35 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 2ec35d81ef7fe049bfd67f9faa4e4b77977fa99a94ed4249ae1bab1a80be2546.
+
+rank-v272
+099ea27120ffd2fd0a5d666b13328b083291b01866a3860fa15e39c91933e172  UnitaryAdeleSinglePlaceInsertion.lean
+MODULE_OK UnitaryAdeleSinglePlaceInsertion 1149360 bytes
+'UnitaryAdeleSinglePlaceInsertion.unitEval_insert_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryAdeleSinglePlaceInsertion.unitEval_insert_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryAdeleSinglePlaceInsertion.insertIntegralUnit_everywhereIntegral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnitaryAdeleSinglePlaceInsertion.insertUnit_mem_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryAdeleSinglePlaceInsertion.exists_integral_unitary_singlePlace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v274
+d42ba3a9ccc763d06dd7aae138975ba4d7f84da9cd6a333d62c8c1e13122801f  FiniteUnitaryProbeHecke.lean
+MODULE_OK FiniteUnitaryProbeHecke 836344 bytes
+'K124.UnitaryNeighbors.finiteUnitaryStandardLevel_probe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.finiteUnitaryDoubleCoset_probe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.finiteUnitaryRightCoset_probe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.finiteUnitaryHeckeReindex_of_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v275
+c9e1af365cf6b6fd039b7e609e2999e6e5ce87c1d96a4ea0911ee5c9c9e76f79  StandardFiniteAdeleUnitaryInsertion.lean
+MODULE_OK StandardFiniteAdeleUnitaryInsertion 458160 bytes
+'StandardFiniteAdeleUnitaryInsertion.finiteComponent_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandardFiniteAdeleUnitaryInsertion.cLoc_insert_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandardFiniteAdeleUnitaryInsertion.evaluate_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandardFiniteAdeleUnitaryInsertion.exists_integral_finU' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

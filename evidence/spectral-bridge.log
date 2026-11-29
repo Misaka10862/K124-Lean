@@ -1,0 +1,10 @@
+Lean 4.33.1 on the LZU HPC instance, using the pinned Mathlib build.
+'K124.traceSquareFinTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.typeIITraceShift' depends on axioms: [propext, Quot.sound]
+'K124.adjointTraceShifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.unitaryTraceShift62' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK SpectralAlgebra
+'K124.determinantDvdOfResidualKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianDeterminantExcludesResidualKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianDeterminantNormOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK ProbeDeterminant

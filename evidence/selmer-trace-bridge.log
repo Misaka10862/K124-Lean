@@ -1,0 +1,43 @@
+Lean 4.33.1 on the LZU HPC instance, using the pinned Mathlib and upstream builds.
+MODULE_OK PadicCoefficient
+MODULE_OK SelmerAtProbe
+MODULE_OK TraceCongruence
+MODULE_OK EigenvalueDeterminant
+MODULE_OK AdmissibleClassicalTrace
+MODULE_OK NoSmallTrace
+The following eleven declarations each report [propext, Classical.choice, Quot.sound].
+K124.padicReductionLengthOne
+K124.vlenZeroOfUnitTraces
+K124.gaussianVlenZero62
+K124.typeIIShiftSmall
+K124.adjointShiftEitherSmall
+K124.unitaryShiftSmall62
+K124.determinantNormLeEigenvalueNorm
+K124.determinantDvdOfSmallEigenvalue
+K124.admissibleTypeIITraceSquare
+K124.vlenZeroOfTraceNormLowerBound
+K124.smallTraceWitnessOfNonzeroVlen
+
+REPLAY_OK Development.AutomorphicArithmetic.AutomorphicVarieties.SmallClassNumbers.ClassNumberThree
+LEN_EQ_ZERO_IFF_OK
+STRICT_SELMER_AT_PROBE_OK
+The following four declarations each report [propext, Classical.choice, Quot.sound].
+UpperTheory.V.SmallClassNumbers.vlen_one
+UpperTheory.V.SmallClassNumbers.gd
+K124.baseCoefficientLengthOne
+K124.smallTraceWitnessOfStrictSelmerClass
+
+MODULE_OK GeneralizedEigenvalueDeterminant
+Packaged as lean/upstream/EigenvalueDeterminant.lean.
+The following four declarations each report [propext, Classical.choice, Quot.sound].
+K124.determinantNormLeGeneralizedEigenvalueNorm
+K124.determinantNormLeEigenvalueNorm
+K124.determinantDvdOfSmallEigenvalue
+K124.gaussianPencilEigenvalueNormLowerBound
+
+GAUSSIAN_STRICT_PROBE_OK
+'K124.gaussianStrictProbe62' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK MatrixLUCertificate
+'K124.unitDeterminantOfLU' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK ModularDeterminantUnit
+'K124.determinantNotDvdOfModularUnit' depends on axioms: [propext, Classical.choice, Quot.sound]

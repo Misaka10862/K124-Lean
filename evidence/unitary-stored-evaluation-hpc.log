@@ -1,0 +1,117 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 755d6f4a8999f4ca7e3eed6aa522b68f9120388e5b3036828986d71bab424148.
+
+rank-v200
+6d9db9a631798456ecd301c244c345b625d0099eca3b91d51d4ea02a9cbbefd4  EisensteinStoredEvaluationData.lean
+MODULE_OK EisensteinStoredEvaluationData 250696 bytes
+'K124.UnitaryPolynomial.EisensteinStoredEvaluation.points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ points._native.native_decide.ax_1_1]
+'K124.UnitaryPolynomial.EisensteinStoredEvaluation.seeds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ seeds._native.native_decide.ax_1_1]
+'K124.UnitaryPolynomial.EisensteinStoredEvaluation.terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ terms._native.native_decide.ax_1_1]
+8aa108e618d31b7aa44a7dbac7f474f02c28f78c23b0ce9fae6c3731fa87fbdf  EisensteinStoredEvaluationRows.lean
+MODULE_OK EisensteinStoredEvaluationRows 8976 bytes
+'K124.UnitaryPolynomial.EisensteinStoredEvaluation.entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ entries._native.native_decide.ax_1_1]
+978b1c379044655149bbecf47b6ad957d7f2f8a7731ec9e63ff2f990ab620207  GaussianStoredEvaluationData.lean
+MODULE_OK GaussianStoredEvaluationData 325992 bytes
+'K124.UnitaryPolynomial.GaussianStoredEvaluation.points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ points._native.native_decide.ax_1_1]
+'K124.UnitaryPolynomial.GaussianStoredEvaluation.seeds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ seeds._native.native_decide.ax_1_1]
+'K124.UnitaryPolynomial.GaussianStoredEvaluation.terms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ terms._native.native_decide.ax_1_1]
+459a2e1c911fa3214c46026ae7ec42460e155f013abb6c230fa4242a453727c8  GaussianStoredEvaluationRows.lean
+MODULE_OK GaussianStoredEvaluationRows 8968 bytes
+'K124.UnitaryPolynomial.GaussianStoredEvaluation.entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ entries._native.native_decide.ax_1_1]
+fc37b4e550d9b1d610600f17eaef05e62de3a601904586c3173d2a3d06afdb1d  UnitaryEvaluationSetup.lean
+MODULE_OK UnitaryEvaluationSetup 325056 bytes
+'K124.UnitaryPolynomial.setupPermutationEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.OrbitEvaluationSetup.evaluationRow_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryPolynomial.OrbitEvaluationSetup.storedMatrix_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+a927a9dadf3706c1ff4f5a38a9e4626dc517fd536430ea27167cd28f1a4c9692  UnitaryEvaluationSetupForms.lean
+MODULE_OK UnitaryEvaluationSetupForms 371128 bytes
+'K124.UnitaryPolynomial.OrbitEvaluationSetup.evaluate_storedSeed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryPolynomial.OrbitEvaluationSetup.seedForm_standardValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryPolynomial.OrbitEvaluationSetup.storedMatrix_formEvaluation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v201
+516d86c24e041cdd4f4db9758b0609c9a1b9006c3ac14f58a6886ce43f2b38ce  GaussianStoredEvaluationRank.lean
+MODULE_OK GaussianStoredEvaluationRank 47072 bytes
+'K124.GaussianPair.evaluationDeterminantNonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ instFactPrimeOfNatNat_gaussianStoredEvaluationRank._native.native_decide.ax_1,
+ evaluationRankCheck._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v207
+9585396118925e3bb127e0728aabaeaa035171605c80f3a724bea1c4b00a54d1  UnitaryStoredEvaluationBases.lean
+MODULE_OK UnitaryStoredEvaluationBases 152816 bytes
+'K124.UnitaryPolynomial.EisensteinStoredEvaluation.matrix_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ EisensteinStoredEvaluation.entries._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.points._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.terms._native.native_decide.ax_1_1]
+'K124.UnitaryPolynomial.EisensteinStoredEvaluation.coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ eisensteinOrbits60._native.native_decide.ax_1_1,
+ eisensteinOrbits61._native.native_decide.ax_1_1,
+ EisensteinRecovery.instFactPrimeOfNatNat_eisensteinRecoveryRank._native.native_decide.ax_1,
+ K124.EisensteinRecovery.evaluationFullRankCheck._native.native_decide.ax_1_1✝,
+ EisensteinStoredEvaluation.entries._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.points._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ EisensteinStoredEvaluation.terms._native.native_decide.ax_1_1]
+'K124.UnitaryPolynomial.GaussianStoredEvaluation.matrix_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ GaussianStoredEvaluation.entries._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.points._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.terms._native.native_decide.ax_1_1]
+'K124.UnitaryPolynomial.GaussianStoredEvaluation.coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ gaussianOrbits60._native.native_decide.ax_1_1,
+ gaussianOrbits61._native.native_decide.ax_1_1,
+ GaussianPair.instFactPrimeOfNatNat_gaussianStoredEvaluationRank._native.native_decide.ax_1,
+ K124.GaussianPair.evaluationRankCheck._native.native_decide.ax_1_1✝,
+ GaussianStoredEvaluation.entries._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.points._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.seeds._native.native_decide.ax_1_1,
+ GaussianStoredEvaluation.terms._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK

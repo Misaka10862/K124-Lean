@@ -1,0 +1,6 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+EtaCuspPower source SHA-256 e08ddfc42156c2366dc2f2a93c5cc550a29fc8b4f9f9015b1398bdfd3f73510e, olean bytes 359608
+'K124.etaPowTwentyFour_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.etaPowTwentyFourOfCuspFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ContinuousEqualPowers source SHA-256 c328f79c7ab66b1865c3daa30d922f530295962cc88d624fd03f8422a18f09e9, olean bytes 65120
+'K124.proportionalOfContinuousPowers' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,23 @@
+q=5 rows=25/550 seconds=3.23831
+q=5 rows=50/550 seconds=6.27072
+q=5 rows=75/550 seconds=9.7184
+q=5 rows=100/550 seconds=13.2645
+q=5 rows=125/550 seconds=17.0371
+q=5 rows=150/550 seconds=20.0192
+q=5 rows=175/550 seconds=23.032
+q=5 rows=200/550 seconds=26.4586
+q=5 rows=225/550 seconds=29.8931
+q=5 rows=250/550 seconds=33.1047
+q=5 rows=275/550 seconds=36.3744
+q=5 rows=300/550 seconds=39.4702
+q=5 rows=325/550 seconds=42.6431
+q=5 rows=350/550 seconds=45.987
+q=5 rows=375/550 seconds=49.3533
+q=5 rows=400/550 seconds=52.8629
+q=5 rows=425/550 seconds=55.9313
+q=5 rows=450/550 seconds=59.3134
+q=5 rows=475/550 seconds=62.8808
+q=5 rows=500/550 seconds=66.559
+q=5 rows=525/550 seconds=70.1367
+q=5 rows=550/550 seconds=73.6755
+COMPLETE q=5 dimension=550 elapsed=74.02

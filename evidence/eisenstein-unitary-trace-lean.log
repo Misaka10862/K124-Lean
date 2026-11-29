@@ -1,0 +1,4 @@
+Lean 4.33.1 on the LZU HPC instance. Remote log continuation-tmpfs-unitary-trace-v2.log.
+MODULE_OK EisensteinUnitaryTraceObstruction
+'K124.EisensteinRecovery.eisensteinUnitaryAtTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.EisensteinRecovery.eisensteinUnitaryAtFive' depends on axioms: [propext, Classical.choice, Quot.sound]

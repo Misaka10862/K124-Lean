@@ -1,0 +1,5 @@
+Lean 4.33.1, GNU/Linux x86_64, compiler commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+MODULE_OK RankThreeRamifiedPrincipalSeries 336832 bytes
+04bb5acc4f1cbf4e9613ce465a99aad840f6b71b733887419171596cc923c2ba  RankThreeRamifiedPrincipalSeries.lean
+'K124.isOpenFullUnitaryLatticeGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rankThreePrincipalSeriesHasFullLatticeFixed' depends on axioms: [propext, Classical.choice, Quot.sound]

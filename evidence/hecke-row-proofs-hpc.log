@@ -1,0 +1,33 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 98b1ab805832ba760210ca69256004b81da6393289901c583fef56a5e4ac54e0.
+
+rank-v302
+597dfc746bf52883a8ad46e34f63ffa28332a9f644f2cea007865f0305043d9c  HeckeStoredActionPilot.lean
+MODULE_OK HeckeStoredActionPilot 16192 bytes
+'K124.UnitaryNeighbors.storedFirstActionRow_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ storedFirstActionRow_two._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.storedFirstActionRow_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ storedFirstActionRow_three._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.storedFirstActionRow_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ storedFirstActionRow_five._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v304
+604369afa471f12d7fa99d3ccaf87b47941bf25ef9b4ab8d4e25dfcc4d868476  UnitaryStoredRowPowerCache.lean
+MODULE_OK UnitaryStoredRowPowerCache 158104 bytes
+'K124.UnitaryNeighbors.storedQuadraticRowWithPowers_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v305
+6e6914034b886e3fd7cecd758ffeb852c451b2fa236cd156b6518a2f836f481f  UnitarySignedOrbitRealLift.lean
+MODULE_OK UnitarySignedOrbitRealLift 85632 bytes
+'K124.UnitaryPolynomial.storedSeedLift_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.storedSeedLift_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

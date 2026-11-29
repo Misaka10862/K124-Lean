@@ -1,0 +1,6 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+GaussianParabolicGeneration source SHA-256 6cbf553b33f14fc467c66c66b6e294b09dfe43f4e44018bc973c7afdeb401a17, olean bytes 222528
+'K124.gamma0FromParabolicTables' depends on axioms: [propext, Classical.choice, Quot.sound]
+GaussianCharacterOfParabolics source SHA-256 39df3f04759e735ad080f67b6e3b7b2aecba9a2d7d6b0898ede46acdaf88bdff, olean bytes 125136
+'K124.cuspStabilizerLawOfTranslateLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.hasCharOfParabolicGenerators' depends on axioms: [propext, Classical.choice, Quot.sound]

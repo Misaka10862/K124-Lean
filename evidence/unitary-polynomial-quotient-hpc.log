@@ -1,0 +1,215 @@
+Lean 4.33.1, Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Replay used the joined rank launcher and the verified v51 cohomology closure.
+The two numerical equalities use only the existing compiled orbit counts in addition to the standard axioms. UnitaryOrbitCounts.lean was replayed unchanged in v172 (SHA-256 f7fd777aec00610df289df8e429182844cb7645001a95436bc12cea0866925a4).
+
+rank-v149
+Raw replay archive SHA-256 958e0c811741bfb5be7b1028aa46de5d9e2d12d7311c2c6a2285c89ccac9e1b5.
+0886bcd9f07630aff77c868499c0d953384b430492b927576da19c06d142e4e2  UnitaryBidegreePolynomial.lean
+MODULE_OK UnitaryBidegreePolynomial 503728 bytes
+'K124.UnitaryPolynomial.weightComponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.allowedExponent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.diagonalBidegreeBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.contraction_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.contractionMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+3e79e6ae6ffdfef9f31d21e0066b3d6b201ac1943b47d94536627c1f81a6fe19  NegativeInvariantExact.lean
+MODULE_OK NegativeInvariantExact 471432 bytes
+'K124.finrankFixedNegativeOfExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+d655bf4916f55e341e6f71fa3926458c73974f5e6e53fafcd831cc102cf12cf9  UnitaryContractionDimension.lean
+MODULE_OK UnitaryContractionDimension 141472 bytes
+'K124.UnitaryPolynomial.finrankFixedNegativeContractionQuotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v161
+Raw replay archive SHA-256 70f8be9f5caaf28f8f95dc6805f5b108a1ca47986b291f383a0ae90ca08f0e6b.
+44bb4aaaa40f0d42a6f89f8422de504844023bb3720d10d26900d53fbfc1a42c  UnitaryBidegreeSymmetries.lean
+MODULE_OK UnitaryBidegreeSymmetries 392760 bytes
+'K124.UnitaryPolynomial.coordinateRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.exchangeBidegree_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.exchange_commutes_with_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.coeff_coordinateRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.coeff_exchangeBidegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.contraction_equivariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.contraction_commutes_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v163
+Raw replay archive SHA-256 70f8be9f5caaf28f8f95dc6805f5b108a1ca47986b291f383a0ae90ca08f0e6b.
+6f163f47972b6f688eba53b4787be917f1d445604a7611b5d5c7b3d626a000a6  UnitaryExponentOrbits.lean
+MODULE_OK UnitaryExponentOrbits 117760 bytes
+'K124.UnitaryPolynomial.exponentKey_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.exponentKey_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v166
+Raw replay archive SHA-256 70f8be9f5caaf28f8f95dc6805f5b108a1ca47986b291f383a0ae90ca08f0e6b.
+c0209632446cd894938f17cdd13799a49208390d0832f514cc482e93accf0c6d  UnitaryPolynomialQuotient.lean
+MODULE_OK UnitaryPolynomialQuotient 313016 bytes
+'K124.UnitaryPolynomial.coordinateQuotientRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.exchangeQuotient_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.mem_fixedNegative_iff_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.finrankNegativePolynomialQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v170
+Raw replay archive SHA-256 666e63b1a7045dab820978fbaddd84e2ac425d1477fdbf3348556eee6d4c94ae.
+8e7013c0d742c188c6753d159b752bda4f0c0603cf154fe01378f654fb1bfd12  FiniteNegativeFunctions.lean
+MODULE_OK FiniteNegativeFunctions 349944 bytes
+'K124.finrankNegativeFunctions' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v171
+Raw replay archive SHA-256 666e63b1a7045dab820978fbaddd84e2ac425d1477fdbf3348556eee6d4c94ae.
+b206208290f291b191cd13320d7d19d4f66c65e99db1302f76ea4d7254713e9b  UnitaryOrbitDimension.lean
+MODULE_OK UnitaryOrbitDimension 356432 bytes
+'K124.UnitaryPolynomial.orbitExchange_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.finrankNegativeBidegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.finrankNegativeContractionQuotientByOrbits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v174
+Raw replay archive SHA-256 042cb053edc309a3f3450c4aaf8bf3d10213522f239306f19c0f9e8b0befc079.
+007d3686bee8ff837702ab9322d4945023d29482ef6471ee5de6f795adc5dc38  UnitarySortedOrbitEnumeration.lean
+MODULE_OK UnitarySortedOrbitEnumeration 277176 bytes
+'K124.acceptedOrbitCodes_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.mem_acceptedOrbitCodes' depends on axioms: [propext, Quot.sound]
+'K124.unitaryOrbitCounts_eq_code_lengths' depends on axioms: [propext, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v176
+Raw replay archive SHA-256 e4b5070ac5b0fd082ef1f61d575cbd26a889fcbf0aa836b3e4ed3c3e2867bfbb.
+ed78749134eb41f3562cebf5c5b14bf848bec5ae77a560e06cdbea9e6397b5ca  UnitaryExponentTriple.lean
+MODULE_OK UnitaryExponentTriple 176288 bytes
+'K124.UnitaryPolynomial.exponentKey_eq_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.exponentOfTriple_allowed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.exists_sortedExponentTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v178
+Raw replay archive SHA-256 e4b5070ac5b0fd082ef1f61d575cbd26a889fcbf0aa836b3e4ed3c3e2867bfbb.
+1856998472ca8529e05a25ce521ff92a270820e4d21265f950961831e015791a  UnitaryOrbitCodeEquivalence.lean
+MODULE_OK UnitaryOrbitCodeEquivalence 606200 bytes
+'K124.UnitaryPolynomial.acceptedCodeOrbitEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.orbitCodeExchangeFixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.unitaryOrbitCounts_eq_cardinals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.eisensteinNegativeContractionFinrank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ eisensteinOrbits60._native.native_decide.ax_1_1,
+ eisensteinOrbits61._native.native_decide.ax_1_1]
+'K124.UnitaryPolynomial.gaussianNegativeContractionFinrank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ gaussianOrbits60._native.native_decide.ax_1_1,
+ gaussianOrbits61._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v179
+Raw replay archive SHA-256 556f2dfc4399c68b7bf4ae172481d4fa97ad3b406747804d8e22e563ef49beab.
+fa5deb6bfb35929cbf4c1f20393aa43e2efac128dd7862e4e8fbf9b030b8085b  UnitaryDiagonalPolynomials.lean
+MODULE_OK UnitaryDiagonalPolynomials 409648 bytes
+'K124.UnitaryPolynomial.diagonalBidegree_le_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.scaleVariables_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.coeff_diagonalScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.mem_diagonalBidegree_iff_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v180
+Raw replay archive SHA-256 556f2dfc4399c68b7bf4ae172481d4fa97ad3b406747804d8e22e563ef49beab.
+4e5c55a11827cd1d774c0426790bf1f7db1605f835eeae24ab4e87155d3cc4c3  UnitaryNormOneRoots.lean
+MODULE_OK UnitaryNormOneRoots 230096 bytes
+'K124.normOneIntegerUnit_iff_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.embeddedNormOneInteger_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianEmbeddedNormOneInteger_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinEmbeddedNormOneInteger_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v182
+Raw replay archive SHA-256 5dd85f5a370cb645ba5a5e9337317edc0c0317cf608f3100caf5b6aa17161702.
+2a4dea164aef3700939785bf148e41e1e15114909e0955056cf59181d02db1a3  UnitaryMatrixPolynomials.lean
+MODULE_OK UnitaryMatrixPolynomials 392240 bytes
+'K124.UnitaryPolynomial.matrixSubstitution_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.matrixSubstitution_mem_fullBidegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.matrixSubstitution_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.matrixSubstitution_monomialMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.matrixSubstitution_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.eval_matrixSubstitution' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v184
+Raw replay archive SHA-256 5dd85f5a370cb645ba5a5e9337317edc0c0317cf608f3100caf5b6aa17161702.
+c859c76cfdf9f85f0471833ec45e20525bdd4abdc404ca8bd3c8fdde1cb5498f  UnitaryFullPolynomialRepresentation.lean
+MODULE_OK UnitaryFullPolynomialRepresentation 214384 bytes
+'K124.UnitaryPolynomial.unitaryArgument_transpose_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.unitaryBidegreeRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.unitaryBidegreeRepresentation_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryPolynomial.unitaryFullQuotientRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.unitaryFullQuotientRepresentation_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryPolynomial.eval_unitaryBidegreeRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v186
+Raw replay archive SHA-256 5935d42a85c48598686a4afafc0a875f65ed079a3df6413b3c259e56c0247abc.
+cb2b887d27020d2ba4a9cb4a2478d522d66859f045ef771e3b4ccd9a66bcb0fd  UnitaryPolynomialStabilizer.lean
+MODULE_OK UnitaryPolynomialStabilizer 398016 bytes
+'K124.UnitaryPolynomial.polynomialStabilizer_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.exists_stabilizer_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.exists_stabilizer_action_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v193
+Raw replay archive SHA-256 5c3654f4cc2aee63fbf395189d85300dc1c2fe60e4214e9d458f697fff22585f.
+0045799ac0b460bcd22338b6d0ed8c5382ce6eeefafa2c3bd22abd7b8e746e9e  UnitaryPolynomialHeckeEvaluation.lean
+MODULE_OK UnitaryPolynomialHeckeEvaluation 360888 bytes
+'K124.UnitaryPolynomial.evaluateContractionQuotient_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryPolynomial.evaluateContractionQuotient_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.evaluate_unitaryFullQuotientRepresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryPolynomial.evaluate_polynomialRightCosetHecke' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v197
+Raw replay archive SHA-256 5c3654f4cc2aee63fbf395189d85300dc1c2fe60e4214e9d458f697fff22585f.
+0f54f806604e177e241f5ee11bcaae90c39b116138f60452c4ed95b005e34eea  UnitaryOrbitSeeds.lean
+MODULE_OK UnitaryOrbitSeeds 238760 bytes
+'K124.UnitaryPolynomial.signedOrbitClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.eval_signedOrbitBidegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.eval_signedOrbitSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v198
+Raw replay archive SHA-256 319c182911dbcb2c91994cbbe9a661cf03b0125fcddb09bd096b408a1a005c35.
+76408e00a8e683be17ad87395997beae794be1017328c5ab8632314f0fa21535  UnitaryStabilizerNegativeQuotient.lean
+MODULE_OK UnitaryStabilizerNegativeQuotient 608936 bytes
+'K124.UnitaryPolynomial.unitaryStabilizer_fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.diagonalFullQuotientMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.stabilizerNegativeQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+66d68ffa038d542cc713e0319fafbc537e7466c80ae260f08846d9c314bfe6d8  UnitaryNegativeFormsDimension.lean
+MODULE_OK UnitaryNegativeFormsDimension 383168 bytes
+'K124.UnitaryPolynomial.negativePolynomialLevelEvaluation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.negativePolynomialLevelEvaluation_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryPolynomial.negativePolynomialLevelCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.gaussianNegativePolynomialLevelForms_dim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ gaussianOrbits60._native.native_decide.ax_1_1,
+ gaussianOrbits61._native.native_decide.ax_1_1]
+'K124.UnitaryPolynomial.eisensteinNegativePolynomialLevelForms_dim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ eisensteinOrbits60._native.native_decide.ax_1_1,
+ eisensteinOrbits61._native.native_decide.ax_1_1]
+RANK_THREE_RAMIFIED_REPLAY_OK

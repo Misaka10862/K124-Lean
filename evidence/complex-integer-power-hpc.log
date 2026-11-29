@@ -1,0 +1,12 @@
+Lean 4.33.1, Linux HPC.
+
+rank-v71
+73fa03cf8358363f0d6e12da21a92878f7e2cee3cb5ae95811fdf5c6116107d8  ComplexIntegerPowerBasis.lean
+MODULE_OK ComplexIntegerPowerBasis 364048 bytes
+'K124.complexPlaceIntegerBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.complexPlaceIntegerPowerBasisVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+rank-v75
+fefbdb1e8459fde3e58e5c2377751717cfe9e50e111c5e566bd4fe7fb4ca4db8  ComplexIntegerPowerUnitVector.lean
+MODULE_OK ComplexIntegerPowerUnitVector 470888 bytes
+'K124.complexIntegerPowerUnitVector' depends on axioms: [propext, Classical.choice, Quot.sound]

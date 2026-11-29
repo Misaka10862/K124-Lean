@@ -1,0 +1,25 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 b3d36ab93f5e6bb8d86ec634e3d0857f1bdd833eb3ae5eaae192e3bbb99aabe2.
+
+rank-v235
+6849a20337dee5fc0c23cb2af01675ad884d11088db3403712120d544ea19edc  UnitaryInertProbeCompletions.lean
+MODULE_OK UnitaryInertProbeCompletions 349384 bytes
+'K124.UnitaryNeighbors.principalProbePlace_liesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.principalProbePlace_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.gaussianProbe_hasWittBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.eisensteinProbe_hasWittBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v236
+e02c44a6de5ef81314e3d99fee83343e4553b235f46e4160740b6c5a88b43894  WittNeighborCosetCount.lean
+MODULE_OK WittNeighborCosetCount 1291552 bytes
+'WittNeighborCosetCount.herm_shift' depends on axioms: [propext, Quot.sound]
+'WittNeighborCosetCount.pair_sq_dvd_iff_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittNeighborCosetCount.residue_label_trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittNeighborCosetCount.threeDivisibilities_iff_residueAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittNeighborCosetCount.conjugateA_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittNeighborCosetCount.residue_eq_zero_iff_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittNeighborCosetCount.rightKCosetRel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WittNeighborCosetCount.finite_normalized_column_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

@@ -1,0 +1,15 @@
+Lean 4.33.1. Verified on the isolated Linux HPC environment on 2026-11-26.
+Remote logs:
+continuation-k124-rank-three-satake-v7.log
+continuation-k124-equivariant-class-dual-v1.log
+continuation-k124-class-eigenvector-v2.log
+continuation-k124-unitary-orbit-count-v1.log
+
+'K124.rankThreeSatakeAtProbe62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.existsEquivariantClassDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.notVanishOfClassEigenvector62' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK RankThreeSatakeAtProbe
+MODULE_OK EquivariantClassDual
+MODULE_OK SelmerFromClassEigenvector
+MODULE_OK UnitaryOrbitCounts
+Unitary orbit counts use Lean native_decide for the four actual finite counts.

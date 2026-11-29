@@ -1,0 +1,8 @@
+{
+  "right_Gamma_invariance": true,
+  "all_neighbors_tested": [
+    18,
+    630
+  ],
+  "generators": "coordinate omega and adjacent coordinate swaps; minus signs act trivially on even differences"
+}

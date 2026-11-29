@@ -1,0 +1,18 @@
+Lean 4.33.1, Linux HPC isolated workspace, round 37.
+
+11a22292b15009c804a25059a2072a43c10419ae2119540e416aafbad49f336a  QuadraticIntegerLatticeCovolume.lean
+MODULE_OK QuadraticIntegerLatticeCovolume 98640 bytes
+QuadraticIntegerLatticeCovolume.lean:25:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'K124.gaussianIntegerLatticeCovolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.eisensteinIntegerLatticeCovolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+aed2daa5ad010bb6b896f1fe3a687778a3245340393ed149286b8e1a20e34ead  FundamentalDomainProduct.lean
+MODULE_OK FundamentalDomainProduct 88440 bytes
+'K124.fundamentalDomainProductVolume' depends on axioms: [propext, Classical.choice, Quot.sound]

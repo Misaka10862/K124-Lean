@@ -1,0 +1,273 @@
+{
+  "bound": 83,
+  "primes_using_class_number": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    41,
+    83
+  ],
+  "rows": [
+    {
+      "prime": 3,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 0
+      },
+      "gcd_residue": 0,
+      "usable_eisenstein_probes": [],
+      "irregular_indices": []
+    },
+    {
+      "prime": 5,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 1
+      },
+      "gcd_residue": 2,
+      "usable_eisenstein_probes": [],
+      "irregular_indices": []
+    },
+    {
+      "prime": 7,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 0
+      },
+      "gcd_residue": 0,
+      "usable_eisenstein_probes": [],
+      "irregular_indices": []
+    },
+    {
+      "prime": 11,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 0
+      },
+      "gcd_residue": 0,
+      "usable_eisenstein_probes": [],
+      "irregular_indices": []
+    },
+    {
+      "prime": 13,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 0
+      },
+      "gcd_residue": 0,
+      "usable_eisenstein_probes": [],
+      "irregular_indices": []
+    },
+    {
+      "prime": 17,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 0
+      },
+      "gcd_residue": 0,
+      "usable_eisenstein_probes": [],
+      "irregular_indices": []
+    },
+    {
+      "prime": 19,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 0
+      },
+      "gcd_residue": 0,
+      "usable_eisenstein_probes": [],
+      "irregular_indices": []
+    },
+    {
+      "prime": 23,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 0
+      },
+      "gcd_residue": 0,
+      "usable_eisenstein_probes": [],
+      "irregular_indices": []
+    },
+    {
+      "prime": 29,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 0
+      },
+      "gcd_residue": 0,
+      "usable_eisenstein_probes": [],
+      "irregular_indices": []
+    },
+    {
+      "prime": 31,
+      "obstruction_residues": {
+        "2": 19,
+        "5": 0
+      },
+      "gcd_residue": 13,
+      "usable_eisenstein_probes": [
+        2
+      ],
+      "irregular_indices": []
+    },
+    {
+      "prime": 37,
+      "obstruction_residues": {
+        "2": 33,
+        "5": 0
+      },
+      "gcd_residue": 12,
+      "usable_eisenstein_probes": [
+        2
+      ],
+      "irregular_indices": [
+        32
+      ]
+    },
+    {
+      "prime": 41,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 0
+      },
+      "gcd_residue": 0,
+      "usable_eisenstein_probes": [],
+      "irregular_indices": []
+    },
+    {
+      "prime": 43,
+      "obstruction_residues": {
+        "2": 9,
+        "5": 18
+      },
+      "gcd_residue": 26,
+      "usable_eisenstein_probes": [
+        2,
+        5
+      ],
+      "irregular_indices": []
+    },
+    {
+      "prime": 47,
+      "obstruction_residues": {
+        "2": 38,
+        "5": 0
+      },
+      "gcd_residue": 42,
+      "usable_eisenstein_probes": [
+        2
+      ],
+      "irregular_indices": []
+    },
+    {
+      "prime": 53,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 47
+      },
+      "gcd_residue": 6,
+      "usable_eisenstein_probes": [
+        5
+      ],
+      "irregular_indices": []
+    },
+    {
+      "prime": 59,
+      "obstruction_residues": {
+        "2": 19,
+        "5": 28
+      },
+      "gcd_residue": 13,
+      "usable_eisenstein_probes": [
+        2,
+        5
+      ],
+      "irregular_indices": [
+        44
+      ]
+    },
+    {
+      "prime": 61,
+      "obstruction_residues": {
+        "2": 38,
+        "5": 7
+      },
+      "gcd_residue": 41,
+      "usable_eisenstein_probes": [
+        2,
+        5
+      ],
+      "irregular_indices": []
+    },
+    {
+      "prime": 67,
+      "obstruction_residues": {
+        "2": 5,
+        "5": 29
+      },
+      "gcd_residue": 21,
+      "usable_eisenstein_probes": [
+        2,
+        5
+      ],
+      "irregular_indices": [
+        58
+      ]
+    },
+    {
+      "prime": 71,
+      "obstruction_residues": {
+        "2": 31,
+        "5": 4
+      },
+      "gcd_residue": 38,
+      "usable_eisenstein_probes": [
+        2,
+        5
+      ],
+      "irregular_indices": []
+    },
+    {
+      "prime": 73,
+      "obstruction_residues": {
+        "2": 14,
+        "5": 25
+      },
+      "gcd_residue": 2,
+      "usable_eisenstein_probes": [
+        2,
+        5
+      ],
+      "irregular_indices": []
+    },
+    {
+      "prime": 79,
+      "obstruction_residues": {
+        "2": 49,
+        "5": 63
+      },
+      "gcd_residue": 62,
+      "usable_eisenstein_probes": [
+        2,
+        5
+      ],
+      "irregular_indices": []
+    },
+    {
+      "prime": 83,
+      "obstruction_residues": {
+        "2": 0,
+        "5": 0
+      },
+      "gcd_residue": 0,
+      "usable_eisenstein_probes": [],
+      "irregular_indices": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Lean 4.33.1, Linux HPC, rank-v92.
+
+bf6d803521a8c42e50cb41e03328516ad576ea034c1464a2b10a30fd4ec2beec  HermitianGramCompletion.lean
+MODULE_OK HermitianGramCompletion 173296 bytes
+'K124.gramValuationsOfCompletedIntegralMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.rationalUnitaryBasisOfCompletedGram' depends on axioms: [propext, Classical.choice, Quot.sound]

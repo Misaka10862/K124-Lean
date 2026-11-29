@@ -1,0 +1,25 @@
+Lean 4.33.1, Linux HPC isolated workspace, round 34 rank-v57.
+
+f1d117fe97ba96ac287c43f5aa3be6745ebe4afd18d7818dc242a0800400973c  BlichfeldtPackingWeight.lean
+MODULE_OK BlichfeldtPackingWeight 222320 bytes
+'K124.blichfeldtPackingWeightLeOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fe5852bcef23c1104cc1f262521ef74f7b883a4132e917760104e50cde3c8472  BlichfeldtLatticeIntegral.lean
+MODULE_OK BlichfeldtLatticeIntegral 144640 bytes
+BlichfeldtLatticeIntegral.lean:37:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+BlichfeldtLatticeIntegral.lean:38:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'K124.blichfeldtLatticeIntegralLeCovolume' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,24 @@
+Lean 4.33.1, Linux HPC. Observed 2026-11-26 22:30–22:31 CST.
+Remote pointwise log: continuation-tmpfs-pointwise-v1.log
+compiled 1706 / 1706 Development.AutomorphicArithmetic.AutomorphicVarieties.SmallClassNumbers.CorGKOf
+UpperTheory.V.SmallClassNumbers.pointwise : UpperTheory.V.Z.J.OneCharU_s
+'UpperTheory.V.SmallClassNumbers.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+REPLAY_OK Development.AutomorphicArithmetic.AutomorphicVarieties.SmallClassNumbers.CorGKOf
+Patched CorGKOf.lean SHA-256: baab21d7d402ed9553a1dd91a1535cf3f5dd9be407c25e1326328418ffe97c49
+
+Remote composition log: continuation-k124-pointwise-class-vanishing-v1.log
+MODULE_OK ThreeProbeCyclotomicClassVanishing
+The axiom audit for K124.cyclotomicClassEigenvectorEqZero62 contains no sorryAx. It includes dependencies from the verified native matrix computations.
+ThreeProbeCyclotomicClassVanishing.lean SHA-256: 842aebf3b6df80b4d4057c32f54c9e6991c094e403c05c359582e87dffdbd85a
+
+CRT at 22:31 CST: q=2 129 successful batches, q=5 128 successful batches,
+4112 determinant residues. Verified by requiring both MODULE_OK and the nonempty .olean for each batch.
+The original CRT driver (PID 2722) and dispatcher (PID 2998) remain active. The dispatcher was increased to 32 concurrent workers after the pointwise replay completed.
+
+CRT at 22:54 CST: q=2 153 successful batches, q=5 149 successful batches.
+4832 determinant residues, with both .olean and MODULE_OK checked for each.
+Original driver and 32-worker dispatcher remained live. Final reconstruction pending.
+
+CRT at 23:15 CST: q=2 168 successful batches, q=5 165 successful batches.
+5328 determinant residues, with both .olean and MODULE_OK checked for each.
+Original driver and 32-worker dispatcher remained live. Final reconstruction pending.

@@ -1,0 +1,15 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 a7ca1366c643b57f03994cf9c6a47b175858db52d1c42af7a536a975d4e83e93.
+
+rank-v330
+b58eb7854f7775f024c3c164d8eeda0f14d09229c8aa94a1fcf3fc56e9822b56  UnitaryPolynomialConjugation.lean
+MODULE_OK UnitaryPolynomialConjugation 345264 bytes
+'K124.UnitaryPolynomial.conjugateRationalUnitary_mem_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.exchangeQuotient_rationalUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.polynomialLevelConjugation_apply_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryPolynomial.polynomialLevelConjugation_involutive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'K124.UnitaryPolynomial.polynomialLevelConjugation_neg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

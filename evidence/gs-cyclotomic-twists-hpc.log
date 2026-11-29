@@ -1,0 +1,30 @@
+Lean 4.33.1, Linux HPC isolated workspace, round 28 cohomology-v43.
+e3ea139b634998d0f6ed084ea27d4b82e1a2a53734d089ff1b2d75bf83080aee  GsCyclotomicTwists62.lean
+MODULE_OK GsCyclotomicTwists62 610824 bytes
+GsCyclotomicTwists62.lean:135:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+GsCyclotomicTwists62.lean:151:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+GsCyclotomicTwists62.lean:152:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'K124.gsCyclotomicResidue_openKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gsCyclotomicResidue_eq_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gsCohomologyTwist63SubsingletonOfShaTwistNeg62' depends on axioms: [propext, Classical.choice, Quot.sound]

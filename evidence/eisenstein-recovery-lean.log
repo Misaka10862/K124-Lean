@@ -1,0 +1,12 @@
+Lean 4.33.1 on the LZU HPC instance, using the temporary filesystem.
+All 22 RECOVERY_ROWS_OK receipts in continuation-tmpfs-recovery-v1.log.
+MODULE_OK EisensteinRecoveryExact2
+MODULE_OK EisensteinRecoveryExact5
+The two #print axioms reports have 22 native_decide declarations in total and no sorryAx.
+Raw input hashes are fixed in generate_eisenstein_recovery.py.
+MODULE_OK EisensteinRecoveryRank
+The evaluation determinant residue is 512087 modulo 1000003.
+The rank theorem's axioms are standard axioms and two native_decide declarations.
+The rank theorem has no sorryAx.
+MODULE_OK EisensteinCertifiedUnitary
+The two combined divisibility theorems have 26 native_decide declarations in total and no sorryAx.

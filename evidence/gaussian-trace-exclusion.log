@@ -1,0 +1,9 @@
+Lean 4.33.1 on the LZU HPC instance.
+MODULE_OK ShiftedHeckeEigenvectors
+MODULE_OK TypeIIGeometricNormalization
+MODULE_OK GaussianClassicalTraceExclusion
+The three shifted-eigenvector theorems and both normalization theorems
+report [propext, Classical.choice, Quot.sound].
+The Gaussian chi(-4), chi(-8), and adjoint trace-exclusion theorems
+use the native_decide declarations of the four verified matrix certificates.
+In each case a Hecke eigenvector and its trace formula are the spectral inputs.

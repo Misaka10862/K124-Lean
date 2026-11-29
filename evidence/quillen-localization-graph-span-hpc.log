@@ -1,0 +1,9 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 f4b8900e58d49ea122f51c773a06d18be7c131a30cbe9d1feefd6fabeb236971.
+
+rank-v454
+9f2a1c3f66944785cf0202e04227a384680ae16038a1be7790275a79e157d940  QuillenAwayGraphSpan.lean
+MODULE_OK QuillenAwayGraphSpan 190424 bytes
+'K124.QuillenFreeOver.awayFunctor_graph_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

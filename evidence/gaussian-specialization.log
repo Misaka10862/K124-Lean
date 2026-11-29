@@ -1,0 +1,7 @@
+'K124.gaussianI_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianDiscriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianClassNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+GAUSSIAN_FIELD_OK
+'K124.gaussian_inertia_not_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.gaussianGD62' depends on axioms: [propext, Classical.choice, Quot.sound]
+GAUSSIAN_GD_OK

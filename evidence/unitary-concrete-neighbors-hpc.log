@@ -1,0 +1,77 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 87994e88689ea932a2db3a542a390fb465139ed8306f6bec1fd51c8049dbd403.
+
+rank-v218
+d43c674b1a1207cf664cd4694c1f3c865042b6e4e24aec54b22a12d7fc3223db  UnitaryConcreteNeighborCosets.lean
+MODULE_OK UnitaryConcreteNeighborCosets 189176 bytes
+'K124.UnitaryNeighbors.Probe2.cosets_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe2.distinctCosets._native.native_decide.ax_1_1,
+ Probe2.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.cosets_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe3.distinctCosets._native.native_decide.ax_1_1,
+ Probe3.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.cosets_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe5.distinctCosets._native.native_decide.ax_1_1,
+ Probe5.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe2.conjugate_coset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe2.matchedConjugates._native.native_decide.ax_1_1,
+ Probe2.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe3.conjugate_coset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe3.matchedConjugates._native.native_decide.ax_1_1,
+ Probe3.unitaryNumerators._native.native_decide.ax_1_1]
+'K124.UnitaryNeighbors.Probe5.conjugate_coset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Probe5.matchedConjugates._native.native_decide.ax_1_1,
+ Probe5.unitaryNumerators._native.native_decide.ax_1_1]
+07313fe8e66ecc6cda3e8d90882401046588f9125a9c1038f6f3712aff744311  UnitaryNeighborAwayFromProbe.lean
+MODULE_OK UnitaryNeighborAwayFromProbe 289160 bytes
+'K124.UnitaryNeighbors.inverseRepresentative_integralAway' depends on axioms: [propext, Classical.choice, Quot.sound]
+c17ee7842f7a8580a7ebc8ef5d93a982a55c9b2357029356a14450d0a98d3058  UnitaryNeighborIntegerCoordinates.lean
+MODULE_OK UnitaryNeighborIntegerCoordinates 447312 bytes
+'K124.UnitaryNeighbors.gaussianIntegerCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.gaussianIntegerCoordinates_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.eisensteinIntegerCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.eisensteinIntegerCoordinates_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v220
+ebfbd465c6e62ba4c3113d902aecef8da26ce7b357ae2419e2dc07c229977e16  UnitaryInertProbeIdeals.lean
+MODULE_OK UnitaryInertProbeIdeals 209936 bytes
+'K124.UnitaryNeighbors.gaussianProbeIdeal_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.eisensteinProbeIdeal_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.q_mem_asIdeal_iff_principalProbePlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v222
+88c223cf8992c15d06e1de6e792718edc74b0c39f48598e620650d46d62808ac  UnitaryNeighborProbeValuation.lean
+MODULE_OK UnitaryNeighborProbeValuation 315872 bytes
+'K124.UnitaryNeighbors.probePrime_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.probeUnscale_integral_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.timesProbe_unscale_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.inverseRepresentative_nonintegralAtProbe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK
+
+rank-v225
+7770c831107dbe2965d9b1cfa5f9c5f9f7b670eca6646d9e6d9e443dc3dd1798  UnitaryNeighborPolynomialEvaluation.lean
+MODULE_OK UnitaryNeighborPolynomialEvaluation 201248 bytes
+'K124.UnitaryNeighbors.neighborNumeratorPoint_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.evaluate_neighborNumeratorPoint62' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.neighborNumeratorPoint_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.UnitaryNeighbors.evaluate_conjugateNeighborNumeratorPoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

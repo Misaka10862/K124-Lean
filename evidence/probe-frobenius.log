@@ -1,0 +1,11 @@
+Lean 4.33.1 on the LZU HPC instance, using the pinned Mathlib and upstream builds.
+MODULE_OK ProbeIdealNorm
+MODULE_OK FrobeniusProbeTrace
+The following seven declarations each report [propext, Classical.choice, Quot.sound].
+K124.gaussianProbeIdealNorm
+K124.eisensteinProbeIdealNorm
+K124.targetTraceAtInertProbe
+K124.isFrobSquare
+K124.unramifiedImageOfFrobSquare
+K124.gaussianTargetTrace62
+K124.eisensteinTargetTrace62

@@ -1,0 +1,21 @@
+Lean 4.33.1 on the Linux HPC instance.
+
+MODULE_OK SelmerTorsionLift
+MODULE_OK ProcyclicCoboundary
+MODULE_OK PadicResidueTorsion
+MODULE_OK SelmerCoefficientTransport
+MODULE_OK StrictResidualSelmer
+MODULE_OK ResidualCharacterAtCoefficientPrime
+MODULE_OK ResidualLocalCoboundary
+
+The 11 printed declarations from these modules have no axioms beyond
+propext, Classical.choice, Quot.sound.
+Hash of the concatenated checked Lean files in the module order above:
+ca300d078714bdacddb0a4ff7df908e040388a68df0f5616b5bc6764d8119de4
+
+Remote validation observations on 26 November 2026, China Standard Time:
+19:41: 48 successful CRT batches for q=2 and 45 for q=5.
+All 93 of these batches contain 16 residue checks.
+19:43: 349 of 1706 affected pointwise-proof modules have a build receipt.
+The temporary filesystem rebuild resumed with 301 previous verified receipts.
+No final CRT reconstruction or closed pointwise theorem receipt is claimed here.

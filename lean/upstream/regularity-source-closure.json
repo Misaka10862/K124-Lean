@@ -1,0 +1,615 @@
+{
+  "targets": [
+    "KummerCriterion.BernoulliFast.PrimesUpTo100"
+  ],
+  "source_archives": {
+    "KummerCriterion-470de714.source.tar.gz": "4a3834cd9fbb6dcb2ad9c931c6c60b957a498fdb75f568622f3b11e4d467bfe7",
+    "flt-regular-bd81b78b.source.tar.gz": "9041a209be48653b4f51941f2adbf1cf4ad4359f565b45b1540588271c356a7f"
+  },
+  "dependency_order": [
+    {
+      "module": "FltRegular.NumberTheory.RegularPrimes",
+      "sha256": "ceff1bd435c33080f1f6f828ed15f399dbec78bed17f75d2d51d3e7c42c7d0b5",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.BernoulliFast.Correctness",
+      "sha256": "7ea7a3107a4309e78d81a6f92deab52c1bd986ab8b6d7ed175eff2bf4dc8522b",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.BernoulliFast.Cbv",
+      "sha256": "64013a4ee85d54e4363606e9994d00deac9780bd4e6186aff83be0d8b8bb2b61",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.BernoulliFast.ValuesUpTo100",
+      "sha256": "4d45eccd07b3d7dba43d5edf205fa805b5fba9437024ed9192425e9da01ae389",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.PrimitiveRootUnits",
+      "sha256": "daa88c29c561d7cdfdf9d419af3460e67bef980f892349089d3f45de6fd8ac40",
+      "source_markers": []
+    },
+    {
+      "module": "FltRegular.NumberTheory.Cyclotomic.UnitLemmas",
+      "sha256": "a5a338433313238fc90542b57a437ee098e0ed2c5b1cfb5e72fd11d990012d12",
+      "source_markers": []
+    },
+    {
+      "module": "FltRegular.NumberTheory.Cyclotomic.CyclRat",
+      "sha256": "b3e6572073b4bada8a3b61fdf274d06650f3fc72e3a5c9c716f77b48f2e95d23",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.TotallyRealSubfield.ZetaPrime",
+      "sha256": "03a89ed0e0f40a87167ce2799928fe84834b7b968712601b8b79b81cbb60a57e",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PrimaryUnits.Part1",
+      "sha256": "4acdb7c96c7feed5fbfecda06f8e59ab7216db1ae22daa5593fa63e3b7b6ecd7",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PrimaryUnits.Part2",
+      "sha256": "b47ad316a5fe8b0903d44a00c3ddb5e6abbdf4e08a837660d906b0883707505c",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.TotallyRealSubfield.Conjugation",
+      "sha256": "8033e69548a15f0c6f15d092e67fecdafbaa9ceb9a5a739021c679f57c96d512",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.TotallyRealSubfield.FixedAssociate",
+      "sha256": "e7ba35ca4e505ac665d1893d0fb516be8da17d0eb4dc0674599acdd70161b624",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.TotallyRealSubfield.ClassGroup",
+      "sha256": "34dc78af6199ea9c1b62bd86db0534039a792ad4897cb73fa776a6d741ba7481",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PrimaryUnits.Part3",
+      "sha256": "2136a441e3a9bf69add6de7f55db52d45f17df67992deb1ccae4b85eabb0f6a5",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.Saturation",
+      "sha256": "d23607d06369a42508745c49ce5e795fb468ed5eb21476cec0497f72728122b9",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.KummerCongruence.Characters",
+      "sha256": "ad2decc0bf10ae1addfa3eff15dbbeedf6c36d2749aa1506dc5249a734d56b76",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.KummerCongruence.BernoulliGeneralized",
+      "sha256": "63df868bfadf3d77acb8ef5b67e775ee2825c3badbed7b011a96ed6706d7a32a",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.Reflection.ResidueSymbol.DieudonneDwork.Part1",
+      "sha256": "a6a8dd4b49c0063dc2fb416088e783a8ffb13a4f5f78c00d3520adf5efa8fb28",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.Reflection.ResidueSymbol.DieudonneDwork.Part2",
+      "sha256": "2080bafa952b0ad8fa55a500fe506ad908f232bf4eea14d68e8f887d3ad54104",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.Reflection.ResidueSymbol.ArtinHasse.Part1",
+      "sha256": "d0b21c6d8ff448acb51086b3abe282624775a784d1a88c47fa2e364fde9d2c36",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.Reflection.ResidueSymbol.DworkFactorization.FiniteLogFormal",
+      "sha256": "80d1f02508de22b7f41fa60eaf2fc8087ea1290726e8a2064b477a8fa0f8ef69",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.Reflection.ResidueSymbol.DworkFactorization.FiniteArtinHasseFormal",
+      "sha256": "584860515cd6436aac500c9a0100d50c5c35732c9171bbbf8ba0f4c333bc4d3e",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogFormal",
+      "sha256": "1e17871bf742b535d8fe001bc729bdf63b8fc16590396198afd882fea1d261be",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.Vandermonde",
+      "sha256": "7f3043384716f9bf1e2c1e6b2b68173736ddf25a5ff3f233eb8243f7745350c5",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogCoefficient.Basic",
+      "sha256": "0a410a677d7a00c8e8e254d793b4bc71c83407abd493e6f73f26cb9cfcec4c22",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.Reflection.ResidueSymbol.ArtinHasse.Part2",
+      "sha256": "016ab5e67320b374ecffff283186560da8778c965b8b305e3602fa69497cee2f",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.UnitQuotient.DeltaAction",
+      "sha256": "de404057acb409946b4c800049b5e6826c5b9c86294665d1269c3463654bcc85",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.Reflection.Local.DeltaAction",
+      "sha256": "6bfa6e122764a70dff89786eff69976f58291312d5019d2d37fe3550e8c08d2d",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.Reflection.ResidueSymbol.KummerArtinHasseCompletionMap",
+      "sha256": "3a444fd500eac3007ac4e99780be038e7a9bea0611139a65fd5d9fff1eda75a9",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.PadicLogSetup",
+      "sha256": "6fd758e2aed6dcec9e7012ac9034cbe185de1b87038bca18b74d91708846af37",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.Reflection.ResidueSymbol.DworkFactorization.FiniteLogBounds",
+      "sha256": "79bc0c0a3b823ad2d0b50434fa27776c323b03199ef96ab8e2a992d1293182aa",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part1",
+      "sha256": "304cc4afd91d3eba37e66dbb7fec27ac25a39ff85e42f02b3cb7de5407ec4664",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part2",
+      "sha256": "e7035de5d5fcd75002d99bb3fbc540e9b923e6061b75dfa379e1f56806243a36",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part3",
+      "sha256": "a7cbe294c3fc4aebfe83be9e5a4fbaab0be51e841eb8b2c08abc5cb319824e2c",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part4",
+      "sha256": "76f414d61cda30a7bfcad2d2ee791c330f575e8125fd8d9722aa6447bf7dc31a",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part5",
+      "sha256": "f48c67c14fe41a60838fb6897c495601879ff2ef2a94b8893ff57a6b2133ed8e",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part6",
+      "sha256": "5a361cf5ae51347b39d4937cf86983742895458b6351c407956b32b64018c2dd",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.Reflection.ResidueSymbol.DworkFactorization.Basic",
+      "sha256": "6c89cd0f56d71112fe24617bc090e323576634a7baa01d8c08054946b6cb5aac",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part7",
+      "sha256": "cbe966231b65e9e4d0229428877ac49a302720b47cf49266e82333f974603d40",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part8",
+      "sha256": "9fb9ffaff7c4c1aba242bdbd2fda03d75d2dc75746d6f5658c8a795b001080c0",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part8Tail",
+      "sha256": "02aa4f6c3d43e0e3f8e0a7b9fa0ecd707861252bf01d81d5ec91af6ed65555e3",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part9",
+      "sha256": "9de0f409a56fd46e0f32a46f346c8574121760027f6cd8aa7a117d94ec0dde62",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part11",
+      "sha256": "ac8ffbabc6b3a660da42f97bc0811480a0def87f0bf06fc66b2b8d3286b786b8",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part12",
+      "sha256": "89d2e77f7725a1c95e592753410ce24bc3de003c541b3be29a243b4a44d08538",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part8Conjugation",
+      "sha256": "2dbdca1922e4669019ff03895b6cce7f6559a7999289af7907c1a7e205f8f35a",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part13",
+      "sha256": "c929acf7615e22590bbb6e0f45ec69d940c38ec38f2b8b403b7126e1878d245b",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part14",
+      "sha256": "584c25bd2b68b6ee2c4b91a9240a8d33895d849a97f3604420593fe14bc7f5c8",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part15",
+      "sha256": "27b7527ed8e676c0d46eb4745b1e1355e4ef8d5a9d77bb97b2322f26ff8f5f7c",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part16",
+      "sha256": "81a2d00618aed3d2065a94ef33c575fc59ea627fb988cfac9fe0e470366ab499",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogMatrix",
+      "sha256": "087acf3f23ea3cef1fcc6681cbf713cd4ab20f9adc2d3b58c5261b8ec63b1b5d",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogTrace",
+      "sha256": "8a5eff9965f802c6f595873d74e6055dfd8ee45820ba675e26a3dba592e04328",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogCoefficient.Coordinates",
+      "sha256": "85430705d9e51e8ac4eb488ec4f25e01ed3b45638a1716270775ace0e28da6a0",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part17",
+      "sha256": "a08d1ff9aafab85de538d5a8ebfc4a52550fbe6b0daf67b8e9b290a8c217cc1d",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DworkParameter.Part18",
+      "sha256": "453d2eadb7ca097f68ca0ffe327ce61a411adb306ca6d9af8803fe23af443dd5",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.CharacterIdentification",
+      "sha256": "959fe8e8f490497f0b2a7ce9c9b2687449cea6f11e1a891de1bae66645a4f1b5",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.Sinnott.SigmaPreservation",
+      "sha256": "e50c0706ec5076fe3bd0e84489a02fd7c7ecf4c4af09360c0b789f4b3f8a3cdb",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.NormalizedUnits",
+      "sha256": "18e569c1dbf453594f8294208ea714b9d0e10c41d0b9e95e9d289de48d7d4873",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogNormalization.Part1",
+      "sha256": "410af4afbc4b4905593ef3ecffb04a9a0588c30c022bca670182394fe72a66b1",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogNormalization.Part2",
+      "sha256": "75d5f7afec9f927e5122e812ce0539c88f140470c59549d7984f6a516028c543",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogNormalization.Part3",
+      "sha256": "a2597be58a0d0fd018451f5ca079953f98370841249806c437af9eed220d8fdc",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogNormalization.Part4",
+      "sha256": "439655db61caedff84f4c9254e45684e518075c84aedd22d49c35116dee05ab2",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogCoefficient.Evaluator",
+      "sha256": "15a38f67ef602679e5441d96f7e461aa58d73cbf629a8c41819f25994856d1f6",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogFormalEvaluator.Folded",
+      "sha256": "ae6181581f91733fc3317f98b7e7151cdb65695e888a548086f56dc8b36c3f90",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogFormalEvaluator.Homogeneous",
+      "sha256": "89d0152b51e21f4ac08cea1d3015e50012a38254b93094d4de1decd31e963f1a",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogFormalEvaluator.Coefficient",
+      "sha256": "43a2690d6dda2a95f8eb78b74b999a606b9810f5ec8b62a7fba824af28dc03f2",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.KummerLogDeterminant",
+      "sha256": "dad20739c81223b9cc29cc86080f441a7b0d95c7bf5d826096e73a2ff8a6f93e",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.LogDomain",
+      "sha256": "77e5ef781470b4a3c7abec133e93f01cde70de1fd09f2580906c0a2fee6d44c1",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.NormalizedSubgroup",
+      "sha256": "fde5ae4bf560324de36c284b2c1d2b1ef44c0d948109fb584260d5c8b39b82f0",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.DeletedFourier",
+      "sha256": "3b61f6a6ebf19621de02c5aa0e3c6de921e257ebaa7eed03a720ec1fc189fbab",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.UnitQuotient.PermutationCharacters",
+      "sha256": "ba31484c145e791647cf630d3c259b3099f71f537fe9b3c31730d053cc50993a",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.GaussSum.Basic",
+      "sha256": "dd0d49a3e507ffae1c214954d4e135b32e0618717b970c6918fa0b042f5078aa",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.GaussSum.SignInvariant.Trace",
+      "sha256": "39bbf5178b4243ce141276ef2d4b3a87bc09027112cadc4ff4373ed503482a59",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.Sinnott.LDerivative.Part1",
+      "sha256": "d8f816d847858d49ebdee2adce29aef7c35e29ee90eb1f440f259b04e25b8633",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.ZetaFactorisation.Basic",
+      "sha256": "db4823b64aa52157cc1ebb43533e63cce1d239aced16073ce215e4bdd0fc9e23",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.ClassNumberFormula",
+      "sha256": "58db797dafc6166c662f8de74c7ec4b0df8e94eb72b1e75d879d1a0665b97bb0",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.Sinnott.CyclotomicUnitFamily",
+      "sha256": "4e81d48ae75eb66a8a1338d40fa29a44d43c2bf67e7c340602fb6d96a3d0c204",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.Sinnott.IndexFormula",
+      "sha256": "3e600b07671b5b6d5d88606e205c2f91a8e6df007b3925fc430fb261d4cdcf26",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.Sinnott.LogEmbedding",
+      "sha256": "25241ab091a50110f267c7ac60f67b8f381d5f3d21f2b41c1a9093c45757b969",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.LValueReduction.Factors",
+      "sha256": "ef732eaa5a4fcacc718499bc634b38f131b79e15270baed1e65c6502f7465b99",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LValueAtOne.ComplexBounds",
+      "sha256": "340b8c0ca3b4e16c613538cda892ee5d520eecec8b9e60a8190d85580b109d28",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LValueAtOne.DirichletBounds",
+      "sha256": "b072aa806cab8e69497ca10225d70e6cc43efbcd7a9d195046db57dc199922b4",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LValueAtOne.Sine",
+      "sha256": "9fd937089210e14d991eca727fca75342937b814050bfe8141b613fe2038c5ba",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LValueAtOne.Odd",
+      "sha256": "b9808647cf8f56abd42e7f11921d82cd8d0f9e1501311c96d2269a123315ecd4",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.GaussSum.SignInvariant.Operator",
+      "sha256": "32ec99a56c16f7aa968b64bbc17b13207e0bdfd4b8d7d65284bf43a6fc984c33",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.GaussSum.SignInvariant.BlockDeterminant",
+      "sha256": "0ffa13806a9d97d786c05122972c8893a31b9e735106559f23d83f2b4461691d",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.GaussSum.SignInvariant.Vandermonde",
+      "sha256": "9395f5c3bbf9d12237253b19e0de754e2bdbdd95e7298b3ca9eac5c68f45a26d",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.GaussSum.SignInvariant.VandermondeScalar",
+      "sha256": "99228db9c3d1e9dda6281c181e0c90aae738d9c0a1563990f0c0e384cc00320c",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.GaussSum.SignInvariant.VandermondeEndpoint",
+      "sha256": "0f8dc07b4e94a55971e38e95cb19916f060c14817077934230342a2d8a602d7c",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.GaussSum.SignInvariant.BranchChoice",
+      "sha256": "7353bcbf9db00dc7595dd7c4f72a35940d9e4312d285fbb6c67a3820d289daf5",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.KplusLocalCharacters",
+      "sha256": "0de65f9d8b6fdcc6e7075f51de55e0e8a8072335bb99369da25367310a118390",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.KplusPrimeArithmetic",
+      "sha256": "0c4338a751351362af2d219dcd5b677e4243a54ca6d74ba67878e75e243354bf",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.ZetaFactorisation.NumberFieldEulerProduct",
+      "sha256": "e38fb9b690a8005a83c5db0bd6042adbe347234585956e96a2a37792b14367cd",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.ZetaFactorisation.EulerProduct",
+      "sha256": "b6d753e990072dec749cfc255d35bba3c1038bbd5be250538683413951f4dd86",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.KplusEulerProduct",
+      "sha256": "43020fa2b8f6807d30cc2d5ec6b6d8a77dc07e075cd4f8aa758dca28a7153c1d",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LValueAtOne.Cosine",
+      "sha256": "a58e0668a8a01958e93ffb708b075d1fb31c0c2eaf0ff34b7ad548a806610b4f",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LValueAtOne.Even",
+      "sha256": "9d3fff8d73ab586dfcfff935febc7e4f0eb898117237fa7c38fcc3af872c9757",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.LValueReduction.LValues",
+      "sha256": "775ed82c3e80b864028863ff2be9da90f0e1e5c518ef797b41e54b614db89647",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.Sinnott.LDerivative.Part2",
+      "sha256": "e17203a4acbfb7bed24236c1539fed59165786cbf556d06d90be5e1841c2c7e4",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.Sinnott.LDerivative.Part3",
+      "sha256": "5d96255d32f4c2c842052591165d8480c6b29718fff042d42c94e74387633a1a",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.Sinnott.LDerivative.Part4",
+      "sha256": "a1ecdd97d2fcaba8d9e49ff1d73fb2d697109083b9b9686281ae471c70d0601b",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.Sinnott.LDerivative.Part5",
+      "sha256": "8286d6fc7dddb538604c3696d85608943f73abf50f9a63dd23b7fe37d45d2bec",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.Sinnott.LDerivative.Part6",
+      "sha256": "ced5bc13e9352c948032562297588d1f9499071595d8464c4fbdf177c312a82a",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.LehmerVandiver.PlusCoprime.Sinnott.DetBridge",
+      "sha256": "0a20188e3701503cc32b6b45dc3a6de88d566627547cfec810988574b5d35995",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.IndexDeterminant",
+      "sha256": "954d77cf51d1eaffd66bd4f1edcc964d06b58f964f7801c5d1782b78992e7cb9",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.NormalizedIndex",
+      "sha256": "780ceb1a2d85b7d6f8ffd43c06ef2054b2b2ecb1e674eb4a6146cfc28745e576",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.SaturationIndex",
+      "sha256": "cadf46e87075aabf1ca6fe0cab44c221bb47fd59ae171fed4c0b2cbec4440d49",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.LValueReduction.GaussGoal",
+      "sha256": "f4f7cb1cc107be880eedb49f61297ae15e7d423bc9c9738c680e38d8a2d1579d",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.LValueReduction.Assembly",
+      "sha256": "4171ce0b4fb8b096d9d0431b8ba7738ce00168e42ffb1c2f18c2990cdf599246",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.LValueReduction.GaussPairing",
+      "sha256": "6d1654c2f0ae3d776cb8b2061bf4984bca3ead98f77fada23876fa4e8c4cc0e5",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.LValueReduction.GaussProduct",
+      "sha256": "e5af158851f7d4eb849dadb84033b8ac48cbbd7fa9d8f80ec468a2d5d5bb7fd2",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.LValueReduction.Teichmuller",
+      "sha256": "0e49ad5aee6c2c35afdb57f2710dba180f4b28627f114e3480778ae882b68411",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.KummerCongruence.VonStaudtClausen",
+      "sha256": "362524c43bd18db8f4fc6f5e5843bda2d84b69c46927b5e70ab576297af1e7a0",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.KummerCongruence.Voronoi",
+      "sha256": "20cc051056a5e14466f2e8ffce2024b29098ff72e882620e6b60ff2c12d43ca2",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.KummerCongruence.Kummer",
+      "sha256": "760db1295c749b1e4bfb96f234c6a6f1d8dc90b4fcdc65da35bd66626bf1b5f8",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.KummerCongruence.Bridge",
+      "sha256": "f52ef2f76f1fe98aaa0fc2ac31becb8dfc73e0af8bfc3cb1d8af28dfd1ed6a24",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.PadicCorollaries",
+      "sha256": "222373393505db540af3b0ad531e31e3637013f484e9d0eee5816361b44242da",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.HMinus.HMinusCriterion",
+      "sha256": "83ade33c9eafb633d6684b494b2af7754f042c40d1777ca7ab434f57cf355d08",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.CyclotomicUnits.UnitsReflection",
+      "sha256": "cec938afc83a06c48245fa85fba72e4c93fcf26cdadb6860f4f31625df278d67",
+      "source_markers": []
+    },
+    {
+      "module": "KummerCriterion.BernoulliFast.PrimesUpTo100",
+      "sha256": "177af24302e8a6a5ba71d153ec32f3500608756b0d56aed718719500c322d9b7",
+      "source_markers": []
+    }
+  ],
+  "other_imports": [
+    "Lean.Elab.Tactic.CbvSimproc",
+    "Lean.Meta.Sym.InferType",
+    "Lean.Meta.Sym.LitValues",
+    "Lean.Meta.Sym.SymM",
+    "Lean.Meta.Tactic.Cbv.Util"
+  ],
+  "mathlib_import_count": 97,
+  "missing_paths_at_mathlib_pin": []
+}

@@ -1,0 +1,10 @@
+Lean 4.33.1 on Linux HPC.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Raw replay archive SHA-256 b1a6afea2c3d46a689f7c24feac3849b81bd3c71140607e9c30440da708fc972.
+
+rank-v510
+3398f0ec9244eedc71ca901a88a6e086cf211125ab2bb1f52a99d1da6abe870a  RankThreeSatakeTraceSeparation.lean
+MODULE_OK RankThreeSatakeTraceSeparation 341776 bytes
+'K124.satakeTriple_inv_eq_of_trace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K124.exists_conjugateSatake_trace_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+RANK_THREE_RAMIFIED_REPLAY_OK

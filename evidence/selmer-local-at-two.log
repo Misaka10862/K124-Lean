@@ -1,0 +1,13 @@
+Linux HPC, 2026-11-27 CST, Lean 4.33.1.
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+Alpöge sources at 7cbf7a0c32fca1badf05931879a37c3f8a2b03b4 with the recorded patch.
+Success markers, nonempty module objects and source SHA-256 verified in the isolated project.
+
+'K124.baseSelmerCoboundaryAtTwo62' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK BaseSelmerCoboundaryAtTwo
+91f672f912148deba0e89035aaf07899997131ad0321e6d9d9e0480c2445d23a  BaseSelmerCoboundaryAtTwo.lean
+OLEAN_PRESENT BaseSelmerCoboundaryAtTwo (620224 bytes)
+'K124.notVanishOfResidualAbove83' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE_OK ResidualSelmerAbove83
+89fd8416db21933bf79bd5eb4712e394ca5c5fa3c15c67597e9002a519250b18  ResidualSelmerAbove83.lean
+OLEAN_PRESENT ResidualSelmerAbove83 (348344 bytes)
