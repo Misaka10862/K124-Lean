@@ -1,0 +1,2558 @@
+{
+  "4.33.1": {
+    "AbsoluteRestrictionToGs": {
+      "imports": [
+        "GroundTheory.ProfiniteCohomology.RestrictedRamification.IsUnramifiedOutsideIffLeMaxUnramifiedOutside",
+        "Development.AutomorphicArithmetic.AutomorphicVarieties.GaloisLibrary.SelmerTransport.Places",
+        "HilbertRestrictionLocal",
+        "Mathlib.FieldTheory.Galois.Profinite"
+      ],
+      "repository_path": "lean/upstream/AbsoluteRestrictionToGs.lean",
+      "sha256": "a4dffc5b0bc8d8645cf7c2da8b7fca20421a5028d54ef6295995d864e98a2f60"
+    },
+    "ActualCMCompletionCore5": {
+      "imports": [
+        "GroundTheory.GlobalFields.CompletionAtPlace.Galois",
+        "Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.ContinuousConjFin",
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.UnderEqIffConjPl"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualCMCompletionCore5.lean",
+      "sha256": "0c0160f5b0564c50a9016915ec7e6b567c74fe50c7a170ffaf79b9e8430ef5ae"
+    },
+    "ActualCompletionHaarScalar5": {
+      "imports": [
+        "ActualRankThreeUnitaryModulus",
+        "GroundTheory.GlobalFields.KummerTheory.LocalIndexAtPlace",
+        "GroundTheory.LocalFields.LocalFourierHaar",
+        "Formalism.ConjugateSelfDual.Statement"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualCompletionHaarScalar5.lean",
+      "sha256": "46413db91fd010d71e8784ecaa89687b217d05033b0e909054603fdb8bf33248"
+    },
+    "ActualCyclicQuotient5": {
+      "imports": [
+        "Mathlib",
+        "Development.AbelianVarietyTheory.Definitions.TwistedInnerProducts.IsSubquotientDetRepParInd"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualCyclicQuotient5.lean",
+      "sha256": "fe2699236d81d137d888748af51d6f202311740a34a7d9a216486c09ee8e9941"
+    },
+    "ActualEisensteinField5": {
+      "imports": [
+        "ProbePrimes",
+        "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.SplittingFieldIsoQuadratic"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualEisensteinField5.lean",
+      "sha256": "88e8ee7c5c4bb74afd07342afe2d8a66fc80d91b81ecf2a337addc515326969a"
+    },
+    "ActualEisensteinHaarNormalization": {
+      "imports": [
+        "ActualCompletionHaarScalar5",
+        "ActualCMCompletionCore5",
+        "ActualRamifiedConjugation5",
+        "ActualRankThreeHaarScalars",
+        "GroundTheory.GlobalFields.KummerTheory.LocalIndexAtPlace",
+        "GroundTheory.LocalFields.LocalFourierHaar",
+        "Formalism.ConjugateSelfDual.Statement"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualEisensteinHaarNormalization.lean",
+      "sha256": "8e2d1af2101adfbc69eb20a51e16d129e549763a6a634570f304fc4c73f1649e"
+    },
+    "ActualEisensteinModulus": {
+      "imports": [
+        "ActualRankThreeUnitaryModulus",
+        "ActualEisensteinHaarNormalization"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualEisensteinModulus.lean",
+      "sha256": "61c0659e8105ce91ec0ad030ced4dd891c0da8785258e558f4e2071249c69937"
+    },
+    "ActualEisensteinPositiveFrameObstruction5": {
+      "imports": [
+        "ActualResidueThreeObstruction5",
+        "AdicCompletionResidueComparison",
+        "ActualEisensteinHaarNormalization",
+        "Development.AbelianVarietyTheory.Definitions.Foundations.IsSatVecUOfIsSphericalU"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualEisensteinPositiveFrameObstruction5.lean",
+      "sha256": "150d842721e768dfbd0d972c8a4ab69382ae81853ef62139fe56f1f8b10f6411"
+    },
+    "ActualIrreducibleFixedSubquotient5": {
+      "imports": [
+        "ActualCyclicQuotient5",
+        "Development.AbelianVarietyTheory.Definitions.Divisors.LineOppositeParabolicUnitaryLeviSectionEq"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualIrreducibleFixedSubquotient5.lean",
+      "sha256": "c92bcd8c29da83aa347e2cbdcbb4a13654845b2475fb143522ed561f8838ea3d"
+    },
+    "ActualKPlusEisenstein20": {
+      "imports": [
+        "ActualKPlusGeometry20",
+        "ActualEisensteinPositiveFrameObstruction5"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualKPlusEisenstein20.lean",
+      "sha256": "bd0cf6632e816f01a6adc413eac57b5223f10b5256d94fc00f353ac52fb83de3"
+    },
+    "ActualKPlusGeometry20": {
+      "imports": [
+        "Formalism.SatakeDualWeyl.StatementF",
+        "Formalism.SatakeDualWeyl.AdelicIwasawaHecke.Stabstd"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualKPlusGeometry20.lean",
+      "sha256": "1aedf10e2586fba1d7cc221ce46cddc5066da20b8285a27607b67897738d2077"
+    },
+    "ActualKPlusPsU20": {
+      "imports": [
+        "ActualKPlusEisenstein20",
+        "Development.AbelianVarietyTheory.Definitions.Divisors.LineOppositeParabolicUnitaryLeviSectionEq"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualKPlusPsU20.lean",
+      "sha256": "e7272caac798b6bed4c988a31eb1871f4f2ee253e134dc2efd8c5ac913bbcf2b"
+    },
+    "ActualLocalTorusCharacters5": {
+      "imports": [
+        "ActualRankThreeUnitaryModulus",
+        "Formalism.ConjugateSelfDual.Statement",
+        "GroundTheory.GlobalFields.LocalFieldAtPlace"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualLocalTorusCharacters5.lean",
+      "sha256": "02dffe43f27d4aa32e84bd472e2ba2112298866a04bb802950f9cc41b1ee38bb"
+    },
+    "ActualPureInnerCompletionBasis9": {
+      "imports": [
+        "ActualRamifiedConjugation5",
+        "RankThreeRamifiedFullLatticeIwasawa",
+        "GroundTheory.GlobalFields.SemilocalAlgebras.ContinuousCompletionMap",
+        "Mathlib.NumberTheory.Padics.HeightOneSpectrum"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualPureInnerCompletionBasis9.lean",
+      "sha256": "945c0cc1cbe11dc2142b86c754b180c2fc831847e608d8143a16bc51688bd146"
+    },
+    "ActualRamifiedConjugation5": {
+      "imports": [
+        "ActualCMCompletionCore5",
+        "ActualEisensteinField5"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualRamifiedConjugation5.lean",
+      "sha256": "690d88a77fc671217da9af78f836546ae68f02e267ce063773ad651600839d6b"
+    },
+    "ActualRamifiedPsUComparison5": {
+      "imports": [
+        "ActualEisensteinModulus",
+        "ActualResidueCharacterNormalization5",
+        "ActualRawBorelComparison5",
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.InductionReindexEquiv"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualRamifiedPsUComparison5.lean",
+      "sha256": "8e9b2c0d28ad869f507786fb11f82b4a34670f2046c5c6bb33f312e59fdc4931"
+    },
+    "ActualRamifiedPsUConstituentLocal5": {
+      "imports": [
+        "ActualRamifiedPsUComparison5",
+        "ActualIrreducibleFixedSubquotient5"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualRamifiedPsUConstituentLocal5.lean",
+      "sha256": "ea6cdd4cf41b91b405937baeaa2ea884d00b5e3c9c9cde67f23d1da334919309"
+    },
+    "ActualRankThreeHaarFromCoordinates": {
+      "imports": [
+        "ActualRankThreeSkew",
+        "Mathlib.MeasureTheory.Measure.Haar.MulEquivHaarChar",
+        "Mathlib.MeasureTheory.Measure.Prod",
+        "Mathlib.MeasureTheory.Group.Measure",
+        "Mathlib.MeasureTheory.Measure.Regular",
+        "Mathlib.MeasureTheory.Measure.OpenPos",
+        "Mathlib.Tactic.FunProp",
+        "Mathlib.Tactic.FieldSimp"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualRankThreeHaarFromCoordinates.lean",
+      "sha256": "086ceb5775c3ba90601877833c905930e2ab7d9458a1146432e37c53eadde719"
+    },
+    "ActualRankThreeHaarScalars": {
+      "imports": [
+        "ActualRankThreeHaarFromCoordinates",
+        "Mathlib.MeasureTheory.Measure.Haar.DistribChar"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualRankThreeHaarScalars.lean",
+      "sha256": "4a146aee176cb70cb62cff01984ce17e3131480020c80b30fb16d3085095241b"
+    },
+    "ActualRankThreeSkew": {
+      "imports": [
+        "Mathlib.Topology.Algebra.Ring.Basic",
+        "Mathlib.Topology.Separation.Hausdorff",
+        "Mathlib.Algebra.CharZero.Defs",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualRankThreeSkew.lean",
+      "sha256": "d4b2c90c3d9f27aa9e0126fe85367efbaff64c372535cb740e4be0b90d683123"
+    },
+    "ActualRankThreeUnipotentAlgebra": {
+      "imports": [
+        "ActualRankThreeSkew",
+        "Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualRankThreeUnipotentAlgebra.lean",
+      "sha256": "6c45293c7b4c62c505552b8d5367b13b2273e1fb58621ccba0fb747fc8ea1071"
+    },
+    "ActualRankThreeUnipotentCoordinates": {
+      "imports": [
+        "ActualRankThreeUnipotentAlgebra",
+        "Development.AbelianVarietyTheory.Definitions.Divisors.LineOppositeParabolicUnitaryLeviSectionEq"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualRankThreeUnipotentCoordinates.lean",
+      "sha256": "4fb3022c49dbbf3abb10b44d87ad0ed5331ee8ed692e2a1e6c8bb285fe31ec64"
+    },
+    "ActualRankThreeUnitaryModulus": {
+      "imports": [
+        "ActualRankThreeUnipotentCoordinates",
+        "ActualRankThreeHaarScalars"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualRankThreeUnitaryModulus.lean",
+      "sha256": "347d319f5c81dc2fc3c474c9df825612832298370ec36c54ee0148345cc53e77"
+    },
+    "ActualRawBorelComparison5": {
+      "imports": [
+        "RankThreeRamifiedPrincipalSeries",
+        "ActualLocalTorusCharacters5"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualRawBorelComparison5.lean",
+      "sha256": "354bdb2de0f9614a522bac4cb082d26d055725128d9ccf7fe5e875165ef8222a"
+    },
+    "ActualResidueCharacterNormalization5": {
+      "imports": [
+        "ActualEisensteinHaarNormalization",
+        "ActualLocalTorusCharacters5"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualResidueCharacterNormalization5.lean",
+      "sha256": "7896cb1247276a1f0274b6f088f487ce85f6b2c53052c92d8c40e3b2faa5dcc8"
+    },
+    "ActualResidueThreeObstruction5": {
+      "imports": [
+        "Mathlib"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ActualResidueThreeObstruction5.lean",
+      "sha256": "af592047cb22474cd591d84929bf9f592953d9c62b3aea20810b0c1d9e63aea8"
+    },
+    "AdicCompletionResidueComparison": {
+      "imports": [
+        "Mathlib"
+      ],
+      "repository_path": "lean/upstream/AdicCompletionResidueComparison.lean",
+      "sha256": "e4b0432faab912d275452dc7bba9cfe51e63390224b03770ca9fda711448b93f"
+    },
+    "CMClassNorm": {
+      "imports": [
+        "CMIdealNorm",
+        "ClassGroupIdealTransport",
+        "NsmulQuotientInjection",
+        "Mathlib.RingTheory.ClassGroup.ExtendedHom",
+        "Mathlib.NumberTheory.NumberField.ClassNumber"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/CMClassNorm.lean",
+      "sha256": "9c04aeb1753049c838d1e983c189a951b9dd57c433d4e963346bc271412d9fa5"
+    },
+    "CMIdealNorm": {
+      "imports": [
+        "Mathlib.NumberTheory.NumberField.CMField",
+        "Mathlib.RingTheory.Ideal.Norm.RelNorm"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/CMIdealNorm.lean",
+      "sha256": "a7dfffd7e8a53e3cfa89b941ad0ed0e570b6264dde3577d55220d12607daf50a"
+    },
+    "ClassDualWeightProjection": {
+      "imports": [
+        "EquivariantClassDual"
+      ],
+      "repository_path": "lean/upstream/ClassDualWeightProjection.lean",
+      "sha256": "83f550adcf04e59e0a54373ae9a33d1dcd128dfc0dfda73a5e9636d9e7f83d90"
+    },
+    "ClassGroupIdealTransport": {
+      "imports": [
+        "Mathlib.RingTheory.ClassGroup.Basic",
+        "Mathlib.RingTheory.FractionalIdeal.Operations"
+      ],
+      "repository_path": "lean/upstream/ClassGroupIdealTransport.lean",
+      "sha256": "fd27b3f75469106cb36174565fe9e253b0e88606508d069fbcef06697681c089"
+    },
+    "ClassGroupModPrimeCore": {
+      "imports": [
+        "Mathlib.NumberTheory.NumberField.ClassNumber",
+        "Mathlib.Algebra.Module.ZMod",
+        "Mathlib.Algebra.Group.TypeTags.Hom"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ClassGroupModPrimeCore.lean",
+      "sha256": "ea9e383d154720b01c4eeff09e787f9a5be6620ac69c98f649a42f61b3c9710c"
+    },
+    "ClassGroupResidueAction": {
+      "imports": [
+        "ClassGroupRingAction",
+        "ClassGroupModPrimeCore",
+        "Batteries.Tactic.OpenPrivate"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ClassGroupResidueAction.lean",
+      "sha256": "acae434b794611968c6f4b56be74d980b6b7fc548019a5ea221685679da0cdb0"
+    },
+    "ClassGroupRingAction": {
+      "imports": [
+        "ClassGroupIdealTransport"
+      ],
+      "repository_path": "lean/upstream/ClassGroupRingAction.lean",
+      "sha256": "b90490e9f8be6e62549d8aa8d9957bb320ec8359be31235fa91a3b15e96a08f8"
+    },
+    "ContinuousShaOneCriterion": {
+      "imports": [
+        "GroundTheory.ProfiniteCohomology.RealPlaces.OrderTwo",
+        "GroundTheory.ProfiniteCohomology.PoitouTate.PoitouTateNineTermGs"
+      ],
+      "repository_path": "lean/upstream/ContinuousShaOneCriterion.lean",
+      "sha256": "8a9ff1e27d6e54ba65fa54aa37b85986f4c262aa11001fb3f670728046875f90"
+    },
+    "CyclotomicClassFunctional": {
+      "imports": [
+        "HilbertRestrictionLocal",
+        "CyclotomicClassGroupAction",
+        "RationalCyclotomicResidue",
+        "CyclotomicWeightSpaceCore",
+        "RationalRestrictionContinuous",
+        "Development.AbelianVarietyTheory.Proofs.SatakeParameters.DenseFrobOutside",
+        "Batteries.Tactic.OpenPrivate"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/CyclotomicClassFunctional.lean",
+      "sha256": "a075e414297342522bc71c20f05a3ebdad6de3fba0403156ffc27318ea1db16f"
+    },
+    "CyclotomicClassGroupAction": {
+      "imports": [
+        "GroundTheory.GlobalFields.SemilocalAlgebras.Galois",
+        "CyclotomicKernelFixedField",
+        "PrimeIdealClassCore",
+        "ClassGroupResidueAction"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/CyclotomicClassGroupAction.lean",
+      "sha256": "bdf4916f1dfac51d164daca703797e83f08caf12bf1e91ebc6cce1162e40a64c"
+    },
+    "CyclotomicFrobeniusConjugation": {
+      "imports": [
+        "HilbertRestrictionLocal"
+      ],
+      "repository_path": "lean/upstream/CyclotomicFrobeniusConjugation.lean",
+      "sha256": "fdb45bd77242442cef8fc871a3262293919064aa7d8c3060b9f47b0f2545e082"
+    },
+    "CyclotomicKernelAutCore": {
+      "imports": [
+        "CyclotomicKernelFixedField"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/CyclotomicKernelAutCore.lean",
+      "sha256": "45f0e40ca25135c4467734b5fb3024c59faf4172960bae16d9b61618fdd51705"
+    },
+    "CyclotomicKernelFixedField": {
+      "imports": [
+        "RationalCyclotomicActionCore",
+        "Mathlib.FieldTheory.Galois.Profinite",
+        "Mathlib.NumberTheory.Cyclotomic.Basic"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/CyclotomicKernelFixedField.lean",
+      "sha256": "4c915d94be63b8fe49751571f6ee80fc22738f67c59d7fc248f086edd1361c20"
+    },
+    "CyclotomicPrincipalPrime": {
+      "imports": [
+        "GroundTheory.GlobalFields.ClassFieldConsequences.HilbertClassField",
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal"
+      ],
+      "repository_path": "lean/upstream/CyclotomicPrincipalPrime.lean",
+      "sha256": "135b9447247416026f9e449800920ebd33cb0c81d058838e2e44322e75e94015"
+    },
+    "CyclotomicShaOne62": {
+      "imports": [
+        "ContinuousShaOneCriterion",
+        "ResidualCocycleCoboundary62"
+      ],
+      "repository_path": "lean/upstream/CyclotomicShaOne62.lean",
+      "sha256": "bdfe10db0f6a7ca4beeca4a46e00c44ab69e5d15bc482dcbc54208413d65b325"
+    },
+    "CyclotomicWeightOfResidueCertificate": {
+      "imports": [
+        "CyclotomicWeightPlusClass62"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/CyclotomicWeightOfResidueCertificate.lean",
+      "sha256": "c685a511508c998edbeb2bff497ed9d8dd3b6af2e7ff32d900032c9b0495c2e2"
+    },
+    "CyclotomicWeightPlusClass62": {
+      "imports": [
+        "CyclotomicWeightSpaceCore",
+        "CyclotomicClassGroupAction",
+        "FermatPlusClasses"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/CyclotomicWeightPlusClass62.lean",
+      "sha256": "2078ef81a66485d8670ec4e5fc064782ed2a0afb35babfd95052be9cd0c61f70"
+    },
+    "CyclotomicWeightSpaceCore": {
+      "imports": [
+        "ClassGroupModPrimeCore"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/CyclotomicWeightSpaceCore.lean",
+      "sha256": "56b7286d586785bc8b578c94847164471d06799cc50c21ff1bda003d8518182d"
+    },
+    "EisensteinIntegralLevel21": {
+      "imports": [
+        "ActualPureInnerCompletionBasis9",
+        "ActualKPlusPsU20"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/EisensteinIntegralLevel21.lean",
+      "sha256": "3aeb907abf057ea16b0357febe7345303367b60b121dbdff4a3192b5afc94210"
+    },
+    "EisensteinLevelAudit21": {
+      "imports": [
+        "EisensteinRamifiedStandardSphere21"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/EisensteinLevelAudit21.lean",
+      "sha256": "fc99926c94220067d21d83805db509c53b861b3386430ec28c537a17ab815ceb"
+    },
+    "EisensteinRamifiedStandardSphere21": {
+      "imports": [
+        "EisensteinIntegralLevel21",
+        "ActualRamifiedPsUConstituentLocal5"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/EisensteinRamifiedStandardSphere21.lean",
+      "sha256": "4a9c8961371e8c753f89f1de5aed6dcdfbff9c6ef5c89d01a249e04c109f24d8"
+    },
+    "EquivariantClassDual": {
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.LinearAlgebra.Dual.Lemmas",
+        "Mathlib.Tactic"
+      ],
+      "repository_path": "lean/upstream/EquivariantClassDual.lean",
+      "sha256": "a9eebb3bf9052fbd2ee6f0f18df5fa885e9cea9862cbfb87d319b30774533c0c"
+    },
+    "EtaleCyclotomicTwist": {
+      "imports": [
+        "Mathlib.Algebra.Category.Grp.AB",
+        "Mathlib.Algebra.Category.Grp.Ulift",
+        "Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic",
+        "Mathlib.Algebra.Module.ZMod",
+        "Mathlib.AlgebraicGeometry.Sites.Etale",
+        "Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf",
+        "Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt",
+        "Mathlib.CategoryTheory.Monoidal.FunctorCategory",
+        "Mathlib.CategoryTheory.Sites.CompatibleSheafification",
+        "Mathlib.CategoryTheory.Sites.LeftExact",
+        "Mathlib.CategoryTheory.Sites.SheafCohomology.Basic",
+        "Mathlib.RingTheory.Localization.Away.Basic",
+        "Mathlib.RingTheory.RootsOfUnity.Basic"
+      ],
+      "repository_path": "lean/upstream/EtaleCyclotomicTwist.lean",
+      "sha256": "1fb9839425468c6a0e7dc9c6c1d4587da0f9150331680daec0d3404011e5b2a0"
+    },
+    "FermatPlusClasses": {
+      "imports": [
+        "Fermat.ThirtySeven.SinnottKummer",
+        "Fermat.FiftyNine.SinnottKummer",
+        "Fermat.SixtySeven.SinnottKummer",
+        "CMClassNorm",
+        "RegularCyclotomicQuotientBelow100"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/FermatPlusClasses.lean",
+      "sha256": "8477669529e0ffdb47f796d8db3e1f436baa541c108e6cf1a1d3df2a4c7c06ce"
+    },
+    "FiniteAbelianPrimeQuotient": {
+      "imports": [
+        "Mathlib.Algebra.Module.ZMod",
+        "Mathlib.GroupTheory.Sylow"
+      ],
+      "repository_path": "lean/upstream/FiniteAbelianPrimeQuotient.lean",
+      "sha256": "e93339cb2f6f0c8a065eb5a025a738fe2a5af4dde437f961cd62fa1090ee01ea"
+    },
+    "FiniteQuotientCocycles": {
+      "imports": [
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Group.Subgroup.Ker",
+        "Mathlib.Topology.Algebra.Group.Basic",
+        "Mathlib.Topology.Algebra.Ring.Basic",
+        "Mathlib.Tactic.Group",
+        "Mathlib.Tactic.Ring"
+      ],
+      "repository_path": "lean/upstream/FiniteQuotientCocycles.lean",
+      "sha256": "c5e838d546ae67e96cbb823c4bf5c200a307a26d0fce71c3746dd138a5c3c41c"
+    },
+    "GaussianField": {
+      "imports": [
+        "Mathlib.NumberTheory.NumberField.CMField",
+        "Mathlib.NumberTheory.NumberField.ClassNumber",
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic"
+      ],
+      "repository_path": "lean/upstream/GaussianField.lean",
+      "sha256": "c2ae1858e411162537ae2b1d0d457876ac9b98c6d3fd47cd135f3a17d162094e"
+    },
+    "GsCyclotomicTwists62": {
+      "imports": [
+        "RankOneCyclotomicTwists",
+        "OnePrimePoitouTate",
+        "RationalCyclotomicResidue",
+        "GroundTheory.ProfiniteCohomology.RestrictedRamification.Finite"
+      ],
+      "repository_path": "lean/upstream/GsCyclotomicTwists62.lean",
+      "sha256": "e3ea139b634998d0f6ed084ea27d4b82e1a2a53734d089ff1b2d75bf83080aee"
+    },
+    "HilbertRestrictionLocal": {
+      "imports": [
+        "Development.AutomorphicArithmetic.AutomorphicVarieties.GaloisLibrary.SelmerTransport.Places",
+        "CyclotomicPrincipalPrime",
+        "RationalCyclotomicResidue"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/HilbertRestrictionLocal.lean",
+      "sha256": "900bc7e222cea9c5693377fa360c71a8d62009b8d738ef2f524aeacbc11e33f1"
+    },
+    "IntegerK124AuxiliaryChoices": {
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsPadicAlgClRingEquivComplexCompEqOfCountabl",
+        "Development.AutomorphicArithmetic.AutomorphicVarieties.HeightAndVanishing.DirichletPrimeToLPartMulLPowerPart"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/IntegerK124AuxiliaryChoices.lean",
+      "sha256": "47ef6227e4e13fae54eb59d17861defa319a117ef54e6ac23fcf5bca169e2296"
+    },
+    "IntegerK124EtaleEndpoint": {
+      "imports": [
+        "IntegerK124OddModEndpoint",
+        "EtaleCyclotomicTwist"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/IntegerK124EtaleEndpoint.lean",
+      "sha256": "d5e292b974c1fc0b1f5596fd8aabeabc477232790e2e41eafd07fa2da55e1c52"
+    },
+    "IntegerK124FinitenessReduction": {
+      "imports": [
+        "IntegerK124PrimeExclusion",
+        "Mathlib.GroupTheory.FiniteAbelian.Basic",
+        "Mathlib.RingTheory.Localization.BaseChange"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/IntegerK124FinitenessReduction.lean",
+      "sha256": "a3559bdb276e7c76239ad5d8bf2095af8db89a31541cd9236033526f89b91a19"
+    },
+    "IntegerK124OddModEndpoint": {
+      "imports": [
+        "IntegerK124FinitenessReduction",
+        "NsmulQuotientInjection",
+        "Mathlib.RingTheory.Finiteness.Nakayama"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/IntegerK124OddModEndpoint.lean",
+      "sha256": "c3d164d1f6c3efe5b166df1d199f49a585e15e266de196273de22a1c8b7208eb"
+    },
+    "IntegerK124PrimeExclusion": {
+      "imports": [
+        "QuillenFreeZ",
+        "Mathlib.Data.Nat.Prime.Basic",
+        "Mathlib.SetTheory.Cardinal.Finite"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/IntegerK124PrimeExclusion.lean",
+      "sha256": "7654a24b43c8e0239d01225ece877f30d3bc5bc70ae58cc55c6bf1f81b767252"
+    },
+    "NsmulQuotientInjection": {
+      "imports": [
+        "FiniteAbelianPrimeQuotient",
+        "Mathlib.Tactic"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/NsmulQuotientInjection.lean",
+      "sha256": "e1ab1baf728d0fddd7ae47b4f2b40808461d17fadf676fae64d731171f4957d5"
+    },
+    "OnePrimePoitouTate": {
+      "imports": [
+        "GroundTheory.ProfiniteCohomology.GlobalEulerCharacteristic.ShaCount",
+        "GroundTheory.ProfiniteCohomology.PoitouTate.PoitouTateNineTermGs"
+      ],
+      "repository_path": "lean/upstream/OnePrimePoitouTate.lean",
+      "sha256": "9a73683b3e4f034fd141e99e865862a4e46b0823079bf67db264d423f7486a6f"
+    },
+    "PrimeIdealClassCore": {
+      "imports": [
+        "Mathlib.NumberTheory.NumberField.ClassNumber",
+        "Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/PrimeIdealClassCore.lean",
+      "sha256": "2f586e3ab770d0052c7811f04f31a062a188dcdb788c89a71122fcf1ae90bcf2"
+    },
+    "ProbePrimes": {
+      "imports": [
+        "GaussianField",
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal"
+      ],
+      "repository_path": "lean/upstream/ProbePrimes.lean",
+      "sha256": "28950e856066986edc6dc1d935ba3a9adfe0e61fdfab810fab1475d3a1b7173d"
+    },
+    "QuillenFreeZ": {
+      "imports": [
+        "SimplicialRealization",
+        "Mathlib.LinearAlgebra.Prod"
+      ],
+      "repository_path": "lean/upstream/QuillenFreeZ.lean",
+      "sha256": "a85650adf28243118e71802ffe9ede7e0ad692763fa267e8d8d745527f6b9d88"
+    },
+    "RankOneCyclotomicTwists": {
+      "imports": [
+        "Development.WeilBound.CoreStatements.PublishedTheorems.GlobalEulerCharacteristic.GaloisCohomologyRatios.NatCardInvariantsEqOfAddEquiv"
+      ],
+      "repository_path": "lean/upstream/RankOneCyclotomicTwists.lean",
+      "sha256": "27e92fb343039f4aafedc014b65a18ebd38ebf5c61ee0edb61420023b275eb0d"
+    },
+    "RankThreeRamifiedFullLatticeIwasawa": {
+      "imports": [
+        "RankThreeRamifiedLatticeBasis",
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.UnitaryIwasawaBruhatDecomposition",
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.AntiJMulApply"
+      ],
+      "repository_path": "lean/upstream/RankThreeRamifiedFullLatticeIwasawa.lean",
+      "sha256": "324ae61d3b9945b1eb24fbb01e215e0eda30cca5fe978cca6a1cf272c3180acb"
+    },
+    "RankThreeRamifiedLatticeBasis": {
+      "imports": [
+        "Formalism.SatakeDualWeyl.Statement",
+        "Mathlib.NumberTheory.Padics.Hensel"
+      ],
+      "repository_path": "lean/upstream/RankThreeRamifiedLatticeBasis.lean",
+      "sha256": "35adb4811dbb5f3a12cf8a634b81debb6919bb990d4e0b7621ad7347b89db6bc"
+    },
+    "RankThreeRamifiedPrincipalSeries": {
+      "imports": [
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.UnitaryIwasawaBruhatDecomposition",
+        "Development.AbelianVarietyTheory.Proofs.DivisorProofs.AntiJMulApply",
+        "Development.AutomorphicSpectrum.Proofs.BlockDecomposition.InducedFixedNonzero"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/RankThreeRamifiedPrincipalSeries.lean",
+      "sha256": "d54a79d06facd2e0fe344c049d89a8e5a10b563a7fba713c4423318aeeabc753"
+    },
+    "RationalCyclotomicActionCore": {
+      "imports": [
+        "ReciprocityTheory.GaloisValuations.Global",
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Galois"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/RationalCyclotomicActionCore.lean",
+      "sha256": "bb827294eeefc1e15091dcd2fbc6206349f614792e3abb4df93cfc6748b81443"
+    },
+    "RationalCyclotomicCohomologyTwo63": {
+      "imports": [
+        "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CyclotomicCharInertiaSurjective",
+        "Development.AutomorphicArithmetic.AutomorphicVarieties.CharacterLevelBounds.PlacesQ",
+        "AbsoluteRestrictionToGs",
+        "CyclotomicShaOne62",
+        "GsCyclotomicTwists62",
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DecompositionGroupLocalGaloisIso",
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsLocalEmbeddingOverPlace",
+        "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.RestrictScalarsHomContinuousKrullStatement"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/RationalCyclotomicCohomologyTwo63.lean",
+      "sha256": "38eb1d0ccb587a74a35781bc672897bb785e1c1609567bb6b0c52a6b54439bf2"
+    },
+    "RationalCyclotomicResidue": {
+      "imports": [
+        "RationalCyclotomicActionCore",
+        "ResidualSelmerCharacterCore"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/RationalCyclotomicResidue.lean",
+      "sha256": "0c67fff26b3d938db760910005e556c28c229f0738f1a8d7e203d25b4946fce8"
+    },
+    "RationalH2Below100": {
+      "imports": [
+        "RationalCyclotomicCohomologyTwo63",
+        "CyclotomicWeightOfResidueCertificate",
+        "IntegerK124AuxiliaryChoices",
+        "IntegerK124EtaleEndpoint"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/RationalH2Below100.lean",
+      "sha256": "3fb96b99d312ae22ce50c2cf6a37f62a8743f16fada8c0680d4eab03f1fd0c25"
+    },
+    "RationalRestrictionContinuous": {
+      "imports": [
+        "ReciprocityTheory.GaloisValuations.Global"
+      ],
+      "repository_path": "lean/upstream/RationalRestrictionContinuous.lean",
+      "sha256": "d76620027b71a24c8b6b77d2786b03de1987ca980c9183440b9f1b8ce2ffe3f8"
+    },
+    "RegularCyclotomicQuotient": {
+      "imports": [
+        "RegularCyclotomicTransport",
+        "NsmulQuotientInjection"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/RegularCyclotomicQuotient.lean",
+      "sha256": "b099fa8039913f32470a253307771d975da66f92a1b041301d0e29ec4b58bc3a"
+    },
+    "RegularCyclotomicQuotientBelow100": {
+      "imports": [
+        "RegularCyclotomicQuotient",
+        "KummerCriterion.BernoulliFast.PrimesUpTo100"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/RegularCyclotomicQuotientBelow100.lean",
+      "sha256": "8ed61d656aa14e286a2edd35ef636ea2d593e83cc4dfbf31a8d93b47f664ec04"
+    },
+    "RegularCyclotomicTransport": {
+      "imports": [
+        "FltRegular.NumberTheory.RegularPrimes",
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic",
+        "Mathlib.NumberTheory.NumberField.ClassNumber"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/RegularCyclotomicTransport.lean",
+      "sha256": "4e9dcf9b97273c9618804ab06c753b05cfa22d4f0c11e9caf39d3b81f9f034e9"
+    },
+    "ResidualCocycleCoboundary62": {
+      "imports": [
+        "CyclotomicKernelAutCore",
+        "ClassDualWeightProjection",
+        "CyclotomicClassFunctional",
+        "CyclotomicFrobeniusConjugation",
+        "UnramifiedCharactersClassNumberOne",
+        "ResidualLocalCoboundary",
+        "Mathlib.Topology.Instances.ZMod"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ResidualCocycleCoboundary62.lean",
+      "sha256": "fb5e284539e29affbb02e4ac7203c9e40c98ca5c9c7db4301f1e88042938c9fe"
+    },
+    "ResidualLocalCoboundary": {
+      "imports": [
+        "FiniteQuotientCocycles",
+        "Mathlib.FieldTheory.Finite.Basic"
+      ],
+      "repository_path": "lean/upstream/ResidualLocalCoboundary.lean",
+      "sha256": "5b7b1cce93dddd59067c48c6223ccc4faa94486c54754b9cbdd0369459ff82ed"
+    },
+    "ResidualSelmerCharacterCore": {
+      "imports": [
+        "ReciprocityTheory.GaloisValuations.Global"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/ResidualSelmerCharacterCore.lean",
+      "sha256": "530018bd2cb1e2b86ab5d0d9b5b7966d33e62051d7337cd1e129778bbd80b762"
+    },
+    "SimplicialRealization": {
+      "imports": [
+        "Mathlib.AlgebraicTopology.SimplicialSet.Nerve",
+        "Mathlib.Analysis.Convex.StdSimplex",
+        "Mathlib.Topology.Homotopy.HomotopyGroup"
+      ],
+      "repository_path": "lean/upstream/SimplicialRealization.lean",
+      "sha256": "588c67ef060b8e4c2954bd9ea639e0eb5c69864c8fab26947e73bc34a2f8267d"
+    },
+    "UnramifiedCharactersClassNumberOne": {
+      "imports": [
+        "GroundTheory.GlobalFields.ClassFieldConsequences.HilbertClassField",
+        "Development.AutomorphicArithmetic.AutomorphicVarieties.PlacesOfRationals.Minkowski",
+        "Batteries.Tactic.OpenPrivate"
+      ],
+      "repository_path": "lean/upstream/UnramifiedCharactersClassNumberOne.lean",
+      "sha256": "dc62c9b0ee8c01f673bdf5f53c6231bc7d9b4ef55723490f42fb303f3d7fe403"
+    }
+  },
+  "4.34.0-rc2": {
+    "AdjunctionLerayEdge": {
+      "imports": [
+        "StacksFrontier.Algebra.Homology.DerivedCategory.Ext.Basic.ExtOneAndVanishing",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Colimits.CohomologyPullbackMap",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.BaseChangeHigher.LerayEdgeInjective",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.ClosedPointDirectSumCohomology"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/AdjunctionLerayEdge.lean",
+      "sha256": "91b7f858f971cea17f744f732d28fc6042d0bdf90bf2d86f82453680e9cfcdd8"
+    },
+    "AffinePicardClassGroup": {
+      "imports": [
+        "IntegerEtaleUnitsPicard",
+        "StacksFrontier.AlgebraicGeometry.QuasiCoherent.AffineInvertiblePresentation",
+        "StacksFrontier.AlgebraicGeometry.QuasiCoherent.AffineReconstruction",
+        "StacksFrontier.AlgebraicGeometry.Scheme.QuasiCoherent.TildeTensorComparison",
+        "StacksFrontier.Algebra.Category.ModuleCat.Sheaf.TensorPowerCoherence",
+        "Mathlib.RingTheory.PicardGroup"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/AffinePicardClassGroup.lean",
+      "sha256": "5655c511cce8e48f334cd114f3d24ddc3724d57762bf9bcb4d86b1e8b65993c4"
+    },
+    "AffinePicardNaturality": {
+      "imports": [
+        "AffinePicardClassGroup",
+        "StacksFrontier.AlgebraicGeometry.Scheme.QuasiCoherent.AffineTilde"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/AffinePicardNaturality.lean",
+      "sha256": "235aafbed20ff109358e72eb05dba20a22d131c1bb876b1573738589bbba36d2"
+    },
+    "AlpogeCompletedIntegerRing": {
+      "imports": [
+        "Mathlib"
+      ],
+      "recipe": "recipes/4.34.0-rc2-completed-ring.json",
+      "sha256": "10235850aa4301f31211ecf67c3c3ad772b59dd316dd1dae0906f1cd318d0f74"
+    },
+    "ArithmeticDivisorCohomology": {
+      "imports": [
+        "Mathlib.Data.Fintype.Pigeonhole",
+        "Mathlib.FieldTheory.Galois.Profinite",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.GaloisCohomology.ConstantSheafGaloisModule",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.GaloisCohomology.MultiplicativeGroupGaloisModule",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.GroupCohomology.DegreeOneCocycles",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.ClosedPointDirectSumCohomology",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Curves.ClosedPointDivisorSheaf",
+        "Mathlib.Tactic"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/ArithmeticDivisorCohomology.lean",
+      "sha256": "e917eb2af267c0e5b5dc88686825bdf283a8b94020e5a153af4a42aac6e24a6c"
+    },
+    "ArithmeticDivisorH2Injection": {
+      "imports": [
+        "ArithmeticDivisorCohomology",
+        "ArithmeticDivisorSequence",
+        "Mathlib.Algebra.Homology.DerivedCategory.Ext.ExactSequences"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/ArithmeticDivisorH2Injection.lean",
+      "sha256": "b9ca69feb4ebb6df8d5d934f63c99ac5f21a067fdc912db24da06143623cc0f2"
+    },
+    "ArithmeticDivisorSequence": {
+      "imports": [
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Curves.ClosedPointDivisorMiddleExactness"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/ArithmeticDivisorSequence.lean",
+      "sha256": "a080044e3c2847b5d91da1422dea9e8b85deb7a9597dae03266d1c117e0fb2c5"
+    },
+    "ArithmeticGenericBrauerInjection": {
+      "imports": [
+        "AdjunctionLerayEdge",
+        "ArithmeticDivisorH2Injection",
+        "GenericPointMultiplicativeR1",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.DerivedGeometricStalkSections",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.KummerTheory.InverseImage"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/ArithmeticGenericBrauerInjection.lean",
+      "sha256": "df6810d6c7a589cf0772b5978571bfedd7206f9ab0df882f22b8efe6dfbe11e1"
+    },
+    "CMClassNorm": {
+      "imports": [
+        "CMIdealNorm",
+        "ClassGroupIdealTransport",
+        "NsmulQuotientInjection",
+        "Mathlib.RingTheory.ClassGroup.ExtendedHom",
+        "Mathlib.NumberTheory.NumberField.ClassNumber"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/CMClassNorm.lean",
+      "sha256": "9c04aeb1753049c838d1e983c189a951b9dd57c433d4e963346bc271412d9fa5"
+    },
+    "CMIdealNorm": {
+      "imports": [
+        "Mathlib.NumberTheory.NumberField.CMField",
+        "Mathlib.RingTheory.Ideal.Norm.RelNorm"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/CMIdealNorm.lean",
+      "sha256": "a7dfffd7e8a53e3cfa89b941ad0ed0e570b6264dde3577d55220d12607daf50a"
+    },
+    "CheckedLargePlusClassNumbers": {
+      "imports": [
+        "CyclotomicPlusClassEndpoint",
+        "Fermat.FourHundredNinetyOne.SinnottKummer"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CheckedLargePlusClassNumbers.lean",
+      "sha256": "1ab37a2398c091ee08bacacb7479bfcde8cd72fce661f0ac607c23b08c0587c6"
+    },
+    "ClassGroupAwayPrincipalPrime": {
+      "imports": [
+        "Mathlib.RingTheory.ClassGroup.ExtendedHom",
+        "Mathlib.RingTheory.Localization.Away.Basic",
+        "Mathlib.RingTheory.Localization.Ideal"
+      ],
+      "repository_path": "lean/upstream/ClassGroupAwayPrincipalPrime.lean",
+      "sha256": "3b5e01d3036e2a7df392d7790e3bd1115197b8ee505038e4501a2d20fba1eebe"
+    },
+    "ClassGroupExtensionNaturality": {
+      "imports": [
+        "ClassGroupIdealTransport",
+        "Mathlib.RingTheory.ClassGroup.ExtendedHom",
+        "Mathlib.RingTheory.Localization.Away.Basic"
+      ],
+      "repository_path": "lean/upstream/ClassGroupExtensionNaturality.lean",
+      "sha256": "e0302a67faff5e296311beda4d1d2ceca22b04d161ff3f0ccb2e7cdd3341b092"
+    },
+    "ClassGroupIdealTransport": {
+      "imports": [
+        "Mathlib.RingTheory.ClassGroup.Basic",
+        "Mathlib.RingTheory.FractionalIdeal.Operations"
+      ],
+      "repository_path": "lean/upstream/ClassGroupIdealTransport.lean",
+      "sha256": "fd27b3f75469106cb36174565fe9e253b0e88606508d069fbcef06697681c089"
+    },
+    "ClassGroupPicNaturality": {
+      "imports": [
+        "Mathlib.RingTheory.PicardGroup"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/ClassGroupPicNaturality.lean",
+      "sha256": "9ea28e2da64fcf6247c69939d4dc0e9e4d21c9aa50171c25bf5d06b2f45c2fd0"
+    },
+    "Cyclotomic311Convolution": {
+      "imports": [
+        "Cyclotomic311PeriodBasis"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Cyclotomic311Convolution.lean",
+      "sha256": "438e9a587bab21228f36cbd5f70efdd1fe34b403f206ede29553a560ec01db48"
+    },
+    "Cyclotomic311Minkowski": {
+      "imports": [
+        "Weight63Discriminant",
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal",
+        "CMIdealNorm"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Cyclotomic311Minkowski.lean",
+      "sha256": "7d987f86a7087e5f08e855e68b3e2eda8216bd5f5592bc6c9ae21a8dd0f1c486"
+    },
+    "Cyclotomic311Norms": {
+      "imports": [
+        "Cyclotomic311ValueNorm"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Cyclotomic311Norms.lean",
+      "sha256": "f5bfe193c3bf674a1022516cf41a1c88835aea978b3b560eda168d34ca572b30"
+    },
+    "Cyclotomic311OrbitProduct": {
+      "imports": [
+        "Cyclotomic311Convolution"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Cyclotomic311OrbitProduct.lean",
+      "sha256": "6d34129aac3012f78de0e3ee27405c456a0a61fb59b9c1aa8661e8cf8f561ce4"
+    },
+    "Cyclotomic311PeriodBasis": {
+      "imports": [
+        "Cyclotomic311Periods",
+        "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Cyclotomic311PeriodBasis.lean",
+      "sha256": "4aeba41ebf794699c36c75043f992912cd8bcddc87ae4097fe9f1ea749cc3044"
+    },
+    "Cyclotomic311Periods": {
+      "imports": [
+        "Weight63FixedField",
+        "Mathlib.RingTheory.PowerBasis",
+        "Mathlib.NumberTheory.Cyclotomic.PrimitiveRoots"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Cyclotomic311Periods.lean",
+      "sha256": "c5c2676b10edeea788b04d3c63c7087a35882e0f53908808198069988bab9a14"
+    },
+    "Cyclotomic311ProductTable": {
+      "imports": [
+        "Cyclotomic311OrbitProduct"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Cyclotomic311ProductTable.lean",
+      "sha256": "ca9941e797eaf3d58d4ce95819325c68c1e89fee5a6deb297e5092d07ccbf1b1"
+    },
+    "Cyclotomic311ValueNorm": {
+      "imports": [
+        "Cyclotomic311ProductTable",
+        "Weight63Discriminant",
+        "Mathlib.NumberTheory.NumberField.Norm"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Cyclotomic311ValueNorm.lean",
+      "sha256": "575ee7545594b6fc3b0b92bee3262801c4846c2a64bdbe70372cded7b846da17"
+    },
+    "CyclotomicClassEigenDetection": {
+      "imports": [
+        "SmallPrimeEtaleBrauerEndpoint",
+        "CyclotomicPicardIdealAction"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicClassEigenDetection.lean",
+      "sha256": "589cc0b22660761ea0cc3616ef5cea4ba925678f58c4f49712e6c214177b300d"
+    },
+    "CyclotomicCoverConstantRoots": {
+      "imports": [
+        "CyclotomicEtaleCover",
+        "EtaleRootsAbelian",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.KummerTheory.RootsOfUnityConstantOverRing",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.KummerTheory.InverseImage"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicCoverConstantRoots.lean",
+      "sha256": "704e40ff9b3106f44c99cafbed902ec2de5c324840dedb37cc35a2591042bac8"
+    },
+    "CyclotomicCoverGenericInjection": {
+      "imports": [
+        "CyclotomicGenericFieldPoint",
+        "ArithmeticGenericBrauerInjection",
+        "K124RootCoverPlaces"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicCoverGenericInjection.lean",
+      "sha256": "5769636be830d21415b4af11f16cb785905351714625168cc58a8e6f9b220fc5"
+    },
+    "CyclotomicCoverSplitAlgebra": {
+      "imports": [
+        "EtaleKummerPolynomial",
+        "CyclotomicEtaleCover",
+        "CyclotomicLocalizedAlgebra",
+        "CyclotomicUnitRootDifferences"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicCoverSplitAlgebra.lean",
+      "sha256": "306237bcfcaae4543c18d781e9f41d6804c6e9f71b9f2f2840c0d4ace8edf532"
+    },
+    "CyclotomicCoverSplitCoordinates": {
+      "imports": [
+        "CyclotomicCoverSplitAlgebra"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicCoverSplitCoordinates.lean",
+      "sha256": "56c9801763f65788ce6b6e82d670d674e73919db4c6521deece75636dddb04a7"
+    },
+    "CyclotomicCoverTensorPowers": {
+      "imports": [
+        "CyclotomicCoverConstantRoots",
+        "Mathlib.AlgebraicGeometry.Sites.EtalePoint",
+        "Mathlib.Algebra.Category.ModuleCat.FilteredColimits",
+        "Mathlib.Algebra.Category.ModuleCat.Monoidal.Closed",
+        "Mathlib.CategoryTheory.Monoidal.Closed.Braided",
+        "Mathlib.CategoryTheory.Sites.Point.IsMonoidalW"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicCoverTensorPowers.lean",
+      "sha256": "5904ef7610b20aac66fd41a8e423f5d9e4c8e283a9060deb74b3dab451ce0611"
+    },
+    "CyclotomicDeckCharacter": {
+      "imports": [
+        "CyclotomicIntegerCoverSplit",
+        "CyclotomicInvariantRestriction"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicDeckCharacter.lean",
+      "sha256": "60f565ec37e3f697214cb5601c3eeed8353a202baf57846a2915baf798fd772c"
+    },
+    "CyclotomicDeckCohomology": {
+      "imports": [
+        "CyclotomicDeckCharacter",
+        "CyclotomicPullbackConstantTate",
+        "EtaleKummerPowerAction"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicDeckCohomology.lean",
+      "sha256": "8578cdc69f3c7de1b72409f5b23fa0ca6f36b4e7d3a9cf3fc8efe368ac9d0124"
+    },
+    "CyclotomicDeckIdealAction": {
+      "imports": [
+        "CyclotomicDeckCharacter",
+        "CyclotomicLocalizedAlgebra",
+        "ClassGroupExtensionNaturality",
+        "CyclotomicLocalizedClassGroup",
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Galois"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicDeckIdealAction.lean",
+      "sha256": "d5736b400bf8a767a7e8cec5b0662197a2814dbc97a5ff53ab1e0b8be7364dd0"
+    },
+    "CyclotomicDeckSheafScalars": {
+      "imports": [
+        "CyclotomicDeckTensorGenerators"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicDeckSheafScalars.lean",
+      "sha256": "6a7cc95b809907eb0e1ae9a462583ff67a903eb3c7fb90620e638a248e0cf5ff"
+    },
+    "CyclotomicDeckTensorGenerators": {
+      "imports": [
+        "CyclotomicRootGeneratorAction",
+        "CyclotomicDeckCharacter",
+        "CyclotomicPullbackConstantTate"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicDeckTensorGenerators.lean",
+      "sha256": "941cdf2e4d5648710244a33e39e05f79773e46bc840a0f2483c7eec807df7ad3"
+    },
+    "CyclotomicEtaleCover": {
+      "imports": [
+        "EtaleKummerPolynomial",
+        "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic"
+      ],
+      "repository_path": "lean/upstream/CyclotomicEtaleCover.lean",
+      "sha256": "c1f5bf80f6e4597e68bc47b842859916a08d64abc05daa751f102b0d39d01cc8"
+    },
+    "CyclotomicFieldDetectionEndpoint": {
+      "imports": [
+        "CyclotomicCoverGenericInjection"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicFieldDetectionEndpoint.lean",
+      "sha256": "9f46c3ed03fa529f58ca0588c3c891cff74d2ad36ff94cee8c78be593a5ef6ef"
+    },
+    "CyclotomicFixedPicard": {
+      "imports": [
+        "CyclotomicPicardIdealAction",
+        "FermatPlusClasses"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicFixedPicard.lean",
+      "sha256": "aba5e7126c81f483ffbca64612a62374bd624c0790bb1dc6490e38b3de411e72"
+    },
+    "CyclotomicGenericFieldPoint": {
+      "imports": [
+        "Integer124LocalGlobalEndpoint",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Curves.GenericPointDirectImage"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicGenericFieldPoint.lean",
+      "sha256": "76bbe97371ac2a264486a12c109d24e50581795ff531d84bfe339f7f83d4ae7a"
+    },
+    "CyclotomicIdealDetection": {
+      "imports": [
+        "AffinePicardClassGroup",
+        "CyclotomicPicardDetection",
+        "CyclotomicLocalizedClassGroup",
+        "CyclotomicIntegerCoverSplit",
+        "NsmulQuotientInjection"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicIdealDetection.lean",
+      "sha256": "f9e281dca83fb6a8b1b85849e2570ac16c6240b8422c55bff5cf921bbb428ef1"
+    },
+    "CyclotomicIntegerCoverSplit": {
+      "imports": [
+        "CyclotomicCoverSplitCoordinates"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicIntegerCoverSplit.lean",
+      "sha256": "82ef75648b1d6c42be3670524d0e7c60f0b94685ff57ae2f1c35217aa4c292e1"
+    },
+    "CyclotomicIntegralAlgebra": {
+      "imports": [
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic"
+      ],
+      "repository_path": "lean/upstream/CyclotomicIntegralAlgebra.lean",
+      "sha256": "e3e6cb481c2dec66ba001ae19c24e446119ee4cf36052a3eb268c8d31115bd5f"
+    },
+    "CyclotomicInvariantRestriction": {
+      "imports": [
+        "CyclotomicTateRestriction"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicInvariantRestriction.lean",
+      "sha256": "4a493f7e4470b55d19d23f03e91d260e303bd03020a06cbd5693fd7df50168c4"
+    },
+    "CyclotomicKummerDeckClass": {
+      "imports": [
+        "CyclotomicKummerGeometricDeck",
+        "CyclotomicDeckCohomology"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicKummerDeckClass.lean",
+      "sha256": "f61cdf5dad04d03e6d1ee681e3e924497ad40794e2db2b4a16c35e9f93117207"
+    },
+    "CyclotomicKummerDeckSquare": {
+      "imports": [
+        "CyclotomicDeckSheafScalars"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicKummerDeckSquare.lean",
+      "sha256": "cd04de7c864704a868902e008d4bb07f672b0fbc822242dd812fd8ee50cd1656"
+    },
+    "CyclotomicKummerGeometricDeck": {
+      "imports": [
+        "CyclotomicKummerDeckSquare"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicKummerGeometricDeck.lean",
+      "sha256": "c008f0d9bfc28fddb7aca39bbcc29be8a62045326874316a389c4ea111ba43c5"
+    },
+    "CyclotomicKummerImageEigen": {
+      "imports": [
+        "CyclotomicKummerDeckClass",
+        "CyclotomicKummerRestrictionCore"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicKummerImageEigen.lean",
+      "sha256": "e3a0e2619d9b6a56d34f2906fa41a4e6f7bf4bef6b6654f04e23e931e1e19a73"
+    },
+    "CyclotomicKummerRestrictionCore": {
+      "imports": [
+        "TatePullbackComposition",
+        "CyclotomicDeckCohomology"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicKummerRestrictionCore.lean",
+      "sha256": "0bf09cf5867ed779b23dd46b915e03ecaef149e534f2dcdea6cdaf96adcc59ac"
+    },
+    "CyclotomicLocalizedAlgebra": {
+      "imports": [
+        "CyclotomicIntegralAlgebra",
+        "Mathlib.RingTheory.Localization.BaseChange"
+      ],
+      "repository_path": "lean/upstream/CyclotomicLocalizedAlgebra.lean",
+      "sha256": "73bb411f51acc7e5270209eac4a15bfc6e16312f3a5f4d71017b47cca0689e00"
+    },
+    "CyclotomicLocalizedClassGroup": {
+      "imports": [
+        "ClassGroupAwayPrincipalPrime",
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal",
+        "Mathlib.RingTheory.DedekindDomain.Dvr"
+      ],
+      "repository_path": "lean/upstream/CyclotomicLocalizedClassGroup.lean",
+      "sha256": "42c3f1cd3b561bc93945c6d45c6f3d645970683e8a1e04b01cc565652528f00e"
+    },
+    "CyclotomicOfficialKummerEigen": {
+      "imports": [
+        "CyclotomicKummerImageEigen",
+        "KummerRestrictionOfficial"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicOfficialKummerEigen.lean",
+      "sha256": "9fd40ffb88556801c5de4a4f6d032c4487180b2be238e734545f74e5a8bfad30"
+    },
+    "CyclotomicPicardDetection": {
+      "imports": [
+        "IntegerEtaleUnitsPicard",
+        "EtaleKummerPowerAction",
+        "CyclotomicPullbackConstantTate"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicPicardDetection.lean",
+      "sha256": "8cc649198fdfedad2d63aa142804c021b1ff685fb488a977426113be51ab20bd"
+    },
+    "CyclotomicPicardIdealAction": {
+      "imports": [
+        "AffinePicardNaturality",
+        "ClassGroupPicNaturality",
+        "CyclotomicDeckIdealAction",
+        "CyclotomicIdealDetection"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicPicardIdealAction.lean",
+      "sha256": "4dbc7ebb8e6cc10b181532d8f3e86720db933e4c821cb6e4451ebd5a69b50359"
+    },
+    "CyclotomicPlaceFunctoriality": {
+      "imports": [
+        "EtaleBrauerCharacter",
+        "CyclotomicLocalizedAlgebra"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicPlaceFunctoriality.lean",
+      "sha256": "22ba771231d78528425f79d2992a2612d998f54bb3c6ac5d53184594ec0b84e5"
+    },
+    "CyclotomicPlusClassEndpoint": {
+      "imports": [
+        "CyclotomicFieldDetectionEndpoint"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicPlusClassEndpoint.lean",
+      "sha256": "bb8d281f5477f9dee76b7e8c8a3bd0064892d81259d9b886ddb2cb06cd5eef1d"
+    },
+    "CyclotomicPullbackConstantTate": {
+      "imports": [
+        "CyclotomicCoverTensorPowers",
+        "CyclotomicTateRestriction",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Picard.MultiplicativeFirstCohomology"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicPullbackConstantTate.lean",
+      "sha256": "5d80bf003a1eec5c9a14d464c04ee28c01f033a7b378d263e638eb0feceb536f"
+    },
+    "CyclotomicRootGeneratorAction": {
+      "imports": [
+        "CyclotomicCoverTensorPowers"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicRootGeneratorAction.lean",
+      "sha256": "35201a365c07054d74415c386c84594a1d935c2bbdd2f470c76e190461ce21f8"
+    },
+    "CyclotomicTateRestriction": {
+      "imports": [
+        "CyclotomicEtaleCover",
+        "TateTraceUnit",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.MethodeDeLa.FiniteEtaleTrace",
+        "StacksFrontier.AlgebraicGeometry.Morphisms.FibreDimension.UniversallyBoundedFinite"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicTateRestriction.lean",
+      "sha256": "2c6f0dfd5cde227be4ea801d918f9a3efb59a09c6421643c5b1ef11ac1c4e16b"
+    },
+    "CyclotomicUnitRootDifferences": {
+      "imports": [
+        "KummerRootSplitAlgebra",
+        "Mathlib.RingTheory.Polynomial.Cyclotomic.Basic",
+        "Mathlib.Algebra.Polynomial.Derivative"
+      ],
+      "repository_path": "lean/upstream/CyclotomicUnitRootDifferences.lean",
+      "sha256": "fffdbc8c2237b4f7febac0e2b35f1b6a0146083073adceaef5389a869453ca3c"
+    },
+    "CyclotomicValuedBrauerRestriction": {
+      "imports": [
+        "AlpogeCompletedIntegerRing",
+        "CyclotomicPlaceFunctoriality",
+        "FiniteResidueEtaleBrauer",
+        "StacksFrontier.RingTheory.Henselian.Criteria"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/CyclotomicValuedBrauerRestriction.lean",
+      "sha256": "c2cbaccbee8368742e84f8a1931da187b22eb2cf4451ec70687083a8e42985e9"
+    },
+    "EtaleBrauerCharacter": {
+      "imports": [
+        "EtaleBrauerEigenInjection"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/EtaleBrauerCharacter.lean",
+      "sha256": "c2929d2fd3cfc8c989c8fff29b5f18b47850adc541dfb2317639d202b701c768"
+    },
+    "EtaleBrauerEigenInjection": {
+      "imports": [
+        "Integer124ArithmeticEndpoint"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/EtaleBrauerEigenInjection.lean",
+      "sha256": "ed83445e5946b65615cb3ad4c51e752d6894b1f010b9de2c4e595edd7c266f85"
+    },
+    "EtaleConstantComparison": {
+      "imports": [
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Colimits.CohomologyPullbackRestrictionMap",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.ProperBaseChange.ConstantSheafInverseImage",
+        "StacksFrontier.CategoryTheory.Adjunction.Mates"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/EtaleConstantComparison.lean",
+      "sha256": "88d7cdacccda5b09391c1e492511f03c288d28a59c61f13004151060962e6fb4"
+    },
+    "EtaleCyclotomicTwist": {
+      "imports": [
+        "Mathlib.Algebra.Category.Grp.AB",
+        "Mathlib.Algebra.Category.Grp.Ulift",
+        "Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic",
+        "Mathlib.Algebra.Module.ZMod",
+        "Mathlib.AlgebraicGeometry.Sites.Etale",
+        "Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf",
+        "Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt",
+        "Mathlib.CategoryTheory.Monoidal.FunctorCategory",
+        "Mathlib.CategoryTheory.Sites.CompatibleSheafification",
+        "Mathlib.CategoryTheory.Sites.LeftExact",
+        "Mathlib.CategoryTheory.Sites.SheafCohomology.Basic",
+        "Mathlib.RingTheory.Localization.Away.Basic",
+        "Mathlib.RingTheory.RootsOfUnity.Basic"
+      ],
+      "repository_path": "lean/upstream/EtaleCyclotomicTwist.lean",
+      "sha256": "1fb9839425468c6a0e7dc9c6c1d4587da0f9150331680daec0d3404011e5b2a0"
+    },
+    "EtaleKummerCohomology": {
+      "imports": [
+        "EtaleKummerExact",
+        "Mathlib.Algebra.Homology.DerivedCategory.Ext.ExactSequences",
+        "Mathlib.GroupTheory.QuotientGroup.Basic"
+      ],
+      "repository_path": "lean/upstream/EtaleKummerCohomology.lean",
+      "sha256": "ff23ce21bac35ed41e5f28438e65268945abdc8b4f9ccef2918ca843a4d0b878"
+    },
+    "EtaleKummerCover": {
+      "imports": [
+        "EtaleKummerPolynomial",
+        "Mathlib.AlgebraicGeometry.GammaSpecAdjunction",
+        "Mathlib.AlgebraicGeometry.PullbackCarrier",
+        "Mathlib.AlgebraicGeometry.Sites.Etale"
+      ],
+      "repository_path": "lean/upstream/EtaleKummerCover.lean",
+      "sha256": "a0bffec65a7f0817a7a54bb30e0bfbc21bb2f0de6a515d6eb1d68db156910bf0"
+    },
+    "EtaleKummerExact": {
+      "imports": [
+        "EtaleUnitsKummer",
+        "Mathlib.Algebra.Homology.ShortComplex.ShortExact"
+      ],
+      "repository_path": "lean/upstream/EtaleKummerExact.lean",
+      "sha256": "c6d326982a2c0be705da3c2bb7a667ab037fb1b8da8c0eb41000972da3f7cff0"
+    },
+    "EtaleKummerPolynomial": {
+      "imports": [
+        "Mathlib.Algebra.Polynomial.Monic",
+        "Mathlib.AlgebraicGeometry.Morphisms.Etale",
+        "Mathlib.AlgebraicGeometry.Morphisms.Finite",
+        "Mathlib.RingTheory.Etale.StandardEtale",
+        "Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra",
+        "Mathlib.RingTheory.Localization.Away.Basic"
+      ],
+      "repository_path": "lean/upstream/EtaleKummerPolynomial.lean",
+      "sha256": "8a84083f68f7382a51d2861b49089ddb3bdbe9c5b4b1018ecd17ba1a5e9f03e9"
+    },
+    "EtaleKummerPowerAction": {
+      "imports": [
+        "EtaleKummerCohomology"
+      ],
+      "repository_path": "lean/upstream/EtaleKummerPowerAction.lean",
+      "sha256": "365ebd5d4abaa42ed19bb4459b94ee631b904dd2d4db6497adc141cd4e643ca8"
+    },
+    "EtaleRootsAbelian": {
+      "imports": [
+        "EtaleRootsRepresentable"
+      ],
+      "repository_path": "lean/upstream/EtaleRootsAbelian.lean",
+      "sha256": "02fd1a48919c8c3f10a32a3085f778e3380a5d2054f487e25eaaa146124fc15b"
+    },
+    "EtaleRootsRepresentable": {
+      "imports": [
+        "EtaleCyclotomicTwist",
+        "EtaleKummerPolynomial",
+        "Mathlib.AlgebraicGeometry.GammaSpecAdjunction",
+        "Mathlib.AlgebraicGeometry.Sites.Fpqc",
+        "Mathlib.CategoryTheory.Functor.Flat",
+        "Mathlib.CategoryTheory.Sites.Continuous",
+        "Mathlib.CategoryTheory.Sites.DenseSubsite.InducedTopology",
+        "Mathlib.CategoryTheory.Sites.Over",
+        "Mathlib.CategoryTheory.Sites.Subcanonical"
+      ],
+      "repository_path": "lean/upstream/EtaleRootsRepresentable.lean",
+      "sha256": "34473eda818eeba2250180314a1d9d83e6e6b2367a570aee74ca266f8f0066e9"
+    },
+    "EtaleUnitsKummer": {
+      "imports": [
+        "EtaleKummerCover",
+        "EtaleRootsAbelian",
+        "Mathlib.CategoryTheory.Sites.LocallySurjective"
+      ],
+      "repository_path": "lean/upstream/EtaleUnitsKummer.lean",
+      "sha256": "0a38dd6046a3a6dd92a1d64499a5d578d83fa3175643b8fa5a5b26a11e20c75f"
+    },
+    "ExceptionalEtaleSupport": {
+      "imports": [
+        "CyclotomicPlusClassEndpoint",
+        "Fermat.FiveHundredEightySeven.SinnottKummer",
+        "Fermat.SixHundredSeven.SinnottKummer"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/ExceptionalEtaleSupport.lean",
+      "sha256": "e801c339c837f0738bdd848e7152a24ace81f17c5f9777eb238c1ab8d1228000"
+    },
+    "FermatPlusClasses": {
+      "imports": [
+        "Fermat.ThirtySeven.SinnottKummer",
+        "Fermat.FiftyNine.SinnottKummer",
+        "Fermat.SixtySeven.SinnottKummer",
+        "CMClassNorm",
+        "RegularCyclotomicQuotientBelow100"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/FermatPlusClasses.lean",
+      "sha256": "8477669529e0ffdb47f796d8db3e1f436baa541c108e6cf1a1d3df2a4c7c06ce"
+    },
+    "FiniteAbelianPrimeQuotient": {
+      "imports": [
+        "Mathlib.Algebra.Module.ZMod",
+        "Mathlib.GroupTheory.Sylow"
+      ],
+      "repository_path": "lean/upstream/FiniteAbelianPrimeQuotient.lean",
+      "sha256": "e93339cb2f6f0c8a065eb5a025a738fe2a5af4dde437f961cd62fa1090ee01ea"
+    },
+    "FiniteResidueEtaleBrauer": {
+      "imports": [
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.AffineAnalogProper.Gabber.Theorem",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.GaloisCohomology.FiniteFieldCohomologicalDimension",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.TorsionInverseImage",
+        "StacksFrontier.RingTheory.Henselian.Pair.LocalRing",
+        "StacksFrontier.RingTheory.Henselian.Criteria",
+        "IntegerEtaleKummerBrauer",
+        "TateCoefficientTraceDegree"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/FiniteResidueEtaleBrauer.lean",
+      "sha256": "f6c05d36d5453c9a2762bd6c4ff97d776a42d7801c9d0f16b6844f9705ff081a"
+    },
+    "GaloisClassDescent": {
+      "imports": [
+        "CMClassNorm"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/GaloisClassDescent.lean",
+      "sha256": "270caff3f9487b4f0a04cf7b97af027f3d3c11efeefcf0ddd31a41ea70087f79"
+    },
+    "GenericPointMultiplicativeR1": {
+      "imports": [
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.MultiplicativeGroupEtaleOverField",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.GaloisCohomology.MultiplicativeGroupGaloisModule",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Curves.GenericPointDirectImage",
+        "CyclotomicIntegerCoverSplit",
+        "CyclotomicCoverConstantRoots"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/GenericPointMultiplicativeR1.lean",
+      "sha256": "009c4fa5b05b5a7da58910ca42398ef9dc445184a25ee8d57740b09747522bae"
+    },
+    "GeometricKummerPicard": {
+      "imports": [
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Picard.RootsOfUnitySecondCohomology",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Picard.MultiplicativeFirstCohomologyNaturality",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.KummerTheory.PullbackComposition",
+        "IntegerEtaleUnitsPicard",
+        "NsmulQuotientInjection"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/GeometricKummerPicard.lean",
+      "sha256": "ffcb7fd633b82f3b626cacd1d3678a77b9503879e4d38b91ca19dc8abd09c64d"
+    },
+    "Integer124ArithmeticEndpoint": {
+      "imports": [
+        "CyclotomicClassEigenDetection",
+        "IntegerK124EtaleEndpoint",
+        "RegularTateBrauerReduction"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Integer124ArithmeticEndpoint.lean",
+      "sha256": "0a0c122b7bb6a64192c12bb8da38535cac2cae0171f20323458dc9bf080302f2"
+    },
+    "Integer124LocalGlobalEndpoint": {
+      "imports": [
+        "CyclotomicValuedBrauerRestriction"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Integer124LocalGlobalEndpoint.lean",
+      "sha256": "c28f022beb7ef13e4a96a3176323b773f9dde33eedd3a5d933f8a3a284407b7e"
+    },
+    "IntegerEtaleKummerBrauer": {
+      "imports": [
+        "IntegerEtaleUnitsPicard",
+        "EtaleKummerPowerAction"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/IntegerEtaleKummerBrauer.lean",
+      "sha256": "d261b806f130f184973bfce4ba0c5d0fe23156a2b074427090c5fabe252863b5"
+    },
+    "IntegerEtaleUnitsPicard": {
+      "imports": [
+        "EtaleUnitsKummer",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Picard.MultiplicativeFirstCohomology",
+        "StacksFrontier.AlgebraicGeometry.PicardUFD.Affine",
+        "StacksFrontier.AlgebraicGeometry.PicardGroup.Scheme",
+        "StacksFrontier.AlgebraicGeometry.Spaces.AffineLineCoordinateRing"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/IntegerEtaleUnitsPicard.lean",
+      "sha256": "7784a8b4fe46f473c45f5a8364d835bb58b96393ff247485c39e4e972cb8e8dd"
+    },
+    "IntegerK124EtaleEndpoint": {
+      "imports": [
+        "IntegerK124OddModEndpoint",
+        "EtaleCyclotomicTwist"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/IntegerK124EtaleEndpoint.lean",
+      "sha256": "d5e292b974c1fc0b1f5596fd8aabeabc477232790e2e41eafd07fa2da55e1c52"
+    },
+    "IntegerK124FinitenessReduction": {
+      "imports": [
+        "IntegerK124PrimeExclusion",
+        "Mathlib.GroupTheory.FiniteAbelian.Basic",
+        "Mathlib.RingTheory.Localization.BaseChange"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/IntegerK124FinitenessReduction.lean",
+      "sha256": "a3559bdb276e7c76239ad5d8bf2095af8db89a31541cd9236033526f89b91a19"
+    },
+    "IntegerK124OddModEndpoint": {
+      "imports": [
+        "IntegerK124FinitenessReduction",
+        "NsmulQuotientInjection",
+        "Mathlib.RingTheory.Finiteness.Nakayama"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/IntegerK124OddModEndpoint.lean",
+      "sha256": "c3d164d1f6c3efe5b166df1d199f49a585e15e266de196273de22a1c8b7208eb"
+    },
+    "IntegerK124PrimeExclusion": {
+      "imports": [
+        "QuillenFreeZ",
+        "Mathlib.Data.Nat.Prime.Basic",
+        "Mathlib.SetTheory.Cardinal.Finite"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/IntegerK124PrimeExclusion.lean",
+      "sha256": "7654a24b43c8e0239d01225ece877f30d3bc5bc70ae58cc55c6bf1f81b767252"
+    },
+    "K124RootCoverPlaces": {
+      "imports": [
+        "K124StollPlaces",
+        "CyclotomicCoverConstantRoots",
+        "CyclotomicLocalizedAlgebra"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/K124RootCoverPlaces.lean",
+      "sha256": "1a264ccfbec995933c8c2f278a6b07683978e1c58a5189b8456ae50759beddf7"
+    },
+    "K124StollPlaces": {
+      "imports": [
+        "EllipticCurves.Mathlib.SIntegers"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/K124StollPlaces.lean",
+      "sha256": "14d803cb3cd50ebe95672aaeeb515c8f1ae54ce161c0c08e1cac2706209b4e93"
+    },
+    "KummerPicardAction": {
+      "imports": [
+        "GeometricKummerPicard"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/KummerPicardAction.lean",
+      "sha256": "2bb2169492232cf6f79784bee59f7823912acb3b37ce5abeb3430c85aa62d0c4"
+    },
+    "KummerPullbackNormalization": {
+      "imports": [
+        "EtaleConstantComparison",
+        "CyclotomicOfficialKummerEigen",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.KummerTheory.PullbackComposition"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/KummerPullbackNormalization.lean",
+      "sha256": "a1b7f1627678822faa3ad9207ee8775a386d2927e59b5ca0e6e9d8b6e4ee9f3e"
+    },
+    "KummerRestrictionOfficial": {
+      "imports": [
+        "CyclotomicKummerGeometricDeck",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.DerivedGeometricStalkSections",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.EtaleSectionsPullbackRestriction"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/KummerRestrictionOfficial.lean",
+      "sha256": "0a2a0cc99e64e5d8bdf69c4743cd2cfbceee0be8a5861410b101644db9572f2c"
+    },
+    "KummerRootSplitAlgebra": {
+      "imports": [
+        "Mathlib.RingTheory.AdjoinRoot",
+        "Mathlib.Algebra.Algebra.Pi",
+        "Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Tactic.Ring"
+      ],
+      "repository_path": "lean/upstream/KummerRootSplitAlgebra.lean",
+      "sha256": "6bd0343b3daabdb5149a92d4a641828906ec40e1023f494f78953b142fb88ebd"
+    },
+    "NsmulQuotientInjection": {
+      "imports": [
+        "FiniteAbelianPrimeQuotient",
+        "Mathlib.Tactic"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/NsmulQuotientInjection.lean",
+      "sha256": "e1ab1baf728d0fddd7ae47b4f2b40808461d17fadf676fae64d731171f4957d5"
+    },
+    "QuillenFreeZ": {
+      "imports": [
+        "SimplicialRealization",
+        "Mathlib.LinearAlgebra.Prod"
+      ],
+      "repository_path": "lean/upstream/QuillenFreeZ.lean",
+      "sha256": "a85650adf28243118e71802ffe9ede7e0ad692763fa267e8d8d745527f6b9d88"
+    },
+    "RegularCyclotomicQuotient": {
+      "imports": [
+        "RegularCyclotomicTransport",
+        "NsmulQuotientInjection"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/RegularCyclotomicQuotient.lean",
+      "sha256": "b099fa8039913f32470a253307771d975da66f92a1b041301d0e29ec4b58bc3a"
+    },
+    "RegularCyclotomicQuotientBelow100": {
+      "imports": [
+        "RegularCyclotomicQuotient",
+        "KummerCriterion.BernoulliFast.PrimesUpTo100"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/RegularCyclotomicQuotientBelow100.lean",
+      "sha256": "8ed61d656aa14e286a2edd35ef636ea2d593e83cc4dfbf31a8d93b47f664ec04"
+    },
+    "RegularCyclotomicTransport": {
+      "imports": [
+        "FltRegular.NumberTheory.RegularPrimes",
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic",
+        "Mathlib.NumberTheory.NumberField.ClassNumber"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.33.1/RegularCyclotomicTransport.lean",
+      "sha256": "4e9dcf9b97273c9618804ab06c753b05cfa22d4f0c11e9caf39d3b81f9f034e9"
+    },
+    "RegularTateBrauerReduction": {
+      "imports": [
+        "CyclotomicIdealDetection",
+        "RegularCyclotomicQuotientBelow100"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/RegularTateBrauerReduction.lean",
+      "sha256": "4319e349f8984aa649f5617b0ba77b88a2887005f8289e4e712c77e220a3c53a"
+    },
+    "ResidueMatrixDot": {
+      "imports": [
+        "Fermat.Irregular.CircularUnitResidues"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/ResidueMatrixDot.lean",
+      "sha256": "a2b4b85a131b230cd9627f9aeaf5e56f3182a01db3783aa308a543241ca84bc9"
+    },
+    "SimplicialRealization": {
+      "imports": [
+        "Mathlib.AlgebraicTopology.SimplicialSet.Nerve",
+        "Mathlib.Analysis.Convex.StdSimplex",
+        "Mathlib.Topology.Homotopy.HomotopyGroup"
+      ],
+      "repository_path": "lean/upstream/SimplicialRealization.lean",
+      "sha256": "588c67ef060b8e4c2954bd9ea639e0eb5c69864c8fab26947e73bc34a2f8267d"
+    },
+    "SmallPrimeEtaleBrauerEndpoint": {
+      "imports": [
+        "KummerPullbackNormalization",
+        "KummerPicardAction",
+        "CyclotomicFixedPicard"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/SmallPrimeEtaleBrauerEndpoint.lean",
+      "sha256": "c3b974e38194d909c3114ea43e52d75b9e08cd0e165a0851abc5c35e9a2d6939"
+    },
+    "TateCoefficientTraceDegree": {
+      "imports": [
+        "EtaleCyclotomicTwist"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/TateCoefficientTraceDegree.lean",
+      "sha256": "3871a754d3d9623d17851e99a903d5398d5d20c2cabc2da1edd2476c2e38c89c"
+    },
+    "TatePullbackComposition": {
+      "imports": [
+        "CyclotomicPullbackConstantTate",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Purity.EtaleOverRestrictionComp"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/TatePullbackComposition.lean",
+      "sha256": "f97a5180d32f4b95523d9315951d8c12ee3dcf1a7cfeb3d42b070abf045164c4"
+    },
+    "TateTraceUnit": {
+      "imports": [
+        "TateCoefficientTraceDegree",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Sweep.PrimePowerTorsionMultiplication"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/TateTraceUnit.lean",
+      "sha256": "1e96923ff07bf3ac2699e081b5c6074495cb82438f5068d0ce5ef3e901473459"
+    },
+    "Weight63ClassEndpoint": {
+      "imports": [
+        "GaloisClassDescent",
+        "Weight63FixedField",
+        "CyclotomicPlusClassEndpoint"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Weight63ClassEndpoint.lean",
+      "sha256": "d0534925613c00f18fc77c36ecbe5e7399cef225b859ae927d1139ae7a62509a"
+    },
+    "Weight63Discriminant": {
+      "imports": [
+        "Weight63FixedField",
+        "Mathlib.NumberTheory.NumberField.Discriminant.Different",
+        "Mathlib.NumberTheory.NumberField.CMField",
+        "Mathlib.NumberTheory.NumberField.ClassNumber"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Weight63Discriminant.lean",
+      "sha256": "a86b3b233124ac94f864a9861adb828c73f88404c82fadc3181c6e24e1156b0c"
+    },
+    "Weight63FixedField": {
+      "imports": [
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Galois",
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic",
+        "Mathlib.GroupTheory.SpecificGroups.Cyclic",
+        "Mathlib.FieldTheory.Galois.Basic",
+        "Mathlib.LinearAlgebra.Dimension.Free",
+        "Mathlib.Tactic"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.0-rc2/Weight63FixedField.lean",
+      "sha256": "09a591336bf86a3da2377090a30aeea073c003030343531c2b7ac8ebbc6f093a"
+    }
+  },
+  "4.34.1": {
+    "BuildingConePushout": {
+      "imports": [
+        "IntervalSuspension",
+        "Mathlib.AlgebraicTopology.SimplicialSet.SubcomplexColimits"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/BuildingConePushout.lean",
+      "sha256": "cd3ddadf4be0bd51ab29de553841d74f6364db59236b1f478d0f12d1d33b2da5"
+    },
+    "BuildingHyperplane": {
+      "imports": [
+        "BuildingConePushout",
+        "Mathlib.LinearAlgebra.FiniteDimensional.Basic",
+        "Mathlib.LinearAlgebra.Quotient.Basic"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/BuildingHyperplane.lean",
+      "sha256": "fb37a2168df9cfef21837b67eb81a20b0e85b4714b21f6fd5aac79e7a0ba9e04"
+    },
+    "BuildingRelativeBoundary": {
+      "imports": [
+        "BuildingRelativeCells",
+        "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Relative"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/BuildingRelativeBoundary.lean",
+      "sha256": "0b9ae72b01d577b3fd5e6937b395f66e5bbfc97bbcc6dfaa5d5c9908f8341375"
+    },
+    "BuildingRelativeCells": {
+      "imports": [
+        "BuildingHyperplane",
+        "Mathlib.AlgebraicTopology.SimplicialSet.NerveNondegenerate",
+        "Mathlib.Order.Fin.Tuple"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/BuildingRelativeCells.lean",
+      "sha256": "b361caaafbb300c59323af5f64695b0281626d37b350c6a052ff50024c0d3765"
+    },
+    "IntervalSuspension": {
+      "imports": [
+        "Mathlib.Order.Interval.Basic",
+        "Quillen.CategoryTheory.TheoremA.ContractibleComma",
+        "Quillen.Topology.ClassifyingSpace.Equivalence"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/IntervalSuspension.lean",
+      "sha256": "383db8eb800ec486a05b473961696ed6e443aa4d443e4f7643d05312ff8a983b"
+    },
+    "K124CanonicalOpenMap": {
+      "imports": [
+        "K124CanonicalProjectiveComparison",
+        "Mathlib.LinearAlgebra.TensorProduct.Basis",
+        "Mathlib.RingTheory.Localization.BaseChange"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124CanonicalOpenMap.lean",
+      "sha256": "36805f22e0ec54a62710e463e59a1acf1403e94ee562b063cc8ddb6f515bd094"
+    },
+    "K124CanonicalProjectiveComparison": {
+      "imports": [
+        "K124ProjectiveLocalization"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124CanonicalProjectiveComparison.lean",
+      "sha256": "fb39f996aaa2c01c889894eba3a09a1cada3d55ec0f6669f50f587b95375960a"
+    },
+    "K124FiniteRankGeneration": {
+      "imports": [
+        "K124RankFiltrationColimit"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124FiniteRankGeneration.lean",
+      "sha256": "d60598f6509022a244d936a5b14b3ae99c1a405e2caf08f86a638ee8bbbe4808"
+    },
+    "K124GraphLocalizationSquare": {
+      "imports": [
+        "K124GraphScalarBaseChange",
+        "Quillen.Topology.ClassifyingSpace.UniverseHomotopy",
+        "Quillen.Topology.HomotopyGroups.BasedMapNaturality"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124GraphLocalizationSquare.lean",
+      "sha256": "def6be6aa7d28dc8f9f677def2e7f7e01f9cb9884019e73fcbbdacb303065417"
+    },
+    "K124GraphScalarBaseChange": {
+      "imports": [
+        "K124PIDGraphFunctor",
+        "K124OriginalGroupComparison",
+        "QuillenAwayGraphSpan",
+        "Quillen.CategoryTheory.QConstruction.SpanIsoNaturality",
+        "Mathlib.RingTheory.TensorProduct.IsBaseChangePi"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124GraphScalarBaseChange.lean",
+      "sha256": "8f78b671014b7c7e19a159efa9d5cb8e2f7197c19db9f75c76949684ff26e2e1"
+    },
+    "K124LocalizationHomotopySquare": {
+      "imports": [
+        "K124GraphLocalizationSquare"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124LocalizationHomotopySquare.lean",
+      "sha256": "05d71ed83307becf2f4ef8bae3380aa8c99f8c07cac9e19f9ab1717527551ecb"
+    },
+    "K124NamedLocalizationExact": {
+      "imports": [
+        "K124LocalizationHomotopySquare"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124NamedLocalizationExact.lean",
+      "sha256": "fbda32756e42f5e7975fc346fde5a3dd0e7bd4111be8fa75fdee5887cef0cd9d"
+    },
+    "K124NativeSimplexComparison": {
+      "imports": [
+        "Mathlib.Analysis.Convex.StdSimplex",
+        "Mathlib.AlgebraicTopology.SimplicialSet.TopAdj"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124NativeSimplexComparison.lean",
+      "sha256": "567e954fda04a1df16638147646f8d3855003f0698c98a99136562bc852a45d5"
+    },
+    "K124OriginalGroupComparison": {
+      "imports": [
+        "QuillenStandardRealization",
+        "QuillenExternalCategoryEquivalence",
+        "Quillen.Topology.ClassifyingSpace.UniverseHomotopy",
+        "Quillen.Topology.HomotopyGroups.PathTransportGroup",
+        "K124CanonicalOpenMap"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124OriginalGroupComparison.lean",
+      "sha256": "dab90d804655fdcc7817e1d68b6d111905def370e36386518ee89861e2c789e5"
+    },
+    "K124PIDGraphFunctor": {
+      "imports": [
+        "QuillenPIDSplitRoofs",
+        "Quillen.KTheory.Basic",
+        "Quillen.Aglib.Algebra.Category.ModuleCat.FiniteProjective",
+        "Quillen.Topology.ClassifyingSpace.PointedFunctor",
+        "Mathlib.Algebra.Homology.ShortComplex.ModuleCat"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124PIDGraphFunctor.lean",
+      "sha256": "7629757c76d2e5aca170a26bd88d1849326d3cb0826fcd4c568efd65efba2858"
+    },
+    "K124PIDResolution": {
+      "imports": [
+        "K124TorsionFreeResolution",
+        "Quillen.Aglib.Algebra.Category.ModuleCat.FiniteProjective",
+        "Quillen.KTheory.Map.UniverseComparison"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124PIDResolution.lean",
+      "sha256": "2d09d36d119b5ad57e59e3ead6bcc0b2f8f9a77ace0752d415410c6bd1a7214a"
+    },
+    "K124ProjectiveLocalization": {
+      "imports": [
+        "K124PIDResolution",
+        "Mathlib.Algebra.Field.ZMod",
+        "Quillen.AlgebraicGeometry.Scheme.Coherent.Affine.ClosedDevissage",
+        "Mathlib.Data.ZMod.QuotientRing",
+        "Mathlib.RingTheory.Localization.Ideal"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124ProjectiveLocalization.lean",
+      "sha256": "4bab184d79b216c699d85a911ee46a180c1b2be14f22d699381ec273ff136dbb"
+    },
+    "K124RankFiltrationColimit": {
+      "imports": [
+        "K124OriginalGroupComparison",
+        "Quillen.Topology.FilteredRealization.FullNerveColimit",
+        "Quillen.Topology.FilteredRealization.BasedGroups",
+        "Mathlib.GroupTheory.Finiteness"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124RankFiltrationColimit.lean",
+      "sha256": "737816995ed60f5c2869afacbcd5a3b8fa309132d20022484da5243f6786013b"
+    },
+    "K124TorsionFreeResolution": {
+      "imports": [
+        "Quillen.Resolution.LengthOne",
+        "Quillen.GTheory.FiniteModules.LocalizationSequence",
+        "Mathlib.LinearAlgebra.FreeModule.PID"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/K124TorsionFreeResolution.lean",
+      "sha256": "26e9db9248a252ef6e996f0c35e056dc19b646f07c6f68b09c07e58e23ed961a"
+    },
+    "NormalizedRelativeCells": {
+      "imports": [
+        "BuildingRelativeBoundary",
+        "Mathlib.AlgebraicTopology.SimplicialSet.Homology.Nondegenerate"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/NormalizedRelativeCells.lean",
+      "sha256": "f8cc378ed7db57acec1a289f62660f2ee1d0a7ad7c351a3934fa9811064bd9b5"
+    },
+    "QuillenAwayDenominators": {
+      "imports": [
+        "Mathlib.RingTheory.Localization.Away.Basic",
+        "Mathlib.Data.Fintype.BigOperators"
+      ],
+      "repository_path": "lean/upstream/QuillenAwayDenominators.lean",
+      "sha256": "5ca5f04549d115d10bd96ca029edff9385e7390b3e892a10b80709bfa93e223b"
+    },
+    "QuillenAwayGraph": {
+      "imports": [
+        "QuillenFreeOver",
+        "QuillenAwayDenominators",
+        "SimplicialRealizationFunctorial"
+      ],
+      "repository_path": "lean/upstream/QuillenAwayGraph.lean",
+      "sha256": "98ac50832ef5f3981955517e1f7b60b2bd7ac1f62c2ef26de5512d7f90320703"
+    },
+    "QuillenAwayGraphSpan": {
+      "imports": [
+        "QuillenAwayGraph"
+      ],
+      "repository_path": "lean/upstream/QuillenAwayGraphSpan.lean",
+      "sha256": "9f2a1c3f66944785cf0202e04227a384680ae16038a1be7790275a79e157d940"
+    },
+    "QuillenBuildingAttachment": {
+      "imports": [
+        "IntervalSuspension",
+        "QuillenProperRationalLayers",
+        "Mathlib.LinearAlgebra.Dimension.Constructions",
+        "Mathlib.LinearAlgebra.Dimension.Finite"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenBuildingAttachment.lean",
+      "sha256": "19756d18d64e86bf835460462bdda389485cbfd43af9fba72b2eeed428a5f659"
+    },
+    "QuillenExternalCategoryEquivalence": {
+      "imports": [
+        "QuillenExternalFunctor",
+        "Quillen.Topology.ClassifyingSpace.PointedFunctor"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenExternalCategoryEquivalence.lean",
+      "sha256": "751f233d62a854ddd601d4d7019e186ce472d2c75cd8930ba8548a1af631bcbe"
+    },
+    "QuillenExternalFunctor": {
+      "imports": [
+        "QuillenExternalGraphRealization"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenExternalFunctor.lean",
+      "sha256": "56d7c479133afff455eeac3c3b76a843a84820432b44c5904cc2a41f3d912bd5"
+    },
+    "QuillenExternalGraph": {
+      "imports": [
+        "QuillenRankStrata",
+        "Quillen.KTheory.Basic",
+        "Quillen.Aglib.Algebra.Category.ModuleCat.FiniteProjective",
+        "Mathlib.Algebra.Homology.ShortComplex.ModuleCat"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenExternalGraph.lean",
+      "sha256": "55f22a7ff412128fcc894290ccc657ac2a29fd21e3b835a8febfbec38e43fb8b"
+    },
+    "QuillenExternalGraphRealization": {
+      "imports": [
+        "QuillenExternalGraph"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenExternalGraphRealization.lean",
+      "sha256": "a227b36a51c81f18223f3c17ce75b73cdc4e76bac2389458f9b5ec8b0c57b689"
+    },
+    "QuillenFreeOver": {
+      "imports": [
+        "SimplicialRealization",
+        "Mathlib.LinearAlgebra.Prod"
+      ],
+      "repository_path": "lean/upstream/QuillenFreeOver.lean",
+      "sha256": "886f2afacbd222c1743b977d15aa40eb01b77cfb01c7b0d628ef5bfea4ceff06"
+    },
+    "QuillenFreeZ": {
+      "imports": [
+        "SimplicialRealization",
+        "Mathlib.LinearAlgebra.Prod"
+      ],
+      "repository_path": "lean/upstream/QuillenFreeZ.lean",
+      "sha256": "a85650adf28243118e71802ffe9ede7e0ad692763fa267e8d8d745527f6b9d88"
+    },
+    "QuillenIntegerAwayMap": {
+      "imports": [
+        "QuillenFreeZ",
+        "QuillenAwayGraph"
+      ],
+      "repository_path": "lean/upstream/QuillenIntegerAwayMap.lean",
+      "sha256": "0d87396e033d5da25e18812b0889c7b02b6ab98cd820cd41b7e03d3ad391cd1f"
+    },
+    "QuillenKModelEquivalence": {
+      "imports": [
+        "QuillenModelEquivalence",
+        "Batteries.Tactic.OpenPrivate"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenKModelEquivalence.lean",
+      "sha256": "4d83c7f9db78a49ff854202c150ea5b1ddcdf63c41c71731f5054813295304fc"
+    },
+    "QuillenModelEquivalence": {
+      "imports": [
+        "QuillenIntegerAwayMap"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenModelEquivalence.lean",
+      "sha256": "94bead82e58485f7610184c4084ccbad32f982f747b7cb2578142575a6c9be2f"
+    },
+    "QuillenOverLayerEquivalence": {
+      "imports": [
+        "QuillenRoofLayers",
+        "Mathlib.CategoryTheory.Comma.Over.Basic",
+        "Mathlib.CategoryTheory.Category.Preorder"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenOverLayerEquivalence.lean",
+      "sha256": "7daa05fd0e9e4b3e68c4eacde2047911469ca6f56320d0810a03f198f85addfa"
+    },
+    "QuillenPIDSplitRoofs": {
+      "imports": [
+        "QuillenFreeOver",
+        "Mathlib.Algebra.Module.Projective",
+        "Mathlib.LinearAlgebra.FreeModule.Finite.Basic",
+        "Mathlib.LinearAlgebra.FreeModule.PID",
+        "Mathlib.LinearAlgebra.Quotient.Basic"
+      ],
+      "repository_path": "lean/upstream/QuillenPIDSplitRoofs.lean",
+      "sha256": "cc5afd1e9ed82947cde07bf440ef8b4961c94646e8d681666dc5b2d9ec731fbf"
+    },
+    "QuillenProperRationalLayers": {
+      "imports": [
+        "QuillenRationalLayers"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenProperRationalLayers.lean",
+      "sha256": "4ff5f0c02d850af54e902903fcb0b4c5d85c909a23a42cb2eb57f73d193b5048"
+    },
+    "QuillenRankStrata": {
+      "imports": [
+        "QuillenZSplitRoofs",
+        "Mathlib.RingTheory.Noetherian.Orzech",
+        "Mathlib.LinearAlgebra.Dimension.StrongRankCondition"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenRankStrata.lean",
+      "sha256": "39b7257cf637d876de21715c1a06d96e3ba04ded7d8c71fe19557ccbbe3ab3cf"
+    },
+    "QuillenRationalLayers": {
+      "imports": [
+        "QuillenOverLayerEquivalence",
+        "Mathlib.Algebra.Module.LocalizedModule.Submodule",
+        "Mathlib.RingTheory.Localization.BaseChange",
+        "Mathlib.Order.Interval.Basic",
+        "Mathlib.CategoryTheory.ObjectProperty.Equivalence"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenRationalLayers.lean",
+      "sha256": "3e802e72c6d6182d9d03eced4f8356ad95d0fcf77b78c0554ed078c045aaecf5"
+    },
+    "QuillenRoofLayers": {
+      "imports": [
+        "QuillenRankStrata"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenRoofLayers.lean",
+      "sha256": "8d800b4d5ee1c8341cb015261153a66ed2d7e2749d1c08c6a9c50de5f52bd9ca"
+    },
+    "QuillenStandardRealization": {
+      "imports": [
+        "QuillenKModelEquivalence",
+        "K124NativeSimplexComparison",
+        "Mathlib.AlgebraicTopology.SimplicialSet.TopAdj",
+        "Mathlib.CategoryTheory.Adjunction.Unique"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.34.1/QuillenStandardRealization.lean",
+      "sha256": "4eeaa5ade9ef3d4d4e7848bfa8deeb334346d65b94b07f2df21b8a7786f8e7dc"
+    },
+    "QuillenZSplitRoofs": {
+      "imports": [
+        "QuillenFreeZ",
+        "Mathlib.Algebra.EuclideanDomain.Int",
+        "Mathlib.Algebra.Module.Projective",
+        "Mathlib.LinearAlgebra.FreeModule.Finite.Basic",
+        "Mathlib.LinearAlgebra.FreeModule.PID",
+        "Mathlib.LinearAlgebra.Quotient.Basic",
+        "Mathlib.RingTheory.EuclideanDomain"
+      ],
+      "repository_path": "lean/upstream/QuillenZSplitRoofs.lean",
+      "sha256": "57492403c9362924e4a6215999b160905fb7a6ea4ac77b46bdbebeec58daa52b"
+    },
+    "SimplicialRealization": {
+      "imports": [
+        "Mathlib.AlgebraicTopology.SimplicialSet.Nerve",
+        "Mathlib.Analysis.Convex.StdSimplex",
+        "Mathlib.Topology.Homotopy.HomotopyGroup"
+      ],
+      "repository_path": "lean/upstream/SimplicialRealization.lean",
+      "sha256": "588c67ef060b8e4c2954bd9ea639e0eb5c69864c8fab26947e73bc34a2f8267d"
+    },
+    "SimplicialRealizationFunctorial": {
+      "imports": [
+        "SimplicialRealization"
+      ],
+      "repository_path": "lean/upstream/SimplicialRealizationFunctorial.lean",
+      "sha256": "6a567340bb91a3879bb0abc3582d5e74254414c32fa08130fea3a5a0615e1980"
+    }
+  },
+  "4.36.0": {
+    "AlpogeCompletedIntegerRing": {
+      "imports": [
+        "OriginalCyclotomicFieldPoint",
+        "Mathlib.NumberTheory.NumberField.Completion.FinitePlace",
+        "Mathlib.RingTheory.AdicCompletion.Basic"
+      ],
+      "recipe": "recipes/4.36.0-completed-ring.json",
+      "sha256": "6d85756d3863e66898670e4290c0177bac74eca6256d8961df4c9d585b01adff"
+    },
+    "BrauerOnePlace": {
+      "imports": [
+        "Nyll.ClassFieldTheory.GlobalClassFieldTheory.Brauer.HasseNoether",
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Ideal"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/BrauerOnePlace.lean",
+      "sha256": "c307d5ae852b297b27c494c0a30e7864f078f1e3bdbdc4a1f230fdf712a25fe5"
+    },
+    "CyclotomicCoverFieldDetection436": {
+      "imports": [
+        "UnitPullbackCompositionData",
+        "IteratedRestrictionKernel",
+        "OriginalCyclotomicFieldPoint"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/CyclotomicCoverFieldDetection436.lean",
+      "sha256": "96ec76159054e1918c7b1dacfe490452ca469e6fc5966ea821ac27bd7765668a"
+    },
+    "CyclotomicCurveArithmetic": {
+      "imports": [
+        "OriginalCyclotomicFieldPoint",
+        "Mathlib.AlgebraicGeometry.FunctionField",
+        "Mathlib.AlgebraicGeometry.Noetherian",
+        "Mathlib.RingTheory.DedekindDomain.Dvr",
+        "Mathlib.RingTheory.LocalProperties.IntegrallyClosed"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/CyclotomicCurveArithmetic.lean",
+      "sha256": "0227be8e4751ba354590944502368a37d841e34f2f0c6cca615d37061a1d85ce"
+    },
+    "CyclotomicIntegralAlgebra": {
+      "imports": [
+        "Mathlib.NumberTheory.NumberField.Cyclotomic.Basic"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/CyclotomicIntegralAlgebra.lean",
+      "sha256": "e5b56a6f9170650ec418bfc7ba2dc9cd544c37cc331785ed3e6e7794bb7a7912"
+    },
+    "CyclotomicLocalizedAlgebra": {
+      "imports": [
+        "CyclotomicIntegralAlgebra",
+        "Mathlib.RingTheory.Localization.BaseChange"
+      ],
+      "repository_path": "lean/upstream/CyclotomicLocalizedAlgebra.lean",
+      "sha256": "73bb411f51acc7e5270209eac4a15bfc6e16312f3a5f4d71017b47cca0689e00"
+    },
+    "CyclotomicResidueRestriction436": {
+      "imports": [
+        "FiniteResidueRootsH2"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/CyclotomicResidueRestriction436.lean",
+      "sha256": "863750ddae8129c4d0d02570ee647bafca70bb5f39e6fd59028fb641587907df"
+    },
+    "EtaleCoefficientKernel": {
+      "imports": [
+        "EtaleUnitsInverseImageLift",
+        "ExtRestrictionNormalization"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/EtaleCoefficientKernel.lean",
+      "sha256": "2d56b195c458e37918eed7ed6533406e7b267419890a4f2a2aafd33af1bae046"
+    },
+    "EtaleCyclotomicTwist": {
+      "imports": [
+        "Mathlib.Algebra.Category.Grp.AB",
+        "Mathlib.Algebra.Category.Grp.Ulift",
+        "Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic",
+        "Mathlib.Algebra.Module.ZMod",
+        "Mathlib.AlgebraicGeometry.Sites.Etale",
+        "Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf",
+        "Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt",
+        "Mathlib.CategoryTheory.Monoidal.FunctorCategory",
+        "Mathlib.CategoryTheory.Sites.CompatibleSheafification",
+        "Mathlib.CategoryTheory.Sites.LeftExact",
+        "Mathlib.CategoryTheory.Sites.SheafCohomology.Basic",
+        "Mathlib.RingTheory.Localization.Away.Basic",
+        "Mathlib.RingTheory.RootsOfUnity.Basic"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/EtaleCyclotomicTwist.lean",
+      "sha256": "f2fcbde91932ffc30a418b5aa2942b866dff12268a4b266dba18e5064d334c43"
+    },
+    "EtaleRestrictionKernelComparison": {
+      "imports": [
+        "EtaleUnitsInverseImageLift",
+        "EtaleCoefficientKernel"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/EtaleRestrictionKernelComparison.lean",
+      "sha256": "58cb09c47c1871b20642bafed9d3fd1989ab00d4933190ae9375cd1303c34508"
+    },
+    "EtaleUnitsInverseImageLift": {
+      "imports": [
+        "StacksHighPullback",
+        "PullbackLiftAdjunction"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/EtaleUnitsInverseImageLift.lean",
+      "sha256": "c3a9f3250c1b20334bd693688cdbfd2d37501b69e29f62d06d44058356bcdb72"
+    },
+    "ExactFunctorKernel": {
+      "imports": [
+        "Mathlib.Algebra.Homology.DerivedCategory.Ext.Map"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/ExactFunctorKernel.lean",
+      "sha256": "aa68296710c64ec7494ec9ae98889507f83d85f97e804af69dafb3415b6b6101"
+    },
+    "ExtRestrictionNormalization": {
+      "imports": [
+        "ExactFunctorKernel"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/ExtRestrictionNormalization.lean",
+      "sha256": "f4a5638d87aa5365bdec2bce56071083b54701a88ee23b0159dc00fb26a83c61"
+    },
+    "FieldComparisonDimensionShift": {
+      "imports": [
+        "FieldRestrictionExact"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FieldComparisonDimensionShift.lean",
+      "sha256": "944c321bbc94a29e224b6cd7012289098755ffee09b01539842de0c8e1456681"
+    },
+    "FieldComparisonFirstDegree": {
+      "imports": [
+        "FieldComparisonDimensionShift",
+        "FieldH1Boundary"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FieldComparisonFirstDegree.lean",
+      "sha256": "54960f1f33c05bb6328dd6b80d0e1141d9d727940c745dcb88282e34e6530559"
+    },
+    "FieldComparisonInvariants": {
+      "imports": [
+        "FieldRestrictionExact",
+        "Nyll.GaloisCohomology.Topology.ContinuousCohomologyRepresentatives"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FieldComparisonInvariants.lean",
+      "sha256": "08ffbc79387261cfcefe33606123e5c47831529f87217e56dc12518ca1f5a3ea"
+    },
+    "FieldComparisonNaturality": {
+      "imports": [
+        "FieldComparisonInvariants",
+        "FieldComparisonFirstDegree"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FieldComparisonNaturality.lean",
+      "sha256": "5f9c0cb15ef39f6433acf5a731a595adca29400ffa0d86d34be4ce97e7efe562"
+    },
+    "FieldEtaleBrauer": {
+      "imports": [
+        "FieldUnitColimit",
+        "BrauerOnePlace",
+        "Nyll.GaloisCohomology.Topology.ContinuousRestrictionEquiv"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FieldEtaleBrauer.lean",
+      "sha256": "bc186292f4025f238fa5bdf43f5f8119b20ca31329a9638209ff31909b7ee9d6"
+    },
+    "FieldGeometricRestriction": {
+      "imports": [
+        "FieldStageBaseChange"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FieldGeometricRestriction.lean",
+      "sha256": "9df0053d164f5f96e0b314172869f0ffc7d571bfaddaafb0cc4c14cdf8f50629"
+    },
+    "FieldH1Boundary": {
+      "imports": [
+        "FieldRestrictionExact"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FieldH1Boundary.lean",
+      "sha256": "bc0155ebfb7acba1c2310bb7e4d21498c91c484dc0fd450cab571094774b1143"
+    },
+    "FieldRestrictionExact": {
+      "imports": [
+        "FieldGeometricRestriction",
+        "Mathlib.Algebra.Homology.HomologySequenceLemmas"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FieldRestrictionExact.lean",
+      "sha256": "64cebcd663ef121367b632a5b60c2fc7323c7bd7f0418cacd337d5b95c5f16fa"
+    },
+    "FieldStageBaseChange": {
+      "imports": [
+        "FieldUnitPullback",
+        "Nyll.EtaleCohomology.Sites.PullbackSectionFactors"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FieldStageBaseChange.lean",
+      "sha256": "91460944711fb497fc660d02bc90bbeac72b757b9638cf896393b7b0f519034f"
+    },
+    "FieldUnitColimit": {
+      "imports": [
+        "Nyll.EtaleCohomology.Classical.FieldEtaleDimensionShift",
+        "Nyll.ClassFieldTheory.Algebra.Brauer.Cohomology",
+        "Nyll.ValuedFieldTheory.Valuation.Completion.SeparableClosureAutTopology"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FieldUnitColimit.lean",
+      "sha256": "e01218e2bef31f9375605d5fedc970dfa4c27e5b94903efd40673bc40ba95738"
+    },
+    "FieldUnitPullback": {
+      "imports": [
+        "FieldEtaleBrauer",
+        "Nyll.EtaleCohomology.Classical.KummerPullback",
+        "Nyll.EtaleCohomology.Classical.AbelianPullbackLocalSections",
+        "Nyll.EtaleCohomology.Classical.FieldKummer"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FieldUnitPullback.lean",
+      "sha256": "d0b30f6a371f95b672af117ed4286acac7276d92e9f829f2b7331d0ecb6a29b4"
+    },
+    "FiniteAbelianPrimeQuotient": {
+      "imports": [
+        "Mathlib.Algebra.Module.ZMod",
+        "Mathlib.GroupTheory.Sylow"
+      ],
+      "repository_path": "lean/upstream/FiniteAbelianPrimeQuotient.lean",
+      "sha256": "e93339cb2f6f0c8a065eb5a025a738fe2a5af4dde437f961cd62fa1090ee01ea"
+    },
+    "FiniteClosedFiberSite": {
+      "imports": [
+        "FiniteEtaleCohomologyComparison",
+        "Nyll.SchemeTheory.FiniteEtale.AffineEquivalence",
+        "Mathlib.AlgebraicGeometry.PullbackCarrier",
+        "Mathlib.AlgebraicGeometry.Morphisms.Finite"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FiniteClosedFiberSite.lean",
+      "sha256": "e1caed02e976dd4b1477c682a24b1d8a4d3f10fe5fe328e12070c45e75908e72"
+    },
+    "FiniteEtaleCohomologyComparison": {
+      "imports": [
+        "ValuationFiniteEtaleEquivalence436",
+        "Nyll.EtaleCohomology.Sites.FieldFiniteEtaleBasis",
+        "Mathlib.Algebra.Homology.DerivedCategory.Ext.MapAdjunction",
+        "Mathlib.CategoryTheory.Sites.CoverLifting"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FiniteEtaleCohomologyComparison.lean",
+      "sha256": "4c07ba3902c036fe4d0eef8dfe614b53f5271ab053b9868d60d63e63e87d0cdf"
+    },
+    "FiniteResidueRootsH2": {
+      "imports": [
+        "ValuationRingKummerReduction",
+        "Nyll.ClassFieldTheory.Algebra.Brauer.CyclicNorm",
+        "Nyll.ClassFieldTheory.Algebra.Brauer.FiniteRepresentative",
+        "Nyll.EtaleCohomology.Classical.FieldKummer",
+        "Mathlib.FieldTheory.Finite.GaloisField"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FiniteResidueRootsH2.lean",
+      "sha256": "0e5159019e7583ef68ec6966d3a2955edc983f5318fb868312ae85fdb732a8d5"
+    },
+    "FiniteResidueSiteCohomology": {
+      "imports": [
+        "FiniteClosedFiberSite",
+        "Mathlib.CategoryTheory.Sites.DenseSubsite.SheafEquiv"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FiniteResidueSiteCohomology.lean",
+      "sha256": "652e2e20b803a87ac17c3fa2351fdea999bf198af6172a5f1a1f57d77b263b63"
+    },
+    "FiniteRootsProjection": {
+      "imports": [
+        "GlobalRootPoints",
+        "FiniteClosedFiberSite"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/FiniteRootsProjection.lean",
+      "sha256": "5669ba38a62095f1c0eeca80e743e4ff0e74bc8dfa86bd8cfa97b67aa322ecd5"
+    },
+    "GlobalRootPoints": {
+      "imports": [
+        "ValuationFiniteEtaleEquivalence436",
+        "Nyll.EtaleCohomology.Classical.KummerRootCover",
+        "Mathlib.AlgebraicGeometry.GammaSpecAdjunction"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/GlobalRootPoints.lean",
+      "sha256": "2dbaa7a8468b63953ddc6f0243fee395882a9f5723262ae8db78b81b2e9f7077"
+    },
+    "HenselianKummerCohomology": {
+      "imports": [
+        "FiniteResidueSiteCohomology",
+        "KummerFiniteSections",
+        "HenselianLocalFiniteCover",
+        "Nyll.SchemeTheory.FiniteEtale.AffineEquivalence"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/HenselianKummerCohomology.lean",
+      "sha256": "65d23a32492085d868fe0f00d53f648e3b00427e0df5c79d8fe1778d4f71bc4e"
+    },
+    "HenselianLocalFiniteCover": {
+      "imports": [
+        "PointedFiniteEtaleLift",
+        "Nyll.EtaleCohomology.Sites.FieldFiniteEtaleBasis"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/HenselianLocalFiniteCover.lean",
+      "sha256": "cb11ada5c19348ee71bda68411db1cb350cedf462c2df191a9ababc8dac9ee63"
+    },
+    "HenselianRootsVanishing": {
+      "imports": [
+        "HenselianKummerCohomology",
+        "FiniteRootsProjection"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/HenselianRootsVanishing.lean",
+      "sha256": "af92e174ea9c7d27bbdfe3afeb45a26b49f797a4f62ed654c2882529f99f008e"
+    },
+    "IntegerK124EtaleEndpoint": {
+      "imports": [
+        "IntegerK124OddModEndpoint",
+        "EtaleCyclotomicTwist"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/IntegerK124EtaleEndpoint.lean",
+      "sha256": "c4974aa7cc0d60c4ae016915523a3c8032572362f26217c9cd365fdd8ac0d13c"
+    },
+    "IntegerK124FinitenessReduction": {
+      "imports": [
+        "IntegerK124PrimeExclusion",
+        "Mathlib.GroupTheory.FiniteAbelian.Basic",
+        "Mathlib.RingTheory.Localization.BaseChange"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/IntegerK124FinitenessReduction.lean",
+      "sha256": "da0456dcb5e5da72dece7804f4335562dd5d63b90b1da304497b050851c7bdd6"
+    },
+    "IntegerK124OddModEndpoint": {
+      "imports": [
+        "IntegerK124FinitenessReduction",
+        "NsmulQuotientInjection",
+        "Mathlib.RingTheory.Finiteness.Nakayama"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/IntegerK124OddModEndpoint.lean",
+      "sha256": "748ebc427ef1a36a5530896853dfbadc926adb27a425c504645800daca912acd"
+    },
+    "IntegerK124PrimeExclusion": {
+      "imports": [
+        "QuillenFreeZ",
+        "Mathlib.Data.Nat.Prime.Basic",
+        "Mathlib.SetTheory.Cardinal.Finite"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/IntegerK124PrimeExclusion.lean",
+      "sha256": "d62f5c4c72c753ecb115b8c3e14102f224b969223c5f35e4e2644331bf8cfb37"
+    },
+    "IteratedRestrictionKernel": {
+      "imports": [
+        "ExtRestrictionNormalization"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/IteratedRestrictionKernel.lean",
+      "sha256": "b32d90d14ce9d7d16e710b1f826d4ea045344cbd3931cb5566db10b8314822b9"
+    },
+    "KummerFiniteSections": {
+      "imports": [
+        "FiniteClosedFiberSite",
+        "Mathlib.Algebra.Category.Grp.Limits"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/KummerFiniteSections.lean",
+      "sha256": "4109c296d4ae509ad21f4f2628b49d80f70966858bd4328c941de63382a38709"
+    },
+    "MonogenicLocalLift": {
+      "imports": [
+        "ValuationFiniteEtaleEquivalence436",
+        "Mathlib.Algebra.Polynomial.Eval.Irreducible",
+        "Mathlib.RingTheory.AdjoinRoot",
+        "Mathlib.RingTheory.Ideal.GoingUp",
+        "Mathlib.RingTheory.Ideal.Over",
+        "Mathlib.RingTheory.LocalRing.ResidueField.Ideal",
+        "Mathlib.RingTheory.Etale.StandardEtale",
+        "Mathlib.FieldTheory.PrimitiveElement",
+        "Mathlib.Algebra.Polynomial.Lifts",
+        "StacksCore.Tactic.EgaSgaAttribute"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/MonogenicLocalLift.lean",
+      "sha256": "c7dd7c0c8e185a3a0ac36bd7da776416723a439c0b72736d8c7ce000acdcc39e"
+    },
+    "Native436SmallEtaleCoefficients": {
+      "imports": [
+        "NativeComparison436",
+        "StacksFrontier.CategoryTheory.Sites.UniverseLiftSeparator",
+        "StacksFrontier.CategoryTheory.Sites.UniverseLiftCohomology"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/Native436SmallEtaleCoefficients.lean",
+      "sha256": "e08a04bb6daaa33a519438de630c27d2ca81641640bb4d0d94c6eb3106e5e99e"
+    },
+    "NativeComparison436": {
+      "imports": [
+        "StacksFrontier.CategoryTheory.Sites.AbelianSheafificationExistence",
+        "Mathlib.Algebra.Category.Grp.Ulift",
+        "Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf",
+        "FieldEtaleBrauer",
+        "StacksFrontier.AlgebraicGeometry.EtaleCohomology.KummerTheory.MultiplicativeSheaf"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/NativeComparison436.lean",
+      "sha256": "311252519e2428148709baad0a209d282116d111a2eb1e47ab20224bdd3c52ac"
+    },
+    "NsmulQuotientInjection": {
+      "imports": [
+        "FiniteAbelianPrimeQuotient"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/NsmulQuotientInjection.lean",
+      "sha256": "ad8165cb2fc5b349de1f95cfc355d8557927a1aa57abb63400e37a599e90d949"
+    },
+    "OriginalCyclotomicFieldPoint": {
+      "imports": [
+        "CyclotomicLocalizedAlgebra",
+        "OriginalFieldDetection436"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/OriginalCyclotomicFieldPoint.lean",
+      "sha256": "d6590b80dfb2030e4fe07ef52b9077b37033013342d2736995415b4551aec4c3"
+    },
+    "OriginalFieldDetection436": {
+      "imports": [
+        "EtaleRestrictionKernelComparison",
+        "IntegerK124EtaleEndpoint"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/OriginalFieldDetection436.lean",
+      "sha256": "9351b5b93d9ad2dc21e1f83294df6264d8a4175856b15aef674015300d472b2f"
+    },
+    "OriginalGenericPoint436": {
+      "imports": [
+        "CyclotomicCurveArithmetic"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/OriginalGenericPoint436.lean",
+      "sha256": "a8f84e7bfa2fcdf4f600cf69288d913f63a36aa4eaf3bbfc69d76d56a2de54b9"
+    },
+    "PointedFiniteEtaleLift": {
+      "imports": [
+        "MonogenicLocalLift",
+        "Nyll.SchemeTheory.Etale.HenselianLocalSection",
+        "Nyll.SchemeTheory.RingTheory.Henselian.ModuleFinite",
+        "Nyll.EtaleCohomology.Sites.FieldFiniteCover",
+        "Nyll.EtaleCohomology.Sites.FieldFiniteEtaleBasis",
+        "Mathlib.AlgebraicGeometry.PullbackCarrier"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/PointedFiniteEtaleLift.lean",
+      "sha256": "99239bc0d74a63befda753bcf9387ca14016c7f42cf5b639293986f75d9c72e6"
+    },
+    "PullbackLiftAdjunction": {
+      "imports": [
+        "Mathlib.CategoryTheory.Adjunction.Basic",
+        "Mathlib.CategoryTheory.Functor.FullyFaithful"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/PullbackLiftAdjunction.lean",
+      "sha256": "b2566a7ff31c1a6a45d976490afab7c2924b30ada254ce756d8132e720e4ed3f"
+    },
+    "QuillenFreeZ": {
+      "imports": [
+        "SimplicialRealization",
+        "Mathlib.LinearAlgebra.Prod"
+      ],
+      "repository_path": "lean/upstream/QuillenFreeZ.lean",
+      "sha256": "a85650adf28243118e71802ffe9ede7e0ad692763fa267e8d8d745527f6b9d88"
+    },
+    "SimplicialRealization": {
+      "imports": [
+        "Mathlib.AlgebraicTopology.SimplicialSet.Nerve",
+        "Mathlib.Analysis.Convex.StdSimplex",
+        "Mathlib.Topology.Homotopy.HomotopyGroup"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/SimplicialRealization.lean",
+      "sha256": "04b9b909796dd365ef0ec10801c93c7e218dc6e737681ecefdc62af2c69d9e1a"
+    },
+    "StacksHighPullback": {
+      "imports": [
+        "StacksUnitDirectImage",
+        "Mathlib.Algebra.Category.Grp.FilteredColimits",
+        "FieldComparisonNaturality"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/StacksHighPullback.lean",
+      "sha256": "0a2a6462d44ed837eccdb64546058c9f0ccc86b46ba4a2dd40db0c8357815e05"
+    },
+    "StacksUnitDirectImage": {
+      "imports": [
+        "Native436SmallEtaleCoefficients",
+        "FieldComparisonNaturality"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/StacksUnitDirectImage.lean",
+      "sha256": "99304c1cd370e67bfee1084a7a86c7230bf4db84c60439f08831367a055a63db"
+    },
+    "UnitPullbackCompositionData": {
+      "imports": [
+        "OriginalFieldDetection436",
+        "Mathlib.CategoryTheory.Adjunction.CompositionIso"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/UnitPullbackCompositionData.lean",
+      "sha256": "e4f1ae474bf6bcdc65497d50f909b4e2824fc02a4dccac8e7b7fe70f1bac52c0"
+    },
+    "ValuationFiniteEtaleEquivalence436": {
+      "imports": [
+        "CyclotomicResidueRestriction436",
+        "StacksFrontier.RingTheory.Henselian.FiniteEtale"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/ValuationFiniteEtaleEquivalence436.lean",
+      "sha256": "75ec29044aa60b2b7e666566ba8ce37a99273dfe93a603be66c1ff6fb618a812"
+    },
+    "ValuationRingKummerReduction": {
+      "imports": [
+        "CyclotomicCoverFieldDetection436",
+        "AlpogeCompletedIntegerRing",
+        "Mathlib.RingTheory.Henselian",
+        "Mathlib.CategoryTheory.Sites.SheafCohomology.ExactSequences"
+      ],
+      "repository_path": "continuations/2026-12-03/lean/4.36.0/ValuationRingKummerReduction.lean",
+      "sha256": "ba0197dde1ad2c75f0ee89cbad1e22fc998c4a030fabe8327f99fbc900b190ba"
+    }
+  }
+}

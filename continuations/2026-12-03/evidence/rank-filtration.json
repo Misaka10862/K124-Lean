@@ -1,0 +1,42 @@
+{
+  "fresh_axioms": {
+    "K124.RankFiltration.FreshAudit.backward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.RankFiltration.FreshAudit.forward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.RankFiltration.eq_eventually": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.RankFiltration.equal_at_some_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.RankFiltration.integerK124_fg_iff_finite_stage_generation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.RankFiltration.jointly_surjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.RankFiltration.nerveColimit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "lean": "Lean 4.34.1, 5045d0056413266e57c625dcd7c365b10e377c52",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "quillen": "c561118b7795eb9780be9ed391c3251d6a4d0afd"
+}

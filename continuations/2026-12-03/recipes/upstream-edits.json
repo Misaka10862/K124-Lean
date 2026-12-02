@@ -1,0 +1,1427 @@
+[
+  {
+    "base_sha256": "1e17871bf742b535d8fe001bc729bdf63b8fc16590396198afd882fea1d261be",
+    "operations": [
+      {
+        "lines": [
+          0,
+          1
+        ]
+      },
+      {
+        "text": "\nimport Mathlib.Data.Nat.Prime.Factorial\n"
+      },
+      {
+        "lines": [
+          1,
+          336
+        ]
+      }
+    ],
+    "path": "KummerCriterion/CyclotomicUnits/KummerLogFormal.lean",
+    "result_sha256": "634864550effa65645e379b1e67268f5b7e08f12e9c6c498164331d4a5ce57eb",
+    "upstream": "KummerCriterion",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "43020fa2b8f6807d30cc2d5ec6b6d8a77dc07e075cd4f8aa758dca28a7153c1d",
+    "operations": [
+      {
+        "lines": [
+          0,
+          1
+        ]
+      },
+      {
+        "text": "\nimport Mathlib.NumberTheory.RamificationInertia.Inertia\n"
+      },
+      {
+        "lines": [
+          1,
+          71
+        ]
+      },
+      {
+        "text": "        rw [← Ideal.inertiaDeg'_eq_inertiaDeg (p := Ideal.span {(p : ℤ)}) (P := PPlus)]\n"
+      },
+      {
+        "lines": [
+          72,
+          195
+        ]
+      },
+      {
+        "text": "    (p := Ideal.span {((q : ℕ) : ℤ)}) (P := PPlus)]\n"
+      },
+      {
+        "lines": [
+          196,
+          649
+        ]
+      }
+    ],
+    "path": "KummerCriterion/HMinus/KplusEulerProduct.lean",
+    "result_sha256": "30e9ab20b4f0301ae67f2fc66dfbaa8aff947ad72cf0fcda0438641eabd245ee",
+    "upstream": "KummerCriterion",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "0c4338a751351362af2d219dcd5b677e4243a54ca6d74ba67878e75e243354bf",
+    "operations": [
+      {
+        "lines": [
+          0,
+          1
+        ]
+      },
+      {
+        "text": "\nimport Mathlib.NumberTheory.RamificationInertia.Inertia\n"
+      },
+      {
+        "lines": [
+          1,
+          609
+        ]
+      },
+      {
+        "text": "    exact Fintype.sum_equiv (Equiv.subtypeEquivRight (fun x => Set.ext_iff.mp hcoe x)) _ _ fun _ => rfl\n"
+      },
+      {
+        "lines": [
+          610,
+          680
+        ]
+      },
+      {
+        "text": "        ← Ideal.inertiaDeg'_eq_inertiaDeg (p := rationalPrimeIdeal ℓ) (P := PPlus)]\n"
+      },
+      {
+        "lines": [
+          681,
+          812
+        ]
+      }
+    ],
+    "path": "KummerCriterion/HMinus/KplusPrimeArithmetic.lean",
+    "result_sha256": "2a4367013fddc72598d092d706b24c24473f5db7e232e4cf42df58d07e4fb069",
+    "upstream": "KummerCriterion",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "db4823b64aa52157cc1ebb43533e63cce1d239aced16073ce215e4bdd0fc9e23",
+    "operations": [
+      {
+        "lines": [
+          0,
+          1
+        ]
+      },
+      {
+        "text": "\nimport Mathlib.NumberTheory.RamificationInertia.Inertia\n"
+      },
+      {
+        "lines": [
+          1,
+          626
+        ]
+      }
+    ],
+    "path": "KummerCriterion/ZetaFactorisation/Basic.lean",
+    "result_sha256": "dfb8037f07182016b4237d363f0e0ce6c064d9334ea7688e13dfa333f06eeead",
+    "upstream": "KummerCriterion",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "b6d753e990072dec749cfc255d35bba3c1038bbd5be250538683413951f4dd86",
+    "operations": [
+      {
+        "lines": [
+          0,
+          1
+        ]
+      },
+      {
+        "text": "\nimport Mathlib.NumberTheory.RamificationInertia.Inertia\n"
+      },
+      {
+        "lines": [
+          1,
+          640
+        ]
+      }
+    ],
+    "path": "KummerCriterion/ZetaFactorisation/EulerProduct.lean",
+    "result_sha256": "bb4a192ab7c9a4b73556e4203116972d5a7797b893193074587803e7ccd44ff1",
+    "upstream": "KummerCriterion",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "c214d4f189a9c247a7fda8067086c042139656a82c93f80ffa2830df3f945ec4",
+    "operations": [
+      {
+        "text": "import Fermat.Irregular.CyclicNatCorrelation\n"
+      },
+      {
+        "lines": [
+          0,
+          3
+        ]
+      },
+      {
+        "text": "# Natural cyclic-correlation evaluator at exponent 587\n\nThe 293 phase and inverse representatives are evaluated by the generic\ntail-recursive natural-number loop. The structural theorem below transports\nthe result back to the abstract correlation over `ZMod 587`; concrete\ncertificate modules therefore normalize only bounded natural arithmetic.\n"
+      },
+      {
+        "lines": [
+          8,
+          12
+        ]
+      },
+      {
+        "text": "open scoped BigOperators\n\nopen Fermat.Irregular.CyclicNatCorrelation\n"
+      },
+      {
+        "lines": [
+          14,
+          20
+        ]
+      },
+      {
+        "text": "private def symbolPhaseData : Array ℕ := #[0,303,524,287,257,350,464,489,60,22,274,15,401,477,149,175,105,332,67,261,231,486,396,582,145,396,469,386,407,323,186,292,546,318,264,513,471,149,523,508,162,367,125,555,378,208,54,360,581,397,264,515,500,151,577,34,5,309,463,110,267,11,460,538,226,101,76,93,315,274,435,372,22,240,257,191,192,489,175,11,111,32,146,443,294,165,55,432,462,449,578,196,121,125,331,416,86,461,359,64,383,445,419,255,407,236,550,146,434,287,146,95,397,439,546,410,392,209,288,338,48,542,573,53,187,240,356,271,466,351,35,528,464,197,187,443,8,230,76,4,526,380,108,329,209,584,532,251,387,210,4,285,138,221,157,14,344,402,2,483,324,578,16,0,336,142,225,271,44,523,182,41,44,489,30,10,145,115,54,492,444,269,481,355,585,212,182,353,359,427,233,277,82,249,437,245,70,415,499,100,77,167,151,485,337,464,387,292,505,291,556,61,175,4,34,407,30,298,561,368,195,232,423,138,88,94,158,90,275,342,49,51,6,14,534,393,173,199,352,248,447,331,87,46,32,102,585,535,490,109,224,469,3,297,278,394,300,365,351,319,485,334,369,566,575,185,455,55,415,157,143,328,564,368,188,408,397,300,356,324,392,184,299,169,519,252,12,433,38,11,349,470,183]\nprivate theorem symbolPhaseLookup (u : Cyc) : arrayFunction 587 symbolPhaseData u = symbolPhase u := by\n  decide +revert\n\nprivate def correlationInverseData : Array ℕ := #[531,456,220,491,342,66,41,56,79,274,70,566,288,284,292,350,437,346,319,0,347,417,125,332,484,446,20,240,167,387,290,514,25,490,318,453,543,583,68,96,191,140,65,199,146,170,439,304,54,139,498,406,441,251,14,367,518,194,39,176,11,118,503,398,238,234,304,235,111,40,270,352,366,418,369,546,246,385,249,344,255,530,233,580,20,3,462,281,561,43,434,543,490,466,190,200,305,135,84,469,131,87,328,495,456,506,312,130,354,220,72,177,166,419,289,432,532,557,131,483,27,92,533,7,51,336,364,309,188,491,542,528,236,319,243,343,17,502,368,230,252,35,450,112,193,219,181,249,232,128,91,171,152,77,446,102,424,572,262,534,84,367,175,574,0,338,379,397,263,316,315,209,378,112,145,43,338,567,29,196,498,320,331,210,391,155,316,578,85,23,124,178,381,385,135,525,176,308,71,308,33,556,244,119,13,71,77,508,85,253,118,490,261,5,247,156,506,586,313,567,141,45,200,445,195,480,479,46,516,134,202,312,292,414,250,204,467,366,293,260,7,438,524,407,568,487,577,505,512,339,262,233,9,215,163,75,159,104,236,402,546,320,569,326,237,361,132,504,13,255,67,272,156,219,329,558,92,147,517,28,444,382,59,84,335,488,211,494,414,542,91,259,27]\nprivate theorem correlationInverseLookup (u : Cyc) : arrayFunction 587 correlationInverseData u = correlationInverse u := by\n  decide +revert\n\n/-- Tail-recursive natural representative of one complete correlation. -/\ndef natCorrelation (d : Cyc) : ℕ :=\n  evaluate 587 293 symbolPhaseData correlationInverseData d.val\n\n/-- Casting the natural evaluator recovers the original cyclic\ncorrelation. -/\ntheorem natCorrelation_cast (d : Cyc) :\n    (natCorrelation d : ZMod 587) =\n      ∑ u : Cyc, symbolPhase u * correlationInverse (u + d) := by\n  simpa only [natCorrelation, symbolPhaseLookup, correlationInverseLookup] using\n    cast_evaluate_eq_cyclicCorrelation\n      587 293 symbolPhaseData correlationInverseData d\n\n/-- Lift a checked natural correlation value to the abstract field-valued\ncorrelation used by the reduced-difference-matrix theorem. -/\ntheorem phaseCorrelation_of_nat {d : Cyc}\n    (h : natCorrelation d = if d = 0 then 1 else 0) :\n    (∑ u : Cyc, symbolPhase u * correlationInverse (u + d)) =\n      if d = 0 then 1 else 0 := by\n  rw [← natCorrelation_cast]\n  by_cases hd : d = 0\n  · rw [if_pos hd] at h ⊢\n    simpa only [Nat.cast_one] using\n      congrArg (fun n : ℕ ↦ (n : ZMod 587)) h\n  · rw [if_neg hd] at h ⊢\n    simpa only [Nat.cast_zero] using\n      congrArg (fun n : ℕ ↦ (n : ZMod 587)) h\n\n/-- Tail-recursively check a consecutive block of cyclic shifts. -/\ndef verifyNatCorrelationRange (offset size : ℕ) : Bool :=\n  verifyRange\n    (fun shift ↦ natCorrelation ((shift : ℕ) : Cyc))\n    (fun shift ↦ if (((shift : ℕ) : Cyc) = 0) then 1 else 0)\n    offset size\n\n/-- Extract one natural correlation equality from a successful range\nverification. -/\ntheorem natCorrelation_of_verifyRange {offset size : ℕ}\n    (h : verifyNatCorrelationRange offset size = true) (i : Fin size) :\n    let d : Cyc := ((offset + i.val : ℕ) : Cyc)\n    natCorrelation d = if d = 0 then 1 else 0 := by\n  exact verifyRange_get\n    (fun shift ↦ natCorrelation ((shift : ℕ) : Cyc))\n    (fun shift ↦ if (((shift : ℕ) : Cyc) = 0) then 1 else 0)\n    offset size h i\n\nprivate theorem range0 : verifyNatCorrelationRange 0 8 = true := by decide +kernel\nprivate theorem range8 : verifyNatCorrelationRange 8 8 = true := by decide +kernel\nprivate theorem range16 : verifyNatCorrelationRange 16 8 = true := by decide +kernel\nprivate theorem range24 : verifyNatCorrelationRange 24 8 = true := by decide +kernel\nprivate theorem range32 : verifyNatCorrelationRange 32 8 = true := by decide +kernel\nprivate theorem range40 : verifyNatCorrelationRange 40 8 = true := by decide +kernel\nprivate theorem range48 : verifyNatCorrelationRange 48 8 = true := by decide +kernel\nprivate theorem range56 : verifyNatCorrelationRange 56 8 = true := by decide +kernel\nprivate theorem range64 : verifyNatCorrelationRange 64 8 = true := by decide +kernel\nprivate theorem range72 : verifyNatCorrelationRange 72 8 = true := by decide +kernel\nprivate theorem range80 : verifyNatCorrelationRange 80 8 = true := by decide +kernel\nprivate theorem range88 : verifyNatCorrelationRange 88 8 = true := by decide +kernel\nprivate theorem range96 : verifyNatCorrelationRange 96 8 = true := by decide +kernel\nprivate theorem range104 : verifyNatCorrelationRange 104 8 = true := by decide +kernel\nprivate theorem range112 : verifyNatCorrelationRange 112 8 = true := by decide +kernel\nprivate theorem range120 : verifyNatCorrelationRange 120 8 = true := by decide +kernel\nprivate theorem range128 : verifyNatCorrelationRange 128 8 = true := by decide +kernel\nprivate theorem range136 : verifyNatCorrelationRange 136 8 = true := by decide +kernel\nprivate theorem range144 : verifyNatCorrelationRange 144 8 = true := by decide +kernel\nprivate theorem range152 : verifyNatCorrelationRange 152 8 = true := by decide +kernel\nprivate theorem range160 : verifyNatCorrelationRange 160 8 = true := by decide +kernel\nprivate theorem range168 : verifyNatCorrelationRange 168 8 = true := by decide +kernel\nprivate theorem range176 : verifyNatCorrelationRange 176 8 = true := by decide +kernel\nprivate theorem range184 : verifyNatCorrelationRange 184 8 = true := by decide +kernel\nprivate theorem range192 : verifyNatCorrelationRange 192 8 = true := by decide +kernel\nprivate theorem range200 : verifyNatCorrelationRange 200 8 = true := by decide +kernel\nprivate theorem range208 : verifyNatCorrelationRange 208 8 = true := by decide +kernel\nprivate theorem range216 : verifyNatCorrelationRange 216 8 = true := by decide +kernel\nprivate theorem range224 : verifyNatCorrelationRange 224 8 = true := by decide +kernel\nprivate theorem range232 : verifyNatCorrelationRange 232 8 = true := by decide +kernel\nprivate theorem range240 : verifyNatCorrelationRange 240 8 = true := by decide +kernel\nprivate theorem range248 : verifyNatCorrelationRange 248 8 = true := by decide +kernel\nprivate theorem range256 : verifyNatCorrelationRange 256 8 = true := by decide +kernel\nprivate theorem range264 : verifyNatCorrelationRange 264 8 = true := by decide +kernel\nprivate theorem range272 : verifyNatCorrelationRange 272 8 = true := by decide +kernel\nprivate theorem range280 : verifyNatCorrelationRange 280 8 = true := by decide +kernel\nprivate theorem range288 : verifyNatCorrelationRange 288 5 = true := by decide +kernel\n\n"
+      },
+      {
+        "lines": [
+          22,
+          25
+        ]
+      },
+      {
+        "text": "  apply phaseCorrelation_of_nat\n  have bound : d.val < 293 := ZMod.val_lt d\n  by_cases bound144 : d.val < 144\n  ·\n    by_cases bound72 : d.val < 72\n    ·\n      by_cases bound32 : d.val < 32\n      ·\n        by_cases bound16 : d.val < 16\n        ·\n          by_cases bound8 : d.val < 8\n          ·\n            let i : Fin 8 := ⟨d.val - 0, by omega⟩\n            have he : 0 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range0 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            let i : Fin 8 := ⟨d.val - 8, by omega⟩\n            have he : 8 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range8 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n        ·\n          by_cases bound24 : d.val < 24\n          ·\n            let i : Fin 8 := ⟨d.val - 16, by omega⟩\n            have he : 16 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range16 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            let i : Fin 8 := ⟨d.val - 24, by omega⟩\n            have he : 24 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range24 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n      ·\n        by_cases bound48 : d.val < 48\n        ·\n          by_cases bound40 : d.val < 40\n          ·\n            let i : Fin 8 := ⟨d.val - 32, by omega⟩\n            have he : 32 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range32 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            let i : Fin 8 := ⟨d.val - 40, by omega⟩\n            have he : 40 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range40 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n        ·\n          by_cases bound56 : d.val < 56\n          ·\n            let i : Fin 8 := ⟨d.val - 48, by omega⟩\n            have he : 48 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range48 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            by_cases bound64 : d.val < 64\n            ·\n              let i : Fin 8 := ⟨d.val - 56, by omega⟩\n              have he : 56 + i.val = d.val := by dsimp [i]; omega\n              have h := natCorrelation_of_verifyRange range56 i\n              dsimp only at h\n              simpa only [he, ZMod.natCast_zmod_val] using h\n            ·\n              let i : Fin 8 := ⟨d.val - 64, by omega⟩\n              have he : 64 + i.val = d.val := by dsimp [i]; omega\n              have h := natCorrelation_of_verifyRange range64 i\n              dsimp only at h\n              simpa only [he, ZMod.natCast_zmod_val] using h\n    ·\n      by_cases bound104 : d.val < 104\n      ·\n        by_cases bound88 : d.val < 88\n        ·\n          by_cases bound80 : d.val < 80\n          ·\n            let i : Fin 8 := ⟨d.val - 72, by omega⟩\n            have he : 72 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range72 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            let i : Fin 8 := ⟨d.val - 80, by omega⟩\n            have he : 80 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range80 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n        ·\n          by_cases bound96 : d.val < 96\n          ·\n            let i : Fin 8 := ⟨d.val - 88, by omega⟩\n            have he : 88 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range88 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            let i : Fin 8 := ⟨d.val - 96, by omega⟩\n            have he : 96 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range96 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n      ·\n        by_cases bound120 : d.val < 120\n        ·\n          by_cases bound112 : d.val < 112\n          ·\n            let i : Fin 8 := ⟨d.val - 104, by omega⟩\n            have he : 104 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range104 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            let i : Fin 8 := ⟨d.val - 112, by omega⟩\n            have he : 112 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range112 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n        ·\n          by_cases bound128 : d.val < 128\n          ·\n            let i : Fin 8 := ⟨d.val - 120, by omega⟩\n            have he : 120 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range120 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            by_cases bound136 : d.val < 136\n            ·\n              let i : Fin 8 := ⟨d.val - 128, by omega⟩\n              have he : 128 + i.val = d.val := by dsimp [i]; omega\n              have h := natCorrelation_of_verifyRange range128 i\n              dsimp only at h\n              simpa only [he, ZMod.natCast_zmod_val] using h\n            ·\n              let i : Fin 8 := ⟨d.val - 136, by omega⟩\n              have he : 136 + i.val = d.val := by dsimp [i]; omega\n              have h := natCorrelation_of_verifyRange range136 i\n              dsimp only at h\n              simpa only [he, ZMod.natCast_zmod_val] using h\n  ·\n    by_cases bound216 : d.val < 216\n    ·\n      by_cases bound176 : d.val < 176\n      ·\n        by_cases bound160 : d.val < 160\n        ·\n          by_cases bound152 : d.val < 152\n          ·\n            let i : Fin 8 := ⟨d.val - 144, by omega⟩\n            have he : 144 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range144 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            let i : Fin 8 := ⟨d.val - 152, by omega⟩\n            have he : 152 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range152 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n        ·\n          by_cases bound168 : d.val < 168\n          ·\n            let i : Fin 8 := ⟨d.val - 160, by omega⟩\n            have he : 160 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range160 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            let i : Fin 8 := ⟨d.val - 168, by omega⟩\n            have he : 168 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range168 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n      ·\n        by_cases bound192 : d.val < 192\n        ·\n          by_cases bound184 : d.val < 184\n          ·\n            let i : Fin 8 := ⟨d.val - 176, by omega⟩\n            have he : 176 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range176 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            let i : Fin 8 := ⟨d.val - 184, by omega⟩\n            have he : 184 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range184 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n        ·\n          by_cases bound200 : d.val < 200\n          ·\n            let i : Fin 8 := ⟨d.val - 192, by omega⟩\n            have he : 192 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range192 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            by_cases bound208 : d.val < 208\n            ·\n              let i : Fin 8 := ⟨d.val - 200, by omega⟩\n              have he : 200 + i.val = d.val := by dsimp [i]; omega\n              have h := natCorrelation_of_verifyRange range200 i\n              dsimp only at h\n              simpa only [he, ZMod.natCast_zmod_val] using h\n            ·\n              let i : Fin 8 := ⟨d.val - 208, by omega⟩\n              have he : 208 + i.val = d.val := by dsimp [i]; omega\n              have h := natCorrelation_of_verifyRange range208 i\n              dsimp only at h\n              simpa only [he, ZMod.natCast_zmod_val] using h\n    ·\n      by_cases bound256 : d.val < 256\n      ·\n        by_cases bound232 : d.val < 232\n        ·\n          by_cases bound224 : d.val < 224\n          ·\n            let i : Fin 8 := ⟨d.val - 216, by omega⟩\n            have he : 216 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range216 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            let i : Fin 8 := ⟨d.val - 224, by omega⟩\n            have he : 224 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range224 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n        ·\n          by_cases bound240 : d.val < 240\n          ·\n            let i : Fin 8 := ⟨d.val - 232, by omega⟩\n            have he : 232 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range232 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            by_cases bound248 : d.val < 248\n            ·\n              let i : Fin 8 := ⟨d.val - 240, by omega⟩\n              have he : 240 + i.val = d.val := by dsimp [i]; omega\n              have h := natCorrelation_of_verifyRange range240 i\n              dsimp only at h\n              simpa only [he, ZMod.natCast_zmod_val] using h\n            ·\n              let i : Fin 8 := ⟨d.val - 248, by omega⟩\n              have he : 248 + i.val = d.val := by dsimp [i]; omega\n              have h := natCorrelation_of_verifyRange range248 i\n              dsimp only at h\n              simpa only [he, ZMod.natCast_zmod_val] using h\n      ·\n        by_cases bound272 : d.val < 272\n        ·\n          by_cases bound264 : d.val < 264\n          ·\n            let i : Fin 8 := ⟨d.val - 256, by omega⟩\n            have he : 256 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range256 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            let i : Fin 8 := ⟨d.val - 264, by omega⟩\n            have he : 264 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range264 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n        ·\n          by_cases bound280 : d.val < 280\n          ·\n            let i : Fin 8 := ⟨d.val - 272, by omega⟩\n            have he : 272 + i.val = d.val := by dsimp [i]; omega\n            have h := natCorrelation_of_verifyRange range272 i\n            dsimp only at h\n            simpa only [he, ZMod.natCast_zmod_val] using h\n          ·\n            by_cases bound288 : d.val < 288\n            ·\n              let i : Fin 8 := ⟨d.val - 280, by omega⟩\n              have he : 280 + i.val = d.val := by dsimp [i]; omega\n              have h := natCorrelation_of_verifyRange range280 i\n              dsimp only at h\n              simpa only [he, ZMod.natCast_zmod_val] using h\n            ·\n              let i : Fin 5 := ⟨d.val - 288, by omega⟩\n              have he : 288 + i.val = d.val := by dsimp [i]; omega\n              have h := natCorrelation_of_verifyRange range288 i\n              dsimp only at h\n              simpa only [he, ZMod.natCast_zmod_val] using h\n"
+      },
+      {
+        "lines": [
+          29,
+          30
+        ]
+      }
+    ],
+    "path": "Fermat/FiveHundredEightySeven/CircularUnitCorrelation.lean",
+    "result_sha256": "5db67441e6a2593a0bf984819c33721b25d6640528040045815fdd2ea9e076b0",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "9a29fe64fcaa0a0b297cc5122da62a3fa34a2fda9ec17faff5eb8f2aec2ccc0d",
+    "operations": [
+      {
+        "lines": [
+          0,
+          117
+        ]
+      },
+      {
+        "text": "/-- Casting the canonical representative recovers its defining residue\nclass. -/\ntheorem classExponent_cast (r : Cyc) :\n    (classExponent r : ZMod 587) =\n      (293 : ZMod 587) * (2 : ZMod 587) ^ r.val := by\n  exact ZMod.natCast_zmod_val _\n\n/-- Squaring a power of `2` turns it into the corresponding power of `4`. -/\ntheorem generator_pow_sq (n : ℕ) :\n    (((2 : ZMod 587) ^ n) ^ 2) = (4 : ZMod 587) ^ n := by\n  calc\n    (((2 : ZMod 587) ^ n) ^ 2) =\n        (2 : ZMod 587) ^ (n * 2) := (pow_mul _ n 2).symm\n    _ = (2 : ZMod 587) ^ (2 * n) := by rw [Nat.mul_comm]\n    _ = ((2 : ZMod 587) ^ 2) ^ n := pow_mul _ 2 n\n    _ = (4 : ZMod 587) ^ n := by norm_num\n\n/-- `4` has period dividing the real cycle length modulo `587`. -/\ntheorem generatorSquare_pow_cycleLength : (4 : ZMod 587) ^ 293 = 1 := by\n  decide\n\n/-- Addition of real cyclic coordinates multiplies the corresponding\nclass exponents after squaring. Squaring removes the harmless sign from\nreduction modulo the real cycle length `293`. -/\ntheorem classExponent_add_sq (r s : Cyc) :\n    ((classExponent (r + s) : ZMod 587) ^ 2) =\n      ((classExponent r : ZMod 587) ^ 2) *\n        (((2 : ZMod 587) ^ s.val) ^ 2) := by\n  have hmod : (r + s).val ≡ r.val + s.val [MOD 293] := by\n    rw [← ZMod.natCast_eq_natCast_iff]\n    simp\n  have hnine :\n      (4 : ZMod 587) ^ (r + s).val =\n        (4 : ZMod 587) ^ (r.val + s.val) :=\n    pow_eq_pow_of_modEq hmod generatorSquare_pow_cycleLength\n  rw [classExponent_cast, classExponent_cast, mul_pow, mul_pow,\n    generator_pow_sq, generator_pow_sq, generator_pow_sq, hnine, pow_add]\n  ring\n\n/-- Equality of squared exponents identifies real root classes up to\ninversion. -/\ntheorem classRoot_eq_pow_or_inv_of_sq\n    (r : Cyc) (target : ℕ)\n    (hsquare :\n      ((classExponent r : ZMod 587) ^ 2) =\n        ((target : ℕ) : ZMod 587) ^ 2) :\n    classRoot r = (8165 : ZMod 8219) ^ target ∨\n      classRoot r = ((8165 : ZMod 8219) ^ target)⁻¹ := by\n  rcases sq_eq_sq_iff_eq_or_eq_neg.mp hsquare with hsame | hneg\n  · have hmod : classExponent r ≡ target [MOD 587] := by\n      rw [← ZMod.natCast_eq_natCast_iff]\n      exact hsame\n    have hp :\n        (8165 : ZMod 8219) ^ classExponent r =\n          (8165 : ZMod 8219) ^ target :=\n      pow_eq_pow_of_modEq hmod root_isPrimitive.pow_eq_one\n    exact Or.inl (by simpa only [classRoot] using hp)\n  · have hcast :\n        ((classExponent r + target : ℕ) : ZMod 587) = 0 := by\n      push_cast\n      rw [hneg]\n      simp\n    have hmod : classExponent r + target ≡ 0 [MOD 587] := by\n      rw [← ZMod.natCast_eq_natCast_iff]\n      exact hcast\n    have hp :\n        (8165 : ZMod 8219) ^ classExponent r *\n            (8165 : ZMod 8219) ^ target = 1 := by\n      rw [← pow_add]\n      simpa using pow_eq_pow_of_modEq hmod root_isPrimitive.pow_eq_one\n    have htarget0 : (8165 : ZMod 8219) ^ target ≠ 0 :=\n      pow_ne_zero _ (root_isPrimitive.ne_zero (by norm_num))\n    exact Or.inr (by\n      simpa only [classRoot] using\n        (mul_eq_one_iff_eq_inv₀ htarget0).mp hp)\n\n/-- The row permutation records the real class of each embedding exponent,\nexpressed without choosing its sign. -/\ntheorem row_exponent_square_certificate (j : Fin 292) :\n    ((classExponent (coord (rowPermutation j)) : ZMod 587) ^ 2) =\n      (((j.val + 1 : ℕ) : ZMod 587) ^ 2) := by\n  decide +revert\n\n/-- The column permutation records the real class of each circular-unit\nexponent, expressed without choosing its sign. -/\ntheorem column_exponent_square_certificate (i : Fin 292) :\n    (((2 : ZMod 587) ^ (coord (columnPermutation i)).val) ^ 2) =\n      (((i.val + 2 : ℕ) : ZMod 587) ^ 2) := by\n  decide +revert\n\n"
+      },
+      {
+        "lines": [
+          117,
+          123
+        ]
+      },
+      {
+        "text": "  simpa only [embeddingRoot] using\n    classRoot_eq_pow_or_inv_of_sq\n      (coord (rowPermutation j)) (j.val + 1)\n      (row_exponent_square_certificate j)\n\n/-- Multiplying an embedding coordinate by a unit coordinate gives the sum\nof their cyclic exponents, up to the harmless real-class sign. -/\n"
+      },
+      {
+        "lines": [
+          137,
+          141
+        ]
+      },
+      {
+        "text": "        (embeddingRoot (p := 587) (8165 : ZMod 8219) j ^\n          (i.val + 2))⁻¹ := by\n  let r : Cyc := coord (rowPermutation j)\n  let s : Cyc := coord (columnPermutation i)\n  let target : ℕ := (j.val + 1) * (i.val + 2)\n  have hsquare :\n      ((classExponent (r + s) : ZMod 587) ^ 2) =\n        ((target : ℕ) : ZMod 587) ^ 2 := by\n    dsimp only [target]\n    rw [classExponent_add_sq, row_exponent_square_certificate,\n      column_exponent_square_certificate]\n    push_cast\n    ring\n  simpa only [r, s, target, embeddingRoot, pow_mul] using\n    classRoot_eq_pow_or_inv_of_sq (r + s) target hsquare\n\n"
+      },
+      {
+        "lines": [
+          153,
+          217
+        ]
+      }
+    ],
+    "path": "Fermat/FiveHundredEightySeven/CircularUnitEntryCertificate.lean",
+    "result_sha256": "5f099da592c8df1e4abd046eaf2e379c9d99c5626a4b632fdc40f8ffe8b74b06",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "e1244a26ea233bd39b8bf85c686ab77ebf24f442bb2acc44233033cca8ee8d88",
+    "operations": [
+      {
+        "lines": [
+          0,
+          111
+        ]
+      },
+      {
+        "text": "/-- Casting the canonical representative recovers its defining residue\nclass. -/\ntheorem classExponent_cast (r : Cyc) :\n    (classExponent r : ZMod 491) =\n      (245 : ZMod 491) * (2 : ZMod 491) ^ r.val := by\n  exact ZMod.natCast_zmod_val _\n\n/-- Squaring a power of `2` turns it into the corresponding power of `4`. -/\ntheorem generator_pow_sq (n : ℕ) :\n    (((2 : ZMod 491) ^ n) ^ 2) = (4 : ZMod 491) ^ n := by\n  calc\n    (((2 : ZMod 491) ^ n) ^ 2) =\n        (2 : ZMod 491) ^ (n * 2) := (pow_mul _ n 2).symm\n    _ = (2 : ZMod 491) ^ (2 * n) := by rw [Nat.mul_comm]\n    _ = ((2 : ZMod 491) ^ 2) ^ n := pow_mul _ 2 n\n    _ = (4 : ZMod 491) ^ n := by norm_num\n\n/-- `4` has period dividing the real cycle length modulo `491`. -/\ntheorem generatorSquare_pow_cycleLength : (4 : ZMod 491) ^ 245 = 1 := by\n  decide\n\n/-- Addition of real cyclic coordinates multiplies the corresponding\nclass exponents after squaring. Squaring removes the harmless sign from\nreduction modulo the real cycle length `245`. -/\ntheorem classExponent_add_sq (r s : Cyc) :\n    ((classExponent (r + s) : ZMod 491) ^ 2) =\n      ((classExponent r : ZMod 491) ^ 2) *\n        (((2 : ZMod 491) ^ s.val) ^ 2) := by\n  have hmod : (r + s).val ≡ r.val + s.val [MOD 245] := by\n    rw [← ZMod.natCast_eq_natCast_iff]\n    simp\n  have hnine :\n      (4 : ZMod 491) ^ (r + s).val =\n        (4 : ZMod 491) ^ (r.val + s.val) :=\n    pow_eq_pow_of_modEq hmod generatorSquare_pow_cycleLength\n  rw [classExponent_cast, classExponent_cast, mul_pow, mul_pow,\n    generator_pow_sq, generator_pow_sq, generator_pow_sq, hnine, pow_add]\n  ring\n\n/-- Equality of squared exponents identifies real root classes up to\ninversion. -/\ntheorem classRoot_eq_pow_or_inv_of_sq\n    (r : Cyc) (target : ℕ)\n    (hsquare :\n      ((classExponent r : ZMod 491) ^ 2) =\n        ((target : ℕ) : ZMod 491) ^ 2) :\n    classRoot r = (2 : ZMod 983) ^ target ∨\n      classRoot r = ((2 : ZMod 983) ^ target)⁻¹ := by\n  rcases sq_eq_sq_iff_eq_or_eq_neg.mp hsquare with hsame | hneg\n  · have hmod : classExponent r ≡ target [MOD 491] := by\n      rw [← ZMod.natCast_eq_natCast_iff]\n      exact hsame\n    have hp :\n        (2 : ZMod 983) ^ classExponent r =\n          (2 : ZMod 983) ^ target :=\n      pow_eq_pow_of_modEq hmod root_isPrimitive.pow_eq_one\n    exact Or.inl (by simpa only [classRoot] using hp)\n  · have hcast :\n        ((classExponent r + target : ℕ) : ZMod 491) = 0 := by\n      push_cast\n      rw [hneg]\n      simp\n    have hmod : classExponent r + target ≡ 0 [MOD 491] := by\n      rw [← ZMod.natCast_eq_natCast_iff]\n      exact hcast\n    have hp :\n        (2 : ZMod 983) ^ classExponent r *\n            (2 : ZMod 983) ^ target = 1 := by\n      rw [← pow_add]\n      simpa using pow_eq_pow_of_modEq hmod root_isPrimitive.pow_eq_one\n    have htarget0 : (2 : ZMod 983) ^ target ≠ 0 :=\n      pow_ne_zero _ (root_isPrimitive.ne_zero (by norm_num))\n    exact Or.inr (by\n      simpa only [classRoot] using\n        (mul_eq_one_iff_eq_inv₀ htarget0).mp hp)\n\n/-- The row permutation records the real class of each embedding exponent,\nexpressed without choosing its sign. -/\ntheorem row_exponent_square_certificate (j : Fin 244) :\n    ((classExponent (coord (rowPermutation j)) : ZMod 491) ^ 2) =\n      (((j.val + 1 : ℕ) : ZMod 491) ^ 2) := by\n  decide +revert\n\n/-- The column permutation records the real class of each circular-unit\nexponent, expressed without choosing its sign. -/\ntheorem column_exponent_square_certificate (i : Fin 244) :\n    (((2 : ZMod 491) ^ (coord (columnPermutation i)).val) ^ 2) =\n      (((i.val + 2 : ℕ) : ZMod 491) ^ 2) := by\n  decide +revert\n\n/-- Every original row has the recorded real cyclic coordinate. -/\n"
+      },
+      {
+        "lines": [
+          112,
+          117
+        ]
+      },
+      {
+        "text": "  simpa only [embeddingRoot] using\n    classRoot_eq_pow_or_inv_of_sq\n      (coord (rowPermutation j)) (j.val + 1)\n      (row_exponent_square_certificate j)\n\n/-- Multiplying an embedding coordinate by a unit coordinate gives the sum\nof their cyclic exponents, up to the harmless real-class sign. -/\n"
+      },
+      {
+        "lines": [
+          131,
+          135
+        ]
+      },
+      {
+        "text": "        (embeddingRoot (p := 491) (2 : ZMod 983) j ^\n          (i.val + 2))⁻¹ := by\n  let r : Cyc := coord (rowPermutation j)\n  let s : Cyc := coord (columnPermutation i)\n  let target : ℕ := (j.val + 1) * (i.val + 2)\n  have hsquare :\n      ((classExponent (r + s) : ZMod 491) ^ 2) =\n        ((target : ℕ) : ZMod 491) ^ 2 := by\n    dsimp only [target]\n    rw [classExponent_add_sq, row_exponent_square_certificate,\n      column_exponent_square_certificate]\n    push_cast\n    ring\n  simpa only [r, s, target, embeddingRoot, pow_mul] using\n    classRoot_eq_pow_or_inv_of_sq (r + s) target hsquare\n\n"
+      },
+      {
+        "lines": [
+          147,
+          211
+        ]
+      }
+    ],
+    "path": "Fermat/FourHundredNinetyOne/CircularUnitEntryCertificate.lean",
+    "result_sha256": "e788b4ba9f513491acb4d833544b4cd36b0717cff915bbc0ef3f42312c96e5ca",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "dfc9275e22c5db378143e5fa202dfbccd8a1b9788b11f80eb62664ad1805be31",
+    "operations": [
+      {
+        "lines": [
+          0,
+          92
+        ]
+      },
+      {
+        "text": "  have hcoe : algebraMap (𝓞 K) K hzeta.toInteger = zeta := rfl\n"
+      },
+      {
+        "lines": [
+          92,
+          95
+        ]
+      },
+      {
+        "text": "    simpa [rootUnit, hcoe, hzeta.coe_toInteger] using hzeta.pow_eq_one\n"
+      },
+      {
+        "lines": [
+          96,
+          105
+        ]
+      },
+      {
+        "text": "  simpa [rootUnit, hcoe, hzeta.coe_toInteger, NumberField.IsCMField.unitsComplexConj,\n"
+      },
+      {
+        "lines": [
+          106,
+          250
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/CircularUnitFamily.lean",
+    "result_sha256": "b9ca4a070dbf7284e28a1e09f075a917f9393033cc36c4afca24997daab6371a",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "f5414754537fb7ff73da88972a472fee9426fef34969ddd975f5c246c7e47af9",
+    "operations": [
+      {
+        "text": "import KummerCriterion.PrimitiveRootUnits\n"
+      },
+      {
+        "lines": [
+          0,
+          34
+        ]
+      },
+      {
+        "text": "\nnoncomputable def Fermat.legacyCyclotomicUnit {p : ℕ} [NeZero p] {K : Type*} [Field K] {ζ : K}\n    (hζ : IsPrimitiveRoot ζ p) : (𝓞 K)ˣ where\n  val := (⟨ζ, hζ.isIntegral (NeZero.pos p)⟩ : 𝓞 K)\n  inv := (⟨ζ⁻¹, hζ.inv.isIntegral (NeZero.pos p)⟩ : 𝓞 K)\n  val_inv := Subtype.ext <| mul_inv_cancel₀ <| hζ.ne_zero (NeZero.ne p)\n  inv_val := Subtype.ext <| inv_mul_cancel₀ <| hζ.ne_zero (NeZero.ne p)\n"
+      },
+      {
+        "lines": [
+          34,
+          222
+        ]
+      },
+      {
+        "text": "  have hcoe : algebraMap (𝓞 K) K hzeta.toInteger = zeta := rfl\n"
+      },
+      {
+        "lines": [
+          222,
+          225
+        ]
+      },
+      {
+        "text": "    simpa [rootUnit, hcoe, hzeta.coe_toInteger] using hzeta.pow_eq_one\n"
+      },
+      {
+        "lines": [
+          226,
+          233
+        ]
+      },
+      {
+        "text": "  simpa [rootUnit, hcoe, hzeta.coe_toInteger, NumberField.IsCMField.unitsComplexConj,\n"
+      },
+      {
+        "lines": [
+          234,
+          371
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/CircularUnitIndex.lean",
+    "result_sha256": "4dcddcef3e2772a6e118c3f47dca27acc0a92b9fd7de3d4ce52a0ba56f7deb7e",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "06c93d99d7808be41b5868a353d61cc62eed95acc85e81a473b046c29b699929",
+    "operations": [
+      {
+        "lines": [
+          0,
+          66
+        ]
+      },
+      {
+        "text": "  ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) +\n    ((((Fermat.legacyCyclotomicUnit hzeta))⁻¹ : (NumberField.RingOfIntegers K)ˣ) :\n"
+      },
+      {
+        "lines": [
+          68,
+          176
+        ]
+      },
+      {
+        "text": "  ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) -\n    ((((Fermat.legacyCyclotomicUnit hzeta))⁻¹ : (NumberField.RingOfIntegers K)ˣ) :\n"
+      },
+      {
+        "lines": [
+          178,
+          189
+        ]
+      },
+      {
+        "text": "    ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) from rfl]\n"
+      },
+      {
+        "lines": [
+          190,
+          238
+        ]
+      },
+      {
+        "text": "    refine ⟨(Fermat.legacyCyclotomicUnit hzeta), ?_⟩\n"
+      },
+      {
+        "lines": [
+          239,
+          241
+        ]
+      },
+      {
+        "text": "      ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) from rfl]\n"
+      },
+      {
+        "lines": [
+          242,
+          308
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/CyclotomicDiscriminant37.lean",
+    "result_sha256": "d96c184b2123bafa90ce7f3cb6d978651faf585d451e045a0ab0f3146578990c",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "3ae21493b819f7509b97b79b191464684350bc46ed9cbe2b0c516617edd2d985",
+    "operations": [
+      {
+        "lines": [
+          0,
+          23
+        ]
+      },
+      {
+        "text": "open scoped NumberField\n"
+      },
+      {
+        "lines": [
+          23,
+          43
+        ]
+      },
+      {
+        "text": "  have hcoe : algebraMap (𝓞 K) K hzeta.toInteger = zeta := rfl\n"
+      },
+      {
+        "lines": [
+          43,
+          46
+        ]
+      },
+      {
+        "text": "    simpa [rootUnit, hcoe, hzeta.coe_toInteger] using hzeta.pow_eq_one\n"
+      },
+      {
+        "lines": [
+          47,
+          54
+        ]
+      },
+      {
+        "text": "  simpa [rootUnit, hcoe, hzeta.coe_toInteger, NumberField.IsCMField.unitsComplexConj,\n"
+      },
+      {
+        "lines": [
+          55,
+          84
+        ]
+      },
+      {
+        "text": "  ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) +\n    ((((Fermat.legacyCyclotomicUnit hzeta))⁻¹ : (NumberField.RingOfIntegers K)ˣ) :\n"
+      },
+      {
+        "lines": [
+          86,
+          199
+        ]
+      },
+      {
+        "text": "  ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) -\n    ((((Fermat.legacyCyclotomicUnit hzeta))⁻¹ : (NumberField.RingOfIntegers K)ˣ) :\n"
+      },
+      {
+        "lines": [
+          201,
+          214
+        ]
+      },
+      {
+        "text": "    ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) from rfl]\n"
+      },
+      {
+        "lines": [
+          215,
+          265
+        ]
+      },
+      {
+        "text": "    refine ⟨(Fermat.legacyCyclotomicUnit hzeta), ?_⟩\n"
+      },
+      {
+        "lines": [
+          266,
+          268
+        ]
+      },
+      {
+        "text": "      ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) from rfl]\n"
+      },
+      {
+        "lines": [
+          269,
+          382
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/CyclotomicDiscriminantPrime.lean",
+    "result_sha256": "ecfd36612dfa028f76b204852d779c6690aaca02da5ff2cc64f0e9749288eb51",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "c27f46cacbf5b6fcdeabe6f55a52b7bcb38a3d1c38f13043bf44970e88e5f0ec",
+    "operations": [
+      {
+        "lines": [
+          0,
+          9
+        ]
+      },
+      {
+        "text": "variable {S : Type*} [CommRing S] [Nontrivial S] [IsDedekindDomain S] [Infinite S]\n"
+      },
+      {
+        "lines": [
+          10,
+          117
+        ]
+      },
+      {
+        "text": "abbrev NormFiber (S : Type*) [CommRing S] [Nontrivial S] [IsDedekindDomain S] [Infinite S]\n"
+      },
+      {
+        "lines": [
+          118,
+          241
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/IdealCount.lean",
+    "result_sha256": "a58713e4bdd1f0ff64d3a2b198530a528fdefe1ceec0606193744a2b6659b2e8",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "84b3675fe6db2a9e0758287e978872e16f53928e2414072d83be9a49d4b5d31c",
+    "operations": [
+      {
+        "text": "import Mathlib.NumberTheory.RamificationInertia.Inertia\nimport Mathlib.RingTheory.RamificationInertia.Inertia\n"
+      },
+      {
+        "lines": [
+          0,
+          52
+        ]
+      },
+      {
+        "text": "  let f : Z →* G ⧸ N := (QuotientGroup.mk' N).domRestrict Z\n"
+      },
+      {
+        "lines": [
+          53,
+          58
+        ]
+      },
+      {
+        "text": "    rw [MonoidHom.ker_domRestrict, QuotientGroup.ker_mk']\n"
+      },
+      {
+        "lines": [
+          59,
+          288
+        ]
+      },
+      {
+        "text": "    Pplus.1 P.1\n"
+      },
+      {
+        "lines": [
+          289,
+          381
+        ]
+      },
+      {
+        "text": "    (Ideal.span ({(q : ℤ)} : Set ℤ)) (NumberField.RingOfIntegers K⁺) Gal(K⁺/ℚ)\n"
+      },
+      {
+        "lines": [
+          382,
+          393
+        ]
+      },
+      {
+        "text": "  let Q := Ideal.span ({(q : ℤ)} : Set ℤ)\n  have hQzero : Q ≠ ⊥ := by simpa [Q] using (Fact.out : Nat.Prime q).ne_zero\n  let : Q.IsMaximal := ((Ideal.span_singleton_prime (by exact_mod_cast (Fact.out : q.Prime).ne_zero)).2\n    (Nat.prime_iff_prime_int.mp (Fact.out : q.Prime))).isMaximal hQzero\n  let : P.IsMaximal := (inferInstance : P.IsPrime).isMaximal\n    (Ideal.ne_bot_of_mem_primesOver hQzero (show P ∈ Q.primesOver _ from ⟨inferInstance, inferInstance⟩))\n"
+      },
+      {
+        "lines": [
+          393,
+          394
+        ]
+      },
+      {
+        "text": "    Ideal.inertiaDeg'_eq_inertiaDeg Q P,\n"
+      },
+      {
+        "lines": [
+          394,
+          401
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/MaximalRealSplitting37.lean",
+    "result_sha256": "72b40255ed7c9df397279e0f61aaec3b020afa06e19eef92c83bb365acc39c15",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "d289b09ef56c182c77cbf9091197e4f953203e445ac788cfd928e64b0d229872",
+    "operations": [
+      {
+        "text": "import Mathlib.NumberTheory.RamificationInertia.Inertia\nimport Mathlib.RingTheory.RamificationInertia.Inertia\n"
+      },
+      {
+        "lines": [
+          0,
+          50
+        ]
+      },
+      {
+        "text": "  let f : Z →* G ⧸ N := (QuotientGroup.mk' N).domRestrict Z\n"
+      },
+      {
+        "lines": [
+          51,
+          56
+        ]
+      },
+      {
+        "text": "    rw [MonoidHom.ker_domRestrict, QuotientGroup.ker_mk']\n"
+      },
+      {
+        "lines": [
+          57,
+          308
+        ]
+      },
+      {
+        "text": "    Pplus.1 P.1\n"
+      },
+      {
+        "lines": [
+          309,
+          416
+        ]
+      },
+      {
+        "text": "      qIdeal (NumberField.RingOfIntegers K⁺) Gal(K⁺/ℚ)\n"
+      },
+      {
+        "lines": [
+          417,
+          432
+        ]
+      },
+      {
+        "text": "  let Q := Ideal.span ({(q : ℤ)} : Set ℤ)\n  have hQzero : Q ≠ ⊥ := by simpa [Q] using (Fact.out : Nat.Prime q).ne_zero\n  let : Q.IsMaximal := ((Ideal.span_singleton_prime (by exact_mod_cast (Fact.out : q.Prime).ne_zero)).2\n    (Nat.prime_iff_prime_int.mp (Fact.out : q.Prime))).isMaximal hQzero\n  let : P.IsMaximal := (inferInstance : P.IsPrime).isMaximal\n    (Ideal.ne_bot_of_mem_primesOver hQzero (show P ∈ Q.primesOver _ from ⟨inferInstance, inferInstance⟩))\n"
+      },
+      {
+        "lines": [
+          432,
+          433
+        ]
+      },
+      {
+        "text": "    Ideal.inertiaDeg'_eq_inertiaDeg Q P,\n"
+      },
+      {
+        "lines": [
+          433,
+          441
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/MaximalRealSplittingPrime.lean",
+    "result_sha256": "ccddfbeba88f140f2253c84bcde1aba87e9f27fe3dcfe6371e6925a1ba13f8aa",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "5d1374f941ba3324be1897ed11b1e03fd920c90dd9fab8ca11e205500425d309",
+    "operations": [
+      {
+        "lines": [
+          0,
+          21
+        ]
+      },
+      {
+        "text": "variable {S : Type*} [CommRing S] [Nontrivial S] [IsDedekindDomain S] [Infinite S]\n"
+      },
+      {
+        "lines": [
+          22,
+          236
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/PrimePowerIdealCount.lean",
+    "result_sha256": "1eadbb2f8365abf58ef2321ae98ce5228bdde9c4d6419bb5eff72f9d0f438fa1",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "aba23c6c4b2f48420225596f7e4d24e2b9075a857ee126bc81156e588bd1ff39",
+    "operations": [
+      {
+        "text": "import Mathlib.NumberTheory.RamificationInertia.Inertia\nimport Mathlib.RingTheory.RamificationInertia.Inertia\n"
+      },
+      {
+        "lines": [
+          0,
+          60
+        ]
+      },
+      {
+        "text": "    (NumberField.RingOfIntegers K) Gal(K/ℚ)\n"
+      },
+      {
+        "lines": [
+          61,
+          94
+        ]
+      },
+      {
+        "text": "  let : p37.IsMaximal := ((Ideal.span_singleton_prime (by norm_num : (37 : ℤ) ≠ 0)).2\n    (Nat.prime_iff_prime_int.mp (by decide : Nat.Prime 37))).isMaximal (by norm_num [p37])\n  let : P.IsMaximal := (inferInstance : P.IsPrime).isMaximal\n    (Ideal.ne_bot_of_mem_primesOver (by norm_num [p37]) hP)\n  have hdeg : P.inertiaDeg ℤ = 1 := by\n"
+      },
+      {
+        "lines": [
+          95,
+          98
+        ]
+      },
+      {
+        "text": "    Ideal.absNorm P = 37 ^ P.inertiaDeg ℤ := by\n      rw [← Ideal.inertiaDeg'_eq_inertiaDeg p37 P]\n      exact Ideal.absNorm_eq_pow_inertiaDeg' P (by decide : Nat.Prime 37)\n"
+      },
+      {
+        "lines": [
+          100,
+          277
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/RamifiedLocalFactor37.lean",
+    "result_sha256": "75e77762bc83c2f0a485d3bac9f22ee2d8a909f089437e1d848f0110b13ff21f",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "bcf8ef1d95ad6e6da98692dda64fcda26d4920863a397e22bfa9a82045fb0406",
+    "operations": [
+      {
+        "text": "import Mathlib.NumberTheory.RamificationInertia.Inertia\nimport Mathlib.RingTheory.RamificationInertia.Inertia\n"
+      },
+      {
+        "lines": [
+          0,
+          66
+        ]
+      },
+      {
+        "text": "      (NumberField.RingOfIntegers K) Gal(K/ℚ)\n"
+      },
+      {
+        "lines": [
+          68,
+          116
+        ]
+      },
+      {
+        "text": "  let : (pIdeal (p := p)).IsMaximal :=\n    ((Ideal.span_singleton_prime (by exact_mod_cast (Fact.out : p.Prime).ne_zero)).2\n      (Nat.prime_iff_prime_int.mp (Fact.out : p.Prime))).isMaximal\n      (by simpa [pIdeal] using (Fact.out : p.Prime).ne_zero)\n  let : P.IsMaximal := Ideal.IsPrime.isMaximal hP.1\n    (Ideal.ne_bot_of_mem_primesOver (by simpa [pIdeal] using (Fact.out : Nat.Prime p).ne_zero) hP)\n  have hdeg : P.inertiaDeg ℤ = 1 := by\n"
+      },
+      {
+        "lines": [
+          117,
+          122
+        ]
+      },
+      {
+        "text": "        p ^ P.inertiaDeg ℤ := by\n      rw [← Ideal.inertiaDeg'_eq_inertiaDeg (pIdeal (p := p)) P]\n      exact Ideal.absNorm_eq_pow_inertiaDeg' P (Fact.out : Nat.Prime p)\n"
+      },
+      {
+        "lines": [
+          126,
+          222
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/RamifiedLocalFactorPrime.lean",
+    "result_sha256": "5561d494015560e01566f6d40d903aa3e1d8fbf88e24a4f5779499e83dee31aa",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "40fe4bad643a41c000d9de8e4f07db788c7153413f9600434b4c5f6f15fb4242",
+    "operations": [
+      {
+        "lines": [
+          0,
+          72
+        ]
+      },
+      {
+        "text": "  let := Fintype.ofFinite (NumberField.Units.torsion F)\n  rw [NumberField.Units.torsionOrder, Nat.card_eq_fintype_card]\n"
+      },
+      {
+        "lines": [
+          72,
+          287
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/SinnottIndex.lean",
+    "result_sha256": "a9f84d7d021dea0345a5f03c0b7415e2a9d390433dcc3cfab9870d5b2eceba5d",
+    "upstream": "fermat",
+    "version": "4.34.0-rc2"
+  },
+  {
+    "base_sha256": "dfc9275e22c5db378143e5fa202dfbccd8a1b9788b11f80eb62664ad1805be31",
+    "operations": [
+      {
+        "lines": [
+          0,
+          92
+        ]
+      },
+      {
+        "text": "  have hcoe : algebraMap (𝓞 K) K hzeta.toInteger = zeta := rfl\n"
+      },
+      {
+        "lines": [
+          92,
+          95
+        ]
+      },
+      {
+        "text": "    simpa [rootUnit, hcoe, hzeta.coe_toInteger] using hzeta.pow_eq_one\n"
+      },
+      {
+        "lines": [
+          96,
+          105
+        ]
+      },
+      {
+        "text": "  simpa [rootUnit, hcoe, hzeta.coe_toInteger, NumberField.IsCMField.unitsComplexConj,\n"
+      },
+      {
+        "lines": [
+          106,
+          250
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/CircularUnitFamily.lean",
+    "result_sha256": "b9ca4a070dbf7284e28a1e09f075a917f9393033cc36c4afca24997daab6371a",
+    "upstream": "fermat",
+    "version": "4.33.1"
+  },
+  {
+    "base_sha256": "f5414754537fb7ff73da88972a472fee9426fef34969ddd975f5c246c7e47af9",
+    "operations": [
+      {
+        "text": "import KummerCriterion.PrimitiveRootUnits\n"
+      },
+      {
+        "lines": [
+          0,
+          34
+        ]
+      },
+      {
+        "text": "\nnoncomputable def Fermat.legacyCyclotomicUnit {p : ℕ} [NeZero p] {K : Type*} [Field K] {ζ : K}\n    (hζ : IsPrimitiveRoot ζ p) : (𝓞 K)ˣ where\n  val := (⟨ζ, hζ.isIntegral (NeZero.pos p)⟩ : 𝓞 K)\n  inv := (⟨ζ⁻¹, hζ.inv.isIntegral (NeZero.pos p)⟩ : 𝓞 K)\n  val_inv := Subtype.ext <| mul_inv_cancel₀ <| hζ.ne_zero (NeZero.ne p)\n  inv_val := Subtype.ext <| inv_mul_cancel₀ <| hζ.ne_zero (NeZero.ne p)\n"
+      },
+      {
+        "lines": [
+          34,
+          222
+        ]
+      },
+      {
+        "text": "  have hcoe : algebraMap (𝓞 K) K hzeta.toInteger = zeta := rfl\n"
+      },
+      {
+        "lines": [
+          222,
+          225
+        ]
+      },
+      {
+        "text": "    simpa [rootUnit, hcoe, hzeta.coe_toInteger] using hzeta.pow_eq_one\n"
+      },
+      {
+        "lines": [
+          226,
+          233
+        ]
+      },
+      {
+        "text": "  simpa [rootUnit, hcoe, hzeta.coe_toInteger, NumberField.IsCMField.unitsComplexConj,\n"
+      },
+      {
+        "lines": [
+          234,
+          371
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/CircularUnitIndex.lean",
+    "result_sha256": "4dcddcef3e2772a6e118c3f47dca27acc0a92b9fd7de3d4ce52a0ba56f7deb7e",
+    "upstream": "fermat",
+    "version": "4.33.1"
+  },
+  {
+    "base_sha256": "06c93d99d7808be41b5868a353d61cc62eed95acc85e81a473b046c29b699929",
+    "operations": [
+      {
+        "lines": [
+          0,
+          66
+        ]
+      },
+      {
+        "text": "  ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) +\n    ((((Fermat.legacyCyclotomicUnit hzeta))⁻¹ : (NumberField.RingOfIntegers K)ˣ) :\n"
+      },
+      {
+        "lines": [
+          68,
+          176
+        ]
+      },
+      {
+        "text": "  ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) -\n    ((((Fermat.legacyCyclotomicUnit hzeta))⁻¹ : (NumberField.RingOfIntegers K)ˣ) :\n"
+      },
+      {
+        "lines": [
+          178,
+          189
+        ]
+      },
+      {
+        "text": "    ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) from rfl]\n"
+      },
+      {
+        "lines": [
+          190,
+          238
+        ]
+      },
+      {
+        "text": "    refine ⟨(Fermat.legacyCyclotomicUnit hzeta), ?_⟩\n"
+      },
+      {
+        "lines": [
+          239,
+          241
+        ]
+      },
+      {
+        "text": "      ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) from rfl]\n"
+      },
+      {
+        "lines": [
+          242,
+          308
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/CyclotomicDiscriminant37.lean",
+    "result_sha256": "d96c184b2123bafa90ce7f3cb6d978651faf585d451e045a0ab0f3146578990c",
+    "upstream": "fermat",
+    "version": "4.33.1"
+  },
+  {
+    "base_sha256": "3ae21493b819f7509b97b79b191464684350bc46ed9cbe2b0c516617edd2d985",
+    "operations": [
+      {
+        "lines": [
+          0,
+          23
+        ]
+      },
+      {
+        "text": "open scoped NumberField\n"
+      },
+      {
+        "lines": [
+          23,
+          43
+        ]
+      },
+      {
+        "text": "  have hcoe : algebraMap (𝓞 K) K hzeta.toInteger = zeta := rfl\n"
+      },
+      {
+        "lines": [
+          43,
+          46
+        ]
+      },
+      {
+        "text": "    simpa [rootUnit, hcoe, hzeta.coe_toInteger] using hzeta.pow_eq_one\n"
+      },
+      {
+        "lines": [
+          47,
+          54
+        ]
+      },
+      {
+        "text": "  simpa [rootUnit, hcoe, hzeta.coe_toInteger, NumberField.IsCMField.unitsComplexConj,\n"
+      },
+      {
+        "lines": [
+          55,
+          84
+        ]
+      },
+      {
+        "text": "  ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) +\n    ((((Fermat.legacyCyclotomicUnit hzeta))⁻¹ : (NumberField.RingOfIntegers K)ˣ) :\n"
+      },
+      {
+        "lines": [
+          86,
+          199
+        ]
+      },
+      {
+        "text": "  ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) -\n    ((((Fermat.legacyCyclotomicUnit hzeta))⁻¹ : (NumberField.RingOfIntegers K)ˣ) :\n"
+      },
+      {
+        "lines": [
+          201,
+          214
+        ]
+      },
+      {
+        "text": "    ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) from rfl]\n"
+      },
+      {
+        "lines": [
+          215,
+          265
+        ]
+      },
+      {
+        "text": "    refine ⟨(Fermat.legacyCyclotomicUnit hzeta), ?_⟩\n"
+      },
+      {
+        "lines": [
+          266,
+          268
+        ]
+      },
+      {
+        "text": "      ((Fermat.legacyCyclotomicUnit hzeta) : NumberField.RingOfIntegers K) from rfl]\n"
+      },
+      {
+        "lines": [
+          269,
+          382
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/CyclotomicDiscriminantPrime.lean",
+    "result_sha256": "ecfd36612dfa028f76b204852d779c6690aaca02da5ff2cc64f0e9749288eb51",
+    "upstream": "fermat",
+    "version": "4.33.1"
+  },
+  {
+    "base_sha256": "84b3675fe6db2a9e0758287e978872e16f53928e2414072d83be9a49d4b5d31c",
+    "operations": [
+      {
+        "lines": [
+          0,
+          52
+        ]
+      },
+      {
+        "text": "  let f : Z →* G ⧸ N := (QuotientGroup.mk' N).domRestrict Z\n"
+      },
+      {
+        "lines": [
+          53,
+          58
+        ]
+      },
+      {
+        "text": "    rw [MonoidHom.ker_domRestrict, QuotientGroup.ker_mk']\n"
+      },
+      {
+        "lines": [
+          59,
+          288
+        ]
+      },
+      {
+        "text": "    Pplus.1 P.1\n"
+      },
+      {
+        "lines": [
+          289,
+          381
+        ]
+      },
+      {
+        "text": "    (Ideal.span ({(q : ℤ)} : Set ℤ)) (NumberField.RingOfIntegers K⁺) Gal(K⁺/ℚ)\n"
+      },
+      {
+        "lines": [
+          382,
+          393
+        ]
+      },
+      {
+        "text": "  let Q := Ideal.span ({(q : ℤ)} : Set ℤ)\n  have hQzero : Q ≠ ⊥ := by simpa [Q] using (Fact.out : Nat.Prime q).ne_zero\n  let : Q.IsMaximal := ((Ideal.span_singleton_prime (by exact_mod_cast (Fact.out : q.Prime).ne_zero)).2\n    (Nat.prime_iff_prime_int.mp (Fact.out : q.Prime))).isMaximal hQzero\n  let : P.IsMaximal := (inferInstance : P.IsPrime).isMaximal\n    (Ideal.ne_bot_of_mem_primesOver hQzero (show P ∈ Q.primesOver _ from ⟨inferInstance, inferInstance⟩))\n"
+      },
+      {
+        "lines": [
+          393,
+          394
+        ]
+      },
+      {
+        "text": "    Ideal.inertiaDeg'_eq_inertiaDeg Q P,\n"
+      },
+      {
+        "lines": [
+          394,
+          401
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/MaximalRealSplitting37.lean",
+    "result_sha256": "452f46a6aed0ddbf71b0c6d58567b60b2faadcac72b05338e9ce0dc548ffc8ff",
+    "upstream": "fermat",
+    "version": "4.33.1"
+  },
+  {
+    "base_sha256": "d289b09ef56c182c77cbf9091197e4f953203e445ac788cfd928e64b0d229872",
+    "operations": [
+      {
+        "lines": [
+          0,
+          50
+        ]
+      },
+      {
+        "text": "  let f : Z →* G ⧸ N := (QuotientGroup.mk' N).domRestrict Z\n"
+      },
+      {
+        "lines": [
+          51,
+          56
+        ]
+      },
+      {
+        "text": "    rw [MonoidHom.ker_domRestrict, QuotientGroup.ker_mk']\n"
+      },
+      {
+        "lines": [
+          57,
+          308
+        ]
+      },
+      {
+        "text": "    Pplus.1 P.1\n"
+      },
+      {
+        "lines": [
+          309,
+          416
+        ]
+      },
+      {
+        "text": "      qIdeal (NumberField.RingOfIntegers K⁺) Gal(K⁺/ℚ)\n"
+      },
+      {
+        "lines": [
+          417,
+          432
+        ]
+      },
+      {
+        "text": "  let Q := Ideal.span ({(q : ℤ)} : Set ℤ)\n  have hQzero : Q ≠ ⊥ := by simpa [Q] using (Fact.out : Nat.Prime q).ne_zero\n  let : Q.IsMaximal := ((Ideal.span_singleton_prime (by exact_mod_cast (Fact.out : q.Prime).ne_zero)).2\n    (Nat.prime_iff_prime_int.mp (Fact.out : q.Prime))).isMaximal hQzero\n  let : P.IsMaximal := (inferInstance : P.IsPrime).isMaximal\n    (Ideal.ne_bot_of_mem_primesOver hQzero (show P ∈ Q.primesOver _ from ⟨inferInstance, inferInstance⟩))\n"
+      },
+      {
+        "lines": [
+          432,
+          433
+        ]
+      },
+      {
+        "text": "    Ideal.inertiaDeg'_eq_inertiaDeg Q P,\n"
+      },
+      {
+        "lines": [
+          433,
+          441
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/MaximalRealSplittingPrime.lean",
+    "result_sha256": "ecb4bb7fcb51da475094dce904f96cccc6af958254373fdec6753eed2e5aab99",
+    "upstream": "fermat",
+    "version": "4.33.1"
+  },
+  {
+    "base_sha256": "aba23c6c4b2f48420225596f7e4d24e2b9075a857ee126bc81156e588bd1ff39",
+    "operations": [
+      {
+        "lines": [
+          0,
+          60
+        ]
+      },
+      {
+        "text": "    (NumberField.RingOfIntegers K) Gal(K/ℚ)\n"
+      },
+      {
+        "lines": [
+          61,
+          94
+        ]
+      },
+      {
+        "text": "  let : p37.IsMaximal := ((Ideal.span_singleton_prime (by norm_num : (37 : ℤ) ≠ 0)).2\n    (Nat.prime_iff_prime_int.mp (by decide : Nat.Prime 37))).isMaximal (by norm_num [p37])\n  let : P.IsMaximal := (inferInstance : P.IsPrime).isMaximal\n    (Ideal.ne_bot_of_mem_primesOver (by norm_num [p37]) hP)\n  have hdeg : P.inertiaDeg ℤ = 1 := by\n"
+      },
+      {
+        "lines": [
+          95,
+          98
+        ]
+      },
+      {
+        "text": "    Ideal.absNorm P = 37 ^ P.inertiaDeg ℤ := by\n      rw [← Ideal.inertiaDeg'_eq_inertiaDeg p37 P]\n      exact Ideal.absNorm_eq_pow_inertiaDeg' P (by decide : Nat.Prime 37)\n"
+      },
+      {
+        "lines": [
+          100,
+          277
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/RamifiedLocalFactor37.lean",
+    "result_sha256": "0e8bcfa87c83b4a1ee5df9bf13e78d5fc4eaca43e036e9344d1fc97c979a7582",
+    "upstream": "fermat",
+    "version": "4.33.1"
+  },
+  {
+    "base_sha256": "bcf8ef1d95ad6e6da98692dda64fcda26d4920863a397e22bfa9a82045fb0406",
+    "operations": [
+      {
+        "lines": [
+          0,
+          66
+        ]
+      },
+      {
+        "text": "      (NumberField.RingOfIntegers K) Gal(K/ℚ)\n"
+      },
+      {
+        "lines": [
+          68,
+          116
+        ]
+      },
+      {
+        "text": "  let : (pIdeal (p := p)).IsMaximal :=\n    ((Ideal.span_singleton_prime (by exact_mod_cast (Fact.out : p.Prime).ne_zero)).2\n      (Nat.prime_iff_prime_int.mp (Fact.out : p.Prime))).isMaximal\n      (by simpa [pIdeal] using (Fact.out : p.Prime).ne_zero)\n  let : P.IsMaximal := Ideal.IsPrime.isMaximal hP.1\n    (Ideal.ne_bot_of_mem_primesOver (by simpa [pIdeal] using (Fact.out : Nat.Prime p).ne_zero) hP)\n  have hdeg : P.inertiaDeg ℤ = 1 := by\n"
+      },
+      {
+        "lines": [
+          117,
+          122
+        ]
+      },
+      {
+        "text": "        p ^ P.inertiaDeg ℤ := by\n      rw [← Ideal.inertiaDeg'_eq_inertiaDeg (pIdeal (p := p)) P]\n      exact Ideal.absNorm_eq_pow_inertiaDeg' P (Fact.out : Nat.Prime p)\n"
+      },
+      {
+        "lines": [
+          126,
+          222
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/RamifiedLocalFactorPrime.lean",
+    "result_sha256": "21c34e40dfef5bc5afa5abe442f54d32d7bc4bb7e1f4668eaf4e619809b734b6",
+    "upstream": "fermat",
+    "version": "4.33.1"
+  },
+  {
+    "base_sha256": "40fe4bad643a41c000d9de8e4f07db788c7153413f9600434b4c5f6f15fb4242",
+    "operations": [
+      {
+        "lines": [
+          0,
+          72
+        ]
+      },
+      {
+        "text": "  let := Fintype.ofFinite (NumberField.Units.torsion F)\n  rw [NumberField.Units.torsionOrder, Nat.card_eq_fintype_card]\n"
+      },
+      {
+        "lines": [
+          72,
+          287
+        ]
+      }
+    ],
+    "path": "Fermat/Irregular/SinnottIndex.lean",
+    "result_sha256": "a9f84d7d021dea0345a5f03c0b7415e2a9d390433dcc3cfab9870d5b2eceba5d",
+    "upstream": "fermat",
+    "version": "4.33.1"
+  },
+  {
+    "base_sha256": "02ec0c177c0b3b373b98743358d1c6864236527ea10582803c5e97e6d7b155d5",
+    "operations": [
+      {
+        "lines": [
+          0,
+          2
+        ]
+      },
+      {
+        "text": "public import NativeSheafPrerequisites\n\n"
+      },
+      {
+        "lines": [
+          2,
+          3
+        ]
+      },
+      {
+        "lines": [
+          5,
+          6
+        ]
+      },
+      {
+        "lines": [
+          7,
+          215
+        ]
+      }
+    ],
+    "path": "StacksFrontier/AlgebraicGeometry/EtaleCohomology/KummerTheory/MultiplicativeSheaf.lean",
+    "result_sha256": "0d5381bf56c17a7e890dc2a5400cb0e467754d8f1078f1b5c00635d899c8c9ed",
+    "upstream": "Stacks-436",
+    "version": "4.36.0"
+  },
+  {
+    "base_sha256": "d595f574b813b3fb3d8ba14e8d4928b4734a22dc56217bd4f664ded296991409",
+    "operations": [
+      {
+        "lines": [
+          0,
+          2
+        ]
+      },
+      {
+        "lines": [
+          3,
+          8
+        ]
+      },
+      {
+        "text": "public import NativeLiftFinite\n"
+      },
+      {
+        "lines": [
+          9,
+          167
+        ]
+      }
+    ],
+    "path": "StacksFrontier/CategoryTheory/Sites/UniverseLiftCohomology.lean",
+    "result_sha256": "5b202fbcdf2ab8667be132060e4bdd12b57bf5cf98bbb06c288e11c5aec1ab71",
+    "upstream": "Stacks-436",
+    "version": "4.36.0"
+  }
+]

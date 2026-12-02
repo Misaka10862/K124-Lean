@@ -1,0 +1,62 @@
+{
+  "lean_mathlib": {
+    "4.33.1": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "4.34.0-rc2": "16edf57de7933555826307a3d81b4391a3657a09",
+    "4.34.1": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "4.36.0": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "projects": {
+    "Aglib": {
+      "commit": "2c34f185fa859e862661f939cd216b07bcccfb26",
+      "url": "https://github.com/kangxyz/aglib.git"
+    },
+    "EllipticCurves": {
+      "commit": "d746871dff0031efafbd2db7f34997c1751b6c2a",
+      "url": "https://github.com/MichaelStollBayreuth/EllipticCurves"
+    },
+    "KummerCriterion": {
+      "commit": "470de714f3de5a1ec8c0f6209502c1c5272c2c43",
+      "url": "https://github.com/riccardobrasca/KummerCriterion.git"
+    },
+    "NYLL": {
+      "commit": "85d94d1c4ede2fc5ccd78348876dd22a290185e8",
+      "url": "https://github.com/n-yamaguchi-0729/NYLL.git"
+    },
+    "Quillen": {
+      "commit": "c561118b7795eb9780be9ed391c3251d6a4d0afd",
+      "url": "https://github.com/kangxyz/quillen-k-theory.git"
+    },
+    "Stacks": {
+      "commit": "012108f61d7f92a6ffc35ec3f263b6da5d438125",
+      "url": "https://github.com/AxiomMath/Stacks.git"
+    },
+    "Stacks-436": {
+      "commit": "0feaa8db4f13ab3c0ba85846bd7497f35d8fedfa",
+      "url": "https://github.com/AxiomMath/Stacks.git"
+    },
+    "alpoge": {
+      "commit": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
+      "url": "https://github.com/CocoSgt/riemann-hypothesis-lean.git"
+    },
+    "fermat": {
+      "commit": "07b35d10984632caa14b1af26ec5dec2363ee920",
+      "url": "https://github.com/isomorphic-ai/fermat.git"
+    },
+    "flt-regular": {
+      "commit": "bd81b78ba6e9f1c57215ff096e9e8f45d5d4b54b",
+      "url": "https://github.com/leanprover-community/flt-regular.git"
+    },
+    "mathlib-original": {
+      "commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "url": "https://github.com/leanprover-community/mathlib4.git"
+    },
+    "mathlib-stacks": {
+      "commit": "16edf57de7933555826307a3d81b4391a3657a09",
+      "url": "https://github.com/leanprover-community/mathlib4.git"
+    },
+    "pintar200": {
+      "commit": "b5a1da886aee8851f5bf0ad3519d6a546ecf7971",
+      "url": "https://github.com/leopintar05/hecke-k-theory-200.git"
+    }
+  }
+}

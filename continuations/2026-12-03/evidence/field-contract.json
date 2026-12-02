@@ -1,0 +1,8 @@
+{
+  "closed_original_target": false,
+  "field_detection_predicate_byte_identical": true,
+  "integral_cover_generic_image_zero": "K124.FiniteSite.cyclotomic_cover_generic_zero",
+  "original_quillen_source_byte_identical": true,
+  "pullback_same_after_universe_specialization": true,
+  "unconditional_decl": "K124.fieldEtaleBrauerDetectedAway_all_odd"
+}

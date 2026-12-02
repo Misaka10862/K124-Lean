@@ -1,0 +1,103 @@
+{
+  "audit_log_sha256": "02776e8369cf8c60c51bbf59bf42531c04d6ea7ccebbb23de7cc447733d9f69f",
+  "axioms": {
+    "K124.cyclotomicWeightNeg62_zero_of_residueCertificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.integerK124SubsingletonOfComparisonsAndHighIrregularVanishing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.rationalCyclotomicH2Twist63SubsingletonOfClassWeightZero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.rationalRestrictedH2Weight63_trivial_below100": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.rationalRestrictedH2Weight63_trivial_of_plusClassNumber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.rationalRestrictedH2Weight63_trivial_of_regularPrime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.rationalRestrictedH2Weight63_trivial_of_residueCertificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_import_exit": 0,
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "olean_sha256": {
+    "AbsoluteRestrictionToGs": "a044f1b8e7deb188db6864bff0cc4899a8d424a7d5f4e6412686f97d9ec3fe5d",
+    "ClassDualWeightProjection": "403705e88c5c088d6162e1c879aa19b159c88df976adf8945152e63d0627da7e",
+    "CompanionTheory.AutomorphicTheory.HeckeStandardModules.ExistsCen": "9a1eefde0b0d1d22ca1c27b689920ba1ba2d9315d48578c42b9860cfb04dd618",
+    "ContinuousShaOneCriterion": "1ff2647a8727c40289ed14cad7408a5c7c11ec39010e6a4f58be7492cb4ae5f4",
+    "CyclotomicClassFunctional": "cbee0268f73553d94021d82094ce2e973aaf4a3db10fb2fdf93b1866f15b35e8",
+    "CyclotomicFrobeniusConjugation": "959f229dedf22d1245cfdea00cf6d3abbee7b749a67812b24d3da9f867bca303",
+    "CyclotomicKernelAutCore": "7dd6ea89c7e99e8d75d315118861e61b33f72df91821ed240cf8cbab9a141e58",
+    "CyclotomicPrincipalPrime": "61fa215cc506ad2d149b445c3b4221a3b0a2d97d0bfeeb1b3a437bedfc2f9ebe",
+    "CyclotomicShaOne62": "ce3a9947522603a15f66f4d4647918154a772bc2166d93a272b6479dee931cd5",
+    "CyclotomicWeightOfResidueCertificate": "0bd7d51ed9aef735a5ab4481fdddf4c05c847025741b2b06d6b26f3a00498512",
+    "Development.AbelianVarietyTheory.Definitions.GaloisGeometry.DualIsConjByOne": "b944a0bc2bca5802ee0ee0f943942a401e5050c76a9836c641011f7df087aa9d",
+    "Development.AbelianVarietyTheory.Definitions.NonGaloisDescent.IsTheRecOfIsRec": "c9b1b8df184566ca01bcfc05eb980358a6dd8e443a00ba1d63f6f9f12fa6f3ab",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CyclotomicCharInertiaSurjective": "7561b6da31699898b06aae2b078bf6ec89dc33d0b3e9f1a50f80b01872e19ad0",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CyclotomicPrimePowAutomorphismInertialAtPrime": "f58a993fd140cac2af35e29364fb8caaa8968bc2899951ac206b484fda0f625f",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.CyclotomicPrimePowAutomorphismInertialAtPrimeStatement": "00900bea46b68cd6d31f75a028d61b2b9d400974b89eac58eecbbca7c36951e0",
+    "Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.FiniteGaloisInertiaLiftsAbsoluteInertiaRatStatement": "c13aafc8b4ff7b17d01fd4ad26821afe522a2dd8662ede323a5aaf2cba148ff1",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.RestrictScalarsHomContinuousKrull": "27c2dfc12ef844d0a5c417c20fd48a832d3484b02c70bba3e6016d84c701cea3",
+    "Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.RestrictScalarsHomContinuousKrullStatement": "c08ce60c2371a546f96e8e5eb4e265d1ed58ba1fc6b7e7ca02480a08367fa9b7",
+    "Development.AbelianVarietyTheory.Proofs.SatakeParameters.DenseFrobOutside": "de87aae9cc2967ac6ac73522c481b9eca8141052f307243a8af4e848feb59045",
+    "Development.AbelianVarietyTheory.Proofs.SatakeParameters.SemisimpleConjOfTraceEqual": "ceb9af9f215ed6ed722b484bca30f5891f1b194fb7f0a1c19642a261cc26500b",
+    "Development.AbelianVarietyTheory.PublishedTheorems.GaloisGeometry₂.CaraianiAboveLHyp": "f00aae093e64fd620aa244f3154374177d6d8b568d0912b852abef42b14b313e",
+    "Development.AbelianVarietyTheory.PublishedTheorems.GaloisGeometry₂.CaraianiLocalGlobalDual": "dcb1c8fde4133b24659e0925b260077cc9391dd802a16736fdc4fbd67ce1fd77",
+    "Development.AbelianVarietyTheory.PublishedTheorems.GaloisGeometry₂.IsTemperedGLOfIsUnitaryLSeg": "999d3e4b3cefbfc50e734508cc417718372790bcd22a9b1c1cd72072e681b81a",
+    "Development.AbelianVarietyTheory.PublishedTheorems.GaloisGeometry₂.LocalGlobalAboveL": "9365bb9d99d9086ad9792d682f2eb98fad419f38b11aae1fcef16bb0f129cd6d",
+    "Development.AbelianVarietyTheory.PublishedTheorems.GaloisGeometry₂.PolarizedGaloisRepPublished": "ef66c30e981ea9a7249e23cc722c7de2af96f6a07c92b93525539eef6bbf2837",
+    "Development.AbelianVarietyTheory.PublishedTheorems.GaloisGeometry₂.WignerVanishingGL": "80a0e0c50fb7aae9b9569224cc4d4c68563d4add520e6050a60610e02fe559dd",
+    "Development.AutomorphicArithmetic.AutomorphicVarieties.CharacterLevelBounds.PlacesQ": "ec7d0a3acf41229db4c804d2cc9e62bef851b7392d8db5abd8dfa1b564450e81",
+    "Development.AutomorphicArithmetic.AutomorphicVarieties.GaloisLibrary.KummerTheory.ClPullApply": "f74d6324c6a095794514cfd80025b799ab94763f1f1bfadcc2b5fef6cbeedbc9",
+    "Development.AutomorphicArithmetic.AutomorphicVarieties.GaloisLibrary.KummerTheory.Mk0IdMapCongr": "60108e80c359aa920f7f3e762f2e0ba8ccd798937ee7fded189f3421314fad58",
+    "Development.AutomorphicArithmetic.AutomorphicVarieties.GaloisLibrary.SelmerTransport.Places": "26b8d0e427d81cc00e1dfe00afc9c141a4b5e8730ebeb3cc7613250225a01890",
+    "Development.AutomorphicArithmetic.AutomorphicVarieties.GaloisLibrary.StickelbergerTheorem.StickelbergerAt": "b6be03b4b990f8a74bfe47bc5f6ba96612fdaedfb36cf0b62e3f26d48beb0227",
+    "Development.AutomorphicArithmetic.AutomorphicVarieties.PartsSign": "2648d9ef38199a3c3423eb51173f7739fd1a07508fa69add77c42d13ca2f30a1",
+    "Development.AutomorphicArithmetic.AutomorphicVarieties.PlacesOfRationals.GenLeOfFintype": "aba729d35f6e74416ed1ca22d21b8d0fff0713627de1f934cabd9d196e70c81f",
+    "Development.AutomorphicArithmetic.AutomorphicVarieties.PlacesOfRationals.Minkowski": "223c1e842ad61b6d7b84dce63ece13a6968fbdccf5f36d807862b8a81fc0edc0",
+    "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.CochainInjectiveExact": "cd41ff94f1aafd66e2f859f41fea2433ac72867ad70b12c328162ea46a4c48d4",
+    "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.CyclicTrivialInductionRing": "676c4c25af7f0cca5b7f08462d47cefaada4b49c950def27617e4412ed661537",
+    "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.FiniteCohomologyOfTrivialOfCyclic": "ab85f9b0a6c325ca5c83fb44698806ae7e0b17eab2389c3ccc6bc0956077aefe",
+    "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.HomologyFiniteShortExact": "f2d92551efe8d55f1aecd39a87007fc0777fe95d330c5f024b6db86d8908767f",
+    "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.InfiniteTraceAlgebraMap": "3c0229a1470a7a9c3b1d91d70f4035f651ff73df1b10095eba3fdeddcdd01b30",
+    "Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.SummableAbsNormRpowInv": "d0efd1067b430264bc4dcf753ba0776569c67a34c8998efc407ba73ca070bdcd",
+    "Development.WeilBound.CoreStatements.PublishedTheorems.GlobalEulerCharacteristic.GaloisCohomologyRatios.IsDiscreteRepIntRep": "88e206d1970ae0dcbd78fd10ef1c3808197860cc86cffb96fe21165bf88b9ab4",
+    "Development.WeilBound.CoreStatements.PublishedTheorems.GlobalEulerCharacteristic.GaloisCohomologyRatios.ModuleFiniteHomRep": "f76e7662fbf6c556b9505c0f9287fcd9de3c5b7c679e94223e5de31066758d96",
+    "Development.WeilBound.CoreStatements.PublishedTheorems.GlobalEulerCharacteristic.GaloisCohomologyRatios.NatCardInvariantsEqOfAddEquiv": "38b43c64b38aa91fb0c4ccd2b666e9c36d9ce71b48802418633c303f895f5312",
+    "Development.WeilBound.CoreStatements.PublishedTheorems.GlobalEulerCharacteristic.GaloisCohomologyRatios.NormalOfGsOpenSubgroupNormal": "798c812b78dadba06b41c69bec93a9d067865bf95b7e427611af87c733e66e29",
+    "Development.WeilBound.CoreStatements.PublishedTheorems.GlobalEulerCharacteristic.GaloisCohomologyRatios.Places": "21593439f598537277b5fda044bc865224457080728ca277da97323b682de472",
+    "EquivariantClassDual": "a4ece9277ff1d631844a04a29300da20bd7925cff1e1eddf092244a4b2fa5819",
+    "FiniteQuotientCocycles": "f4e5f47f0d94e0288a6b4bf5efd365170dcb912e922ef7e9985c2009a6890ba5",
+    "GsCyclotomicTwists62": "9d970b6bdc443eb12b9b72e86782ae0e6985675287d17dbae073929f9387d368",
+    "HilbertRestrictionLocal": "9a08863ef7ece835d4552e1d15ba32875b5ba2214f01676f3915da3d05088315",
+    "OnePrimePoitouTate": "8ee67efe0750cb093270acbd75f2826b003a06f4c4254f0cd40836687b818355",
+    "RankOneCyclotomicTwists": "936159ba42b30a3af643bced23fa750006fbfacffc1777491ff44d1295f2e3da",
+    "RationalCyclotomicCohomologyTwo63": "5288ed074d07c978b09cc22da16e3ee9b94a3b97888a5f38d6ca3684c0e36d26",
+    "RationalCyclotomicResidue": "fb9b030ffe10ee24807915411605f7f4bada7d51a866be7db4a71c180908fbb6",
+    "RationalH2Below100": "9f9f08fa294904918d3998ce1819f2efb629d14ce1d19c8a9c81b7401352a11b",
+    "RationalRestrictionContinuous": "8182179874a045da429a17287591e43007659334b3e3c076dba20ad8ca0619e2",
+    "ResidualCocycleCoboundary62": "15f3fb08c97977dcf63e369992f47923e3d057564df341ed73d1525f5f648832",
+    "ResidualLocalCoboundary": "1606e1ca8d7bf20576c629a49f7d2eef761422740f015b6bfc3a718d42e181a1",
+    "ResidualSelmerCharacterCore": "8a3d6b09b400da2ac43fe760463883c37571b8b0524189e021c4052033b5e010",
+    "UnramifiedCharactersClassNumberOne": "b521cb17d019c18705d665fba0fa0bf6a6a1f53fdbcf7033be9ba234af0310bb"
+  }
+}

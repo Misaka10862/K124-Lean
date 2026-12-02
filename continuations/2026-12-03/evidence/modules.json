@@ -1,0 +1,1231 @@
+{
+  "4.33.1": {},
+  "4.34.0-rc2": {
+    "Cyclotomic311Convolution": {
+      "axioms": {
+        "K124.Period311.fourier_constant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.fourier_indicator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.fourier_mul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "ccd4b39f995f70bb41ff132209691371bef85d454cc7724c6c3ce62058fbbba0",
+      "source_sha256": "438e9a587bab21228f36cbd5f70efdd1fe34b403f206ede29553a560ec01db48",
+      "status": "kernel-checked"
+    },
+    "Cyclotomic311Minkowski": {
+      "axioms": {
+        "K124.Period311.classNumber_one_of_norm_witnesses_311": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.conductor_character_of_residue_degree_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "a2a58faefba8bef366a5fff0b312cee6f3fa981a51982673f1bb4d92a9f6b5fa",
+      "source_sha256": "7d987f86a7087e5f08e855e68b3e2eda8216bd5f5592bc6c9ae21a8dd0f1c486",
+      "status": "kernel-checked"
+    },
+    "Cyclotomic311Norms": {
+      "axioms": {
+        "K124.Period311.norm_witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.witnesses_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "c41efe2f4562b79b74835c6f7467ef75d1cea98a1d4c5c25e15db4ea725c184a",
+      "source_sha256": "f5bfe193c3bf674a1022516cf41a1c88835aea978b3b560eda168d34ca572b30",
+      "status": "kernel-checked"
+    },
+    "Cyclotomic311OrbitProduct": {
+      "axioms": {
+        "K124.Period311.conv_eq_liftVec_add_const": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.mul_period_of_counts": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "6d8fece1bce54cbda85927bce7904305d43f8eb569c329ac14e82cfd9e322681",
+      "source_sha256": "6d34129aac3012f78de0e3ee27405c456a0a61fb59b9c1aa8661e8cf8f561ce4",
+      "status": "kernel-checked"
+    },
+    "Cyclotomic311PeriodBasis": {
+      "axioms": {
+        "K124.Period311.basis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.basis_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.independent_powers": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "ae5d23065b2247b28ef0726403a2467ee3b9736e5bef30aec74298bb21db0c81",
+      "source_sha256": "4aeba41ebf794699c36c75043f992912cd8bcddc87ae4097fe9f1ea749cc3044",
+      "status": "kernel-checked"
+    },
+    "Cyclotomic311Periods": {
+      "axioms": {
+        "K124.Period311.period": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.period_isIntegral": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "d701643a82a58d339c127f10263e81985dd24f4720f5193bce0752d5057800c9",
+      "source_sha256": "c5c2676b10edeea788b04d3c63c7087a35882e0f53908808198069988bab9a14",
+      "status": "kernel-checked"
+    },
+    "Cyclotomic311ProductTable": {
+      "axioms": {
+        "K124.Period311.basis_mul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "0a94698bdddb8287094ceb8449f039e4a7f2753dc40784d3066861e43ef1787b",
+      "source_sha256": "ca9941e797eaf3d58d4ce95819325c68c1e89fee5a6deb297e5092d07ccbf1b1",
+      "status": "kernel-checked"
+    },
+    "Cyclotomic311ValueNorm": {
+      "axioms": {
+        "K124.Period311.fieldNorm_of_certificate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.value_mul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "a756dc8c498c65890e5b83c75516fe1c32e7ecbbbb625e3b8c7271b8bddca858",
+      "source_sha256": "575ee7545594b6fc3b0b92bee3262801c4846c2a64bdbe70372cded7b846da17",
+      "status": "kernel-checked"
+    },
+    "ExceptionalEtaleSupport": {
+      "axioms": {
+        "K124.etale63_field_injection_587_or_607": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.quillenQuotient_587_or_607": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "a748ea83b2c050f31176d380931b4dd552eccfbf810ab7e3841043fa57009f4c",
+      "source_sha256": "e801c339c837f0738bdd848e7152a24ace81f17c5f9777eb238c1ab8d1228000",
+      "status": "kernel-checked"
+    },
+    "GaloisClassDescent": {
+      "axioms": {
+        "K124.class_conjugates_in_extended_range": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.extend_relNorm_eq_galois_product": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.fixed_class_mod_prime_eq_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "3718a26e42be1181b97ad26676272fa06e475e3ed6576e5ff9434b6f8bb0ac16",
+      "source_sha256": "270caff3f9487b4f0a04cf7b97af027f3d3c11efeefcf0ddd31a41ea70087f79",
+      "status": "kernel-checked"
+    },
+    "ResidueMatrixDot": {
+      "axioms": {},
+      "object_sha256": "85a90e7831f672fbddd69770cbe8420c40f5b9731ebeb697e401952ab18aaf02",
+      "source_sha256": "a2b4b85a131b230cd9627f9aeaf5e56f3182a01db3783aa308a543241ca84bc9",
+      "status": "kernel-checked"
+    },
+    "Weight63ClassEndpoint": {
+      "axioms": {
+        "K124.canonicalClassWeight63Vanishes_of_characterField": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.integerK124Subsingleton_of_detection_and_characterField_exceptions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "85f79be1a513a26a7dc33284bbbfd6896799e65d2fd6e55535d15f7fe1ce0883",
+      "source_sha256": "d0534925613c00f18fc77c36ecbe5e7399cef225b859ae927d1139ae7a62509a",
+      "status": "kernel-checked"
+    },
+    "Weight63Discriminant": {
+      "axioms": {
+        "K124.Period311.discriminant_prime_power": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.galois_weightField": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.minkowski_bound_311": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Period311.totallyReal_weightField": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "904e41944266232aa5e7b7561e97d82048bd2a8718fc7b0fcb9a4033ae0e2a24",
+      "source_sha256": "a86b3b233124ac94f864a9861adb828c73f88404c82fadc3181c6e24e1156b0c",
+      "status": "kernel-checked"
+    },
+    "Weight63FixedField": {
+      "axioms": {
+        "K124.weight63FixedField_degree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.weight63_character_on_relativeAut": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.weight63_relative_prime_to_degree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "131b11c9efc8712d8003fdd1b9dfa674fabab171c7cd3a0a8ebbb987e860b7f9",
+      "source_sha256": "09a591336bf86a3da2377090a30aeea073c003030343531c2b7ac8ebbc6f093a",
+      "status": "kernel-checked"
+    }
+  },
+  "4.34.1": {
+    "BuildingConePushout": {
+      "axioms": {
+        "K124.RankGeometry.cones_bicartesian": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.equatorOrderIso": [
+          "propext",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.realized_cones_pushout": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.side_contractible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "989723c0d3e9a6229a5ee4932ca6601e62106a425fde1d75a0febcd6541e7a8f",
+      "source_sha256": "cd3ddadf4be0bd51ab29de553841d74f6364db59236b1f478d0f12d1d33b2da5",
+      "status": "kernel-checked"
+    },
+    "BuildingHyperplane": {
+      "axioms": {
+        "K124.RankGeometry.core_meets_star": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.core_sup_line_stars": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.distinct_stars_inter_le_core": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.hyperplaneCore_contractible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.omitted_isAtom": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.quotientBuildingUpperLink": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "7137708996d0dfa1f1f0481c50579b959a4acb5d048ec5bebd9b16cc0f48c63a",
+      "source_sha256": "fb37a2168df9cfef21837b67eb81a20b0e85b4714b21f6fd5aac79e7a0ba9e04",
+      "status": "kernel-checked"
+    },
+    "BuildingRelativeBoundary": {
+      "axioms": {
+        "K124.RankGeometry.relative_boundary_edge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.relative_boundary_prepend": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "c2f97b0de57493165a6824abdabb905c5705570163bdf30b772418565024cda4",
+      "source_sha256": "0b9ae72b01d577b3fd5e6937b395f66e5bbfc97bbcc6dfaa5d5c9908f8341375",
+      "status": "kernel-checked"
+    },
+    "BuildingRelativeCells": {
+      "axioms": {
+        "K124.RankGeometry.relativeCellsEquiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.succ_face_prepend": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.zero_face_in_core": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "babecd8358117d03878bb4c650522ade8cac2b4f75abc2b910a654e02f416d64",
+      "source_sha256": "b361caaafbb300c59323af5f64695b0281626d37b350c6a052ff50024c0d3765",
+      "status": "kernel-checked"
+    },
+    "IntervalSuspension": {
+      "axioms": {
+        "K124.RankGeometry.intervalSuspensionEquiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "ac26f072d81d760e2039825e3d3b59a4ee59031159290de1da9e4729433d1d05",
+      "source_sha256": "383db8eb800ec486a05b473961696ed6e443aa4d443e4f7643d05312ff8a983b",
+      "status": "kernel-checked"
+    },
+    "NormalizedRelativeCells": {
+      "axioms": {
+        "K124.RankGeometry.linkCellsIsColimit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.RankGeometry.outsideIsColimit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "316d7ae831aa61382bcf99c29917c782121b89e178a4fb25c26ebfac587ebfca",
+      "source_sha256": "f8cc378ed7db57acec1a289f62660f2ee1d0a7ad7c351a3934fa9811064bd9b5",
+      "status": "kernel-checked"
+    },
+    "QuillenBuildingAttachment": {
+      "axioms": {
+        "K124.RankGeometry.rankAttachmentSuspension": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "6ee38868da07c6cd99cfe6e74b0c0f93521407424c172561ae66fbff4f1db439",
+      "source_sha256": "19756d18d64e86bf835460462bdda389485cbfd43af9fba72b2eeed428a5f659",
+      "status": "kernel-checked"
+    },
+    "QuillenOverLayerEquivalence": {
+      "axioms": {
+        "K124.QuillenFreeZ.IntegralLayer.overEquivalence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.QuillenFreeZ.IntegralLayer.realized": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "5e672e4d29dd03d5d42ac7d0764a3c9e616d9f8b1bfa9b8a6798125657319510",
+      "source_sha256": "7daa05fd0e9e4b3e68c4eacde2047911469ca6f56320d0810a03f198f85addfa",
+      "status": "kernel-checked"
+    },
+    "QuillenProperRationalLayers": {
+      "axioms": {
+        "K124.QuillenFreeZ.IntegralLayer.image_eq_top_iff_rank_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.QuillenFreeZ.IntegralLayer.rankAttachmentEquivalence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "12e2ea0d13a13fdd7f121384bcd6717f56f2008c5140d24fbe51d5201fa9edc4",
+      "source_sha256": "4ff5f0c02d850af54e902903fcb0b4c5d85c909a23a42cb2eb57f73d193b5048",
+      "status": "kernel-checked"
+    },
+    "QuillenRationalLayers": {
+      "axioms": {
+        "K124.QuillenFreeZ.IntegralLayer.rationalOrderIso": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.QuillenFreeZ.IntegralLayer.rationalOverEquivalence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "29427f05a7a6140bae57af05ee5f5e162491bf86d1dd6aefff2b6a9623344f39",
+      "source_sha256": "3e802e72c6d6182d9d03eced4f8356ad95d0fcf77b78c0554ed078c045aaecf5",
+      "status": "kernel-checked"
+    },
+    "QuillenRoofLayers": {
+      "axioms": {
+        "K124.QuillenFreeZ.Roof.layerFactor_comp": [
+          "propext",
+          "Quot.sound"
+        ],
+        "K124.QuillenFreeZ.Roof.lower_saturated": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.QuillenFreeZ.Roof.unique_factor_iff_layer_le": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "b2a24f8e6d3e6e568429b722ffb0a1a6dd1bd2d5cd4ca23c9d160f41a828b156",
+      "source_sha256": "8d800b4d5ee1c8341cb015261153a66ed2d7e2749d1c08c6a9c50de5f52bd9ca",
+      "status": "kernel-checked"
+    }
+  },
+  "4.36.0": {
+    "AlpogeCompletedIntegerRing": {
+      "axioms": {
+        "GlobalTheory.SelfDualGenus.finite_residueField_adicCompletionIntegers": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "GlobalTheory.SelfDualGenus.isAdicComplete_adicCompletionIntegers": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "7fcce7c94fbc00f804191765d48bbff071beeaf5f8c21bb9a6239fc9bbbd9535",
+      "source_sha256": "6d85756d3863e66898670e4290c0177bac74eca6256d8961df4c9d585b01adff",
+      "status": "kernel-checked"
+    },
+    "CyclotomicCoverFieldDetection436": {
+      "axioms": {
+        "K124.cover_generic_zero_of_integer_pullbacks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.etaleBrauerPullback_comp_zero_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "cc8c40dbecc79bdc7101b12f378459d6d085790259a6df3fd9263808f95ecf7b",
+      "source_sha256": "96ec76159054e1918c7b1dacfe490452ca469e6fc5966ea821ac27bd7765668a",
+      "status": "kernel-checked"
+    },
+    "CyclotomicCurveArithmetic": {
+      "axioms": {
+        "K124.NativeCurve.arithmeticCurve": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.NativeCurve.curveRing_dedekind": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.NativeCurve.curveRing_not_field": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.NativeCurve.curve_stalk_normal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "46a495ff530c8a53c220774a3643b27cf8d4dcd74425b38e5da7fda27c071799",
+      "source_sha256": "0227be8e4751ba354590944502368a37d841e34f2f0c6cca615d37061a1d85ce",
+      "status": "kernel-checked"
+    },
+    "CyclotomicIntegralAlgebra": {
+      "axioms": {
+        "K124.integerCyclotomicAlgebraEquiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.integerCyclotomicAlgebraEquiv_root": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "2a878e65260b7fe9f1e19b07e1956723a79bf454bc36afb3e8c7872c7a892497",
+      "source_sha256": "e5b56a6f9170650ec418bfc7ba2dc9cd544c37cc331785ed3e6e7794bb7a7912",
+      "status": "kernel-checked"
+    },
+    "CyclotomicLocalizedAlgebra": {
+      "axioms": {
+        "K124.primeCyclotomicAlgebraBaseChange": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.primeCyclotomicAlgebraLocalizedEquiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "d8c7eb95827905c2a88cdf6bbf6862b0668fbb4f96abb8e4fd35921743be7638",
+      "source_sha256": "73bb411f51acc7e5270209eac4a15bfc6e16312f3a5f4d71017b47cca0689e00",
+      "status": "kernel-checked"
+    },
+    "CyclotomicResidueRestriction436": {
+      "axioms": {
+        "K124.Native436.cover_generic_zero_of_residue_injections": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.Native436.rootsH2ToResidue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.Native436.rootsH2_zero_of_residue_injection": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "f19c9ebe869111bf02b3c982aead8f247dbe7103aca5fa203e515762672ccb47",
+      "source_sha256": "863750ddae8129c4d0d02570ee647bafca70bb5f39e6fd59028fb641587907df",
+      "status": "kernel-checked"
+    },
+    "EtaleCoefficientKernel": {
+      "axioms": {
+        "K124.Native436.compareCoeffPullKernel": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.Native436.reflectRaisedExt": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.Native436.stripBigPull": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "bbf51e0d2d192199478b90e3f3c65817138e0c1d2d196164bc92e8c280f6b6a5",
+      "source_sha256": "2d56b195c458e37918eed7ed6533406e7b267419890a4f2a2aafd33af1bae046",
+      "status": "kernel-checked"
+    },
+    "EtaleCyclotomicTwist": {
+      "axioms": {
+        "K124.commRingRootsOfUnity": [
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.etaleTateSheaf": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.integerEtaleH2Twist63": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.isUnit_in_integerPrimeInvertedRing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "fe0337a6dcd3d7d88c74f9d769d177e1ac1cfdd9764bd191d03fa2d7e44c8fc7",
+      "source_sha256": "f2fcbde91932ffc30a418b5aa2942b866dff12268a4b266dba18e5064d334c43",
+      "status": "kernel-checked"
+    },
+    "EtaleRestrictionKernelComparison": {
+      "axioms": {
+        "K124.Native436.cyclotomicStacksH2_detected_by_completions": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.Native436.etaleUnits_small_restriction_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "bd74b6864826b00c0bf2a64eea7e8126b4dab61b7c08bf78ca818d7fa6e0b3e6",
+      "source_sha256": "58cb09c47c1871b20642bafed9d3fd1989ab00d4933190ae9375cd1303c34508",
+      "status": "kernel-checked"
+    },
+    "EtaleUnitsInverseImageLift": {
+      "axioms": {
+        "K124.Native436.inverseImageLift_int_isIso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.Native436.inverseImageLift_units": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "3000966feccb341d7ca86c0ea4aa92c322a795425f5ed23a33abb9bb29f59b36",
+      "source_sha256": "c3a9f3250c1b20334bd693688cdbfd2d37501b69e29f62d06d44058356bcdb72",
+      "status": "kernel-checked"
+    },
+    "ExactFunctorKernel": {
+      "axioms": {
+        "K124.PullbackLift.restrict_eq_zero_of_mate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "d8d0c44b41224836b82bd9a1ce6cb2660a5d5b0768c33b861dce01e4ee3fe6b7",
+      "source_sha256": "aa68296710c64ec7494ec9ae98889507f83d85f97e804af69dafb3415b6b6101",
+      "status": "kernel-checked"
+    },
+    "ExtRestrictionNormalization": {
+      "axioms": {
+        "K124.PullbackLift.raw_zero_of_twice_normalized": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "728a9a314d81b3e8ea2abecd4af1918036db69cd6626841a498af7531c245173",
+      "source_sha256": "f4a5638d87aa5365bdec2bce56071083b54701a88ee23b0159dc00fb26a83c61",
+      "status": "kernel-checked"
+    },
+    "FiniteAbelianPrimeQuotient": {
+      "axioms": {
+        "K124.nonzeroModPrimeOfCardDvd": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "3f20fa84230d0822fa38fa5b3c81346284d55424f91f479fc9ff479d86f9ff8d",
+      "source_sha256": "e93339cb2f6f0c8a065eb5a025a738fe2a5af4dde437f961cd62fa1090ee01ea",
+      "status": "kernel-checked"
+    },
+    "FiniteClosedFiberSite": {
+      "axioms": {
+        "K124.FiniteSite.jointly_surjective_iff_closedFiber": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.FiniteSite.reductionEquivalence": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.FiniteSite.specializes_closedFiber": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "79f36c4172e4a08acb9fe2502e717663cd58bda058553c9706362337c6a9d962",
+      "source_sha256": "e1caed02e976dd4b1477c682a24b1d8a4d3f10fe5fe328e12070c45e75908e72",
+      "status": "kernel-checked"
+    },
+    "FiniteEtaleCohomologyComparison": {
+      "axioms": {
+        "K124.FiniteSite.finiteEtaleCohomologyEquiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "d9a0aadc0d0a2f9e9a82ea85403d414a33eaeb31e9b93ca4c1d7d598e54149f8",
+      "source_sha256": "4c07ba3902c036fe4d0eef8dfe614b53f5271ab053b9868d60d63e63e87d0cdf",
+      "status": "kernel-checked"
+    },
+    "FiniteResidueRootsH2": {
+      "axioms": {
+        "K124.Native436.finiteField_Br_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.Native436.finiteField_etaleRootsH2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "ecad25176cf3f2ec4c8e46766298c49b64c53fd9790af0a43aaf95aa4cccab88",
+      "source_sha256": "0e5159019e7583ef68ec6966d3a2955edc983f5318fb868312ae85fdb732a8d5",
+      "status": "kernel-checked"
+    },
+    "FiniteResidueSiteCohomology": {
+      "axioms": {
+        "K124.FiniteSite.denseReduction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.FiniteSite.henselianCohomologyEquivOfFiniteIso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.FiniteSite.residueCohomologyEquiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "770268f0dc222025a539848abb63044edaa284450876549b78bbcaf0caa0e3db",
+      "source_sha256": "652e2e20b803a87ac17c3fa2351fdea999bf198af6172a5f1a1f57d77b263b63",
+      "status": "kernel-checked"
+    },
+    "FiniteRootsProjection": {
+      "axioms": {
+        "K124.HenselianRefinement.projection_roots_bijective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "dff6e007c531af0fb6992ba3479adb90fe70ab481e6521bcf987e9cbbd895e89",
+      "source_sha256": "5669ba38a62095f1c0eeca80e743e4ff0e74bc8dfa86bd8cfa97b67aa322ecd5",
+      "status": "kernel-checked"
+    },
+    "GlobalRootPoints": {
+      "axioms": {
+        "K124.HenselianRefinement.relativeRootPointEquiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.HenselianRefinement.relativeRootPoint_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "1e6583dacbe0e6075a79cd2e29b2997dcfe62466b320297ad44c20a408edf691",
+      "source_sha256": "2dbaa7a8468b63953ddc6f0243fee395882a9f5723262ae8db78b81b2e9f7077",
+      "status": "kernel-checked"
+    },
+    "HenselianKummerCohomology": {
+      "axioms": {
+        "K124.FiniteSite.finiteRootsMap_isIso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.FiniteSite.rootsCohomologyComparison": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.FiniteSite.rootsH2ToResidue_injective_of_finiteSections": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "9ef3e721ef543218e3a2f565afef11b6a5dd4e4a9e8d3bc71e28db15eae65226",
+      "source_sha256": "65d23a32492085d868fe0f00d53f648e3b00427e0df5c79d8fe1778d4f71bc4e",
+      "status": "kernel-checked"
+    },
+    "HenselianLocalFiniteCover": {
+      "axioms": {
+        "K124.HenselianRefinement.finiteEtale_locallyCoverDense": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.HenselianRefinement.valuationFiniteEtale_locallyCoverDense": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "98cabf7f978a972a07b180f0290684879837ecdcee2ab3248b7eebd20cdaaadf",
+      "source_sha256": "cb11ada5c19348ee71bda68411db1cb350cedf462c2df191a9ababc8dac9ee63",
+      "status": "kernel-checked"
+    },
+    "HenselianRootsVanishing": {
+      "axioms": {
+        "K124.FiniteSite.cyclotomic_cover_generic_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.FiniteSite.henselian_Brauer_torsion_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.FiniteSite.henselian_rootsH2_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.FiniteSite.rootsH2ToResidue_injective": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "6276122c4e6acc2984f519281fe96697100e4284eef729f41d43431af084e559",
+      "source_sha256": "af92e174ea9c7d27bbdfe3afeb45a26b49f797a4f62ed654c2882529f99f008e",
+      "status": "kernel-checked"
+    },
+    "IntegerK124EtaleEndpoint": {
+      "axioms": {
+        "K124.integerK124SubsingletonOfEtaleComparisonsWithoutRationalVanishing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "1a3a17dcff750efe49a95b1deaaf352aa9637ba78387e8038c831a82efa1a538",
+      "source_sha256": "c4974aa7cc0d60c4ae016915523a3c8032572362f26217c9cd365fdd8ac0d13c",
+      "status": "kernel-checked"
+    },
+    "IntegerK124FinitenessReduction": {
+      "axioms": {
+        "K124.integerK124FiniteOfRationalVanishing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.integerK124SubsingletonOfRationalVanishingAndPrimeExclusion": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.integerK124TwoNotDvdOfNoTwoTorsion": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "2cdfea8a217db6b6bcb8550d05b21b05375afed51f6ecbc3c8c957bdb8794810",
+      "source_sha256": "da0456dcb5e5da72dece7804f4335562dd5d63b90b1da304497b050851c7bdd6",
+      "status": "kernel-checked"
+    },
+    "IntegerK124OddModEndpoint": {
+      "axioms": {
+        "K124.finiteOfFgOfPrimeQuotientSubsingleton": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.integerK124SubsingletonOfFiniteGenerationAndOddQuotients": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "851ba0d51764b1201741671c80beb8a64ef4c733daa4b68a5a5953936f689785",
+      "source_sha256": "748ebc427ef1a36a5530896853dfbadc926adb27a425c504645800daca912acd",
+      "status": "kernel-checked"
+    },
+    "IntegerK124PrimeExclusion": {
+      "axioms": {
+        "K124.integerK124SubsingletonOfPrimeExclusion": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "fe9cae030310fcab2c3342f9b64cb656d3c128a164db0c2f7a27b0c7264bea43",
+      "source_sha256": "d62f5c4c72c753ecb115b8c3e14102f224b969223c5f35e4e2644331bf8cfb37",
+      "status": "kernel-checked"
+    },
+    "IteratedRestrictionKernel": {
+      "axioms": {
+        "K124.PullbackLift.iterated_normalized_zero_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.PullbackLift.zero_iff_of_functor_iso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "b035074663636c65719eba0140d9ac704982d3b046f128c9946c2355d94e5d01",
+      "source_sha256": "b32d90d14ce9d7d16e710b1f826d4ea045344cbd3931cb5566db10b8314822b9",
+      "status": "kernel-checked"
+    },
+    "KummerFiniteSections": {
+      "axioms": {
+        "K124.FiniteSite.kummerSections": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.FiniteSite.rootsToPush_bijective_of_units": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.FiniteSite.rootsToPush_sections": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "45dc7960585bfdfc74ff42fc259f93fdd815bdb112c4a222952b21ffd906ad19",
+      "source_sha256": "4109c296d4ae509ad21f4f2628b49d80f70966858bd4328c941de63382a38709",
+      "status": "kernel-checked"
+    },
+    "MonogenicLocalLift": {
+      "axioms": {
+        "IsLocalRing.FiniteEtaleLocalResidueLift.exists_residueField_algEquiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "1d0bf5a1fb965ebab11096ed87314564e6b05129b9e8c6188c1b3b5ab9765b1b",
+      "source_sha256": "c7dd7c0c8e185a3a0ac36bd7da776416723a439c0b72736d8c7ce000acdcc39e",
+      "status": "kernel-checked"
+    },
+    "NsmulQuotientInjection": {
+      "axioms": {
+        "K124.multiplicationTwoInt_injective_but_not_modTwo": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.noNsmulTorsionOfPowSubOneAnnihilator": [
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.nsmulQuotientMap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.nsmulQuotientMap_injective_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.nsmulQuotientMap_injective_of_exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.primeNotDvdCardOfInjectiveModMap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "5234ba27558c9cf82c0cecaf90429c77c2d60fc74beebd4f77fee467e02fd477",
+      "source_sha256": "ad8165cb2fc5b349de1f95cfc355d8557927a1aa57abb63400e37a599e90d949",
+      "status": "kernel-checked"
+    },
+    "OriginalCyclotomicFieldPoint": {
+      "axioms": {
+        "K124.canonicalNumberFieldPoint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.valuedPlace_generic_square": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "ae2b4a4744ac25a31c04e25950843512629af33ef14e776d63e53cac97eabda3",
+      "source_sha256": "d6590b80dfb2030e4fe07ef52b9077b37033013342d2736995415b4551aec4c3",
+      "status": "kernel-checked"
+    },
+    "OriginalFieldDetection436": {
+      "axioms": {
+        "K124.cyclotomicFieldBrauer_local_ext": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.fieldEtaleBrauerDetectedAway_all_odd": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "e2f4b36d67e6e96c87e600d79b81b921ed6b0237a88a4d82b89e7b0419984cbf",
+      "source_sha256": "9351b5b93d9ad2dc21e1f83294df6264d8a4175856b15aef674015300d472b2f",
+      "status": "kernel-checked"
+    },
+    "OriginalGenericPoint436": {
+      "axioms": {
+        "K124.NativeCurve.numberFieldPoint_is_generic": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "cf2674558f0cd95b741e743b3d8456434fa70b8f9fdc55065502371fdda49c86",
+      "source_sha256": "a8f84e7bfa2fcdf4f600cf69288d913f63a36aa4eaf3bbfc69d76d56a2de54b9",
+      "status": "kernel-checked"
+    },
+    "PointedFiniteEtaleLift": {
+      "axioms": {
+        "K124.HenselianRefinement.lift_closed_point": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.HenselianRefinement.lift_finite_residue_point": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "8b587b454facbf05e81d17ee9255fa73daf72a464bd61b5dad9e9d76ac899a81",
+      "source_sha256": "99239bc0d74a63befda753bcf9387ca14016c7f42cf5b639293986f75d9c72e6",
+      "status": "kernel-checked"
+    },
+    "PullbackLiftAdjunction": {
+      "axioms": {
+        "K124.PullbackLift.comparison": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.PullbackLift.isIso_comparisonApp_of_iso": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "aa048a98f8409ad4416257fcfaa8678e05a00ac763351954b8e3e28dd4e81dd5",
+      "source_sha256": "b2566a7ff31c1a6a45d976490afab7c2924b30ada254ce756d8132e720e4ed3f",
+      "status": "kernel-checked"
+    },
+    "QuillenFreeZ": {
+      "axioms": {
+        "K124.IntegerK124": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.QuillenFreeZ.instCategory": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "02b82d860c09f7f414cf69f4e1d37bff54ea44be17e96d17ef144a22d883b355",
+      "source_sha256": "a85650adf28243118e71802ffe9ede7e0ad692763fa267e8d8d745527f6b9d88",
+      "status": "kernel-checked"
+    },
+    "SimplicialRealization": {
+      "axioms": {
+        "K124.SimplicialRealization.classifyingVertex": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.SimplicialRealization.continuous_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.SimplicialRealization.simplex_continuous": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.SimplicialRealization.simplex_map": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "5f9ad436a7dca381f6e5f3173989b147fc451cedfc3ffc089e918731e31121f3",
+      "source_sha256": "04b9b909796dd365ef0ec10801c93c7e218dc6e737681ecefdc62af2c69d9e1a",
+      "status": "kernel-checked"
+    },
+    "StacksHighPullback": {
+      "axioms": {
+        "Stacks.EtaleCohomology.etaleCohomologyRestrictionMap": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Stacks.Kummer.multiplicativeInverseImageComparison": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "c3f47128f2ce418eec210913b68548656c7985c9c3378d77965cd4fb7fe58a8f",
+      "source_sha256": "0a2a6462d44ed837eccdb64546058c9f0ccc86b46ba4a2dd40db0c8357815e05",
+      "status": "kernel-checked"
+    },
+    "StacksUnitDirectImage": {
+      "axioms": {
+        "K124.Native436.directImageLift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "K124.Native436.units_directImage_lift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "object_sha256": "7b0b213b8c9762b4a88a0d622c218d565a5791220486a02969e22122f999d4d5",
+      "source_sha256": "99304c1cd370e67bfee1084a7a86c7230bf4db84c60439f08831367a055a63db",
+      "status": "kernel-checked"
+    },
+    "UnitPullbackCompositionData": {
+      "axioms": {
+        "Stacks.EtaleCohomology.multiplicativeInverseImageComparison_comp": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "d9b3f40332a97faa711afbb9a8d280855cda166e56d75f87a438ac7576aec797",
+      "source_sha256": "e4f1ae474bf6bcdc65497d50f909b4e2824fc02a4dccac8e7b7fe70f1bac52c0",
+      "status": "kernel-checked"
+    },
+    "ValuationFiniteEtaleEquivalence436": {
+      "axioms": {
+        "K124.Native436.valuationFiniteEtaleEquiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.Native436.valuationFiniteEtale_lift_unique": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "4dfc19cb871e9cd1933d2258e85af089325a731bdff009c8dd63539a96815f96",
+      "source_sha256": "75ec29044aa60b2b7e666566ba8ce37a99273dfe93a603be66c1ff6fb618a812",
+      "status": "kernel-checked"
+    },
+    "ValuationRingKummerReduction": {
+      "axioms": {
+        "K124.Native436.cyclotomic_cover_generic_zero_of_henselian_roots": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "K124.Native436.n_torsion_zero_of_rootsH2": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "object_sha256": "717c00fc08828118127438c15788d36fb829e64c6dcf178b861610af19043fcf",
+      "source_sha256": "ba0197dde1ad2c75f0ee89cbad1e22fc998c4a030fabe8327f99fbc900b190ba",
+      "status": "kernel-checked"
+    }
+  }
+}

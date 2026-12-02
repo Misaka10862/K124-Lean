@@ -1,0 +1,26 @@
+{
+  "pending/4.34.0-rc2/Cyclotomic311ClassEndpoint.lean": {
+    "sha256": "084e8f0cbbc5cc381ce95cdd798a3c0c2866e8204723c3327e8c0c203cbe8b37",
+    "state": "not_compiled_this_version"
+  },
+  "pending/4.34.0-rc2/Cyclotomic311ClassNumber.lean": {
+    "sha256": "587f4ac21e7ad9aade1d55d71e2767c643b4366d29e333083354cc672253b6ff",
+    "state": "not_compiled_this_version"
+  },
+  "pending/4.34.0-rc2/Cyclotomic311PrimeSupport.lean": {
+    "exit": 1,
+    "expected": [
+      3547
+    ],
+    "interval": [
+      3520,
+      3551
+    ],
+    "sha256": "5138bd65ae3a5827c592cadec649020ef523ce8e2beddbfa9e73b2085bbb04e8",
+    "state": "kernel_memory_limit"
+  },
+  "pending/4.36.0/ConstantFieldGerms.lean": {
+    "sha256": "63dbec0bd5923ae302336ff3b2d14b16198072d5f9faa7f134df7ecc7a4feba2",
+    "state": "not_compiled_this_version"
+  }
+}

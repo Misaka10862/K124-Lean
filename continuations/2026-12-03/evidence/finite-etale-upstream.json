@@ -1,0 +1,16 @@
+{
+  "modules": {
+    "StacksCore.Tactic.EgaSgaAttribute": "4a6bc26a770f086b204b9be63bbfc166ec8ba262facc7a3dfd9e5fd99f9368d9",
+    "StacksCore.Tactic.StacksAttribute": "12d2f68a0fd94dd869328b15cc9d23c9f0422a0c77e5ed1ddef00e37522c4e46",
+    "StacksFrontier.RingTheory.Artinian.Basic": "269c8617cbfefca905069d001b655ac74d0a4079893d72522b28fd13ccaef6b0",
+    "StacksFrontier.RingTheory.Etale.ResidueFieldExtension": "86bd23aee2392be3a1bf9788e1a498c41b1645be147616c17d17f574f1b5e808",
+    "StacksFrontier.RingTheory.Henselian.FiniteEtale": "58ceadaa7a3af944491583b6059b3a8cdcfb42f5232b1a69db1438976e0c547d",
+    "StacksFrontier.RingTheory.Henselian.FiniteType.Basic": "eb2289b25169e7666aa5dc5317412aaf510008f3106cb2ba80fcb535a55c7e32",
+    "StacksFrontier.RingTheory.Henselian.FiniteType.Basic.ArtinianIdempotents": "437b0de823cb591b3ee60691eb15056a6a3b2242d5b3c36642ee1d7f1159e6bb",
+    "StacksFrontier.RingTheory.Henselian.FiniteType.Basic.EtaleSection": "baa25e9d74406433fa35d9f2449f1a4c5aeaf175eb1665df21f19ff23a9af6e6",
+    "StacksFrontier.RingTheory.Henselian.FiniteType.Basic.ProductOfLocalRings": "a26db9b2a07e22a78e2338a5d9ea68cf4ff327f53e1d1aacb91c4e87f62a400e",
+    "StacksFrontier.RingTheory.Henselian.FiniteType.Basic.QuasiFiniteSplit": "94534bdfb8d35207c44c7cdc1877ea4514c6d529384339d5c576c6f247aeb0bb",
+    "StacksFrontier.RingTheory.Ideal.JacobsonIntegral": "a43a6fbba2076b2dd9c1347e6d58b11bdf4224f63b396fbe9d749e5e84cf7332"
+  },
+  "revision": "0feaa8db4f13ab3c0ba85846bd7497f35d8fedfa"
+}

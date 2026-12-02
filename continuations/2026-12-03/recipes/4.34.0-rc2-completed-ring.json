@@ -1,0 +1,63 @@
+[
+  {
+    "text": "import Mathlib\n\n/- Proof bodies selected verbatim from CocoSgt/riemann-hypothesis-lean,\ncommit 7cbf7a0c32fca1badf05931879a37c3f8a2b03b4. See upstream-blocks.json. -/\nnoncomputable section\nopen Polynomial\nnamespace GlobalTheory\n"
+  },
+  {
+    "end_byte": 6858,
+    "first_byte": 3027,
+    "path": "src/Development/AbelianVarietyTheory/Proofs/HomogeneousIdeals/ExistsAbsoluteValueOfIsDiscreteValuationRing.lean",
+    "source_sha256": "67f4abbe29d69f3bc7913f933d97ecbf156eb7de0c5688a4615cc54af502a2ab",
+    "upstream": "alpoge"
+  },
+  {
+    "text": "end Basic\nend NormIntegers\nend GlobalTheory\n"
+  },
+  {
+    "end_byte": 238,
+    "first_byte": 110,
+    "path": "src/Development/AbelianVarietyTheory/Proofs/AdelicLatticeProofs/ExistsUniqueIdeleOfLinearEquivQuotientLocal.lean",
+    "source_sha256": "6fe08c4be6edd0bee171b9fd98b953952e561739e055a3a37fa8a037ce77c92f",
+    "upstream": "alpoge"
+  },
+  {
+    "end_byte": 396,
+    "first_byte": 261,
+    "path": "src/Development/AbelianVarietyTheory/Proofs/AdelicLatticeProofs/ExistsUniqueIdeleOfLinearEquivQuotientLocal.lean",
+    "source_sha256": "6fe08c4be6edd0bee171b9fd98b953952e561739e055a3a37fa8a037ce77c92f",
+    "upstream": "alpoge"
+  },
+  {
+    "end_byte": 4547,
+    "first_byte": 4371,
+    "path": "src/Development/AbelianVarietyTheory/Proofs/AdelicLatticeProofs/ExistsUniqueIdeleOfLinearEquivQuotientLocal.lean",
+    "source_sha256": "6fe08c4be6edd0bee171b9fd98b953952e561739e055a3a37fa8a037ce77c92f",
+    "upstream": "alpoge"
+  },
+  {
+    "end_byte": 16636,
+    "first_byte": 15884,
+    "path": "src/Development/AbelianVarietyTheory/Proofs/AdelicLatticeProofs/ExistsUniqueIdeleOfLinearEquivQuotientLocal.lean",
+    "source_sha256": "6fe08c4be6edd0bee171b9fd98b953952e561739e055a3a37fa8a037ce77c92f",
+    "upstream": "alpoge"
+  },
+  {
+    "end_byte": 19220,
+    "first_byte": 18005,
+    "path": "src/Development/AbelianVarietyTheory/Proofs/AdelicLatticeProofs/ExistsUniqueIdeleOfLinearEquivQuotientLocal.lean",
+    "source_sha256": "6fe08c4be6edd0bee171b9fd98b953952e561739e055a3a37fa8a037ce77c92f",
+    "upstream": "alpoge"
+  },
+  {
+    "text": "end GlobalTheory.Idele\nopen NumberField IsLocalRing\n"
+  },
+  {
+    "end_byte": 3145,
+    "first_byte": 871,
+    "path": "src/Development/AbelianVarietyTheory/Proofs/AdelicLatticeProofs/FiniteResidueFieldAdicCompletionIntegers.lean",
+    "source_sha256": "9c7974430acc0410d6b89794f89c0ba602388e2c72b776aa034747745876a008",
+    "upstream": "alpoge"
+  },
+  {
+    "text": "end Completion\nend GlobalTheory.SelfDualGenus\n\n#print axioms GlobalTheory.SelfDualGenus.finite_residueField_adicCompletionIntegers\n#print axioms GlobalTheory.SelfDualGenus.isAdicComplete_adicCompletionIntegers\n"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "p": 311,
+  "weight": -62,
+  "primitive_residue": 17,
+  "subgroup_order": 62,
+  "field_degree": 5,
+  "period_polynomial": "x**5 + x**4 - 124*x**3 + 535*x**2 - 413*x - 539",
+  "period_basis_discriminant": 9354951841,
+  "minkowski_bound": "2321304/625",
+  "minkowski_floor": 3714,
+  "small_prime_norm_witnesses": 102,
+  "largest_witness_prime": 3691,
+  "all_checked": true
+}

@@ -1,0 +1,11 @@
+p=311; d=(p-1)/gcd(p-1,62);
+if(!isprime(p) || d!=5, error("incorrect conductor or character degree"));
+P=polsubcyclo(p,d);
+if(type(P)!="t_POL" || poldegree(P)!=d || !polisirreducible(P),error("subfield equation"));
+B=bnfinit(P,1);
+if(B.sign!=[d,0] || B.disc!=p^(d-1),error("field invariants"));
+if(bnfcertify(B)!=1 || B.no%p==0,error("failed class group certificate"));
+print("PARI_VERSION=",version());
+print("conductor=",p," degree=",d," polynomial=",P);
+print("signature=",B.sign," discriminant=",B.disc);
+print("certified_class_number=",B.no," class_group=",B.cyc," bnfcertify=1");

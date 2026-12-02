@@ -1,0 +1,43 @@
+{
+  "axioms": {
+    "K124.UnitaryNeighbors.eisensteinRamifiedIntegralLevel21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.UnitaryNeighbors.eisensteinRamified_standardSphere21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.UnitaryNeighbors.integralWittEquiv_bicontinuous21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "K124.UnitaryNeighbors.integralWittLevel_mem_iff21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "modules": {
+    "EisensteinIntegralLevel21": {
+      "log_sha256": "eabce3a7c573d2238ff4b9bd7687c671144c4d4fb392c19098fa14bd57b4fe7b",
+      "olean_sha256": "3760702a4ffc29040cf6fe8b3edabd2fd19b24a6d3585d7e494c56bf04aea787",
+      "source_sha256": "3aeb907abf057ea16b0357febe7345303367b60b121dbdff4a3192b5afc94210"
+    },
+    "EisensteinLevelAudit21": {
+      "log_sha256": "954c37ba69da676034e2e572ae5c3b2dc1ae6dc3db83f48e91f40c01d6524308",
+      "olean_sha256": "f743defa83bf42a5c52c6b0016c1da37f729492b8275b72b6414dde9b74a8ea6",
+      "source_sha256": "fc99926c94220067d21d83805db509c53b861b3386430ec28c537a17ab815ceb"
+    },
+    "EisensteinRamifiedStandardSphere21": {
+      "log_sha256": "2e96fa9f161d446d2f9c5e7c22096632f8ccae69641b95434c20176d4734deb7",
+      "olean_sha256": "6ea7829e1b1260431f6de28dcd4aa5ecfe86e3a48f1e62d6ea96dbbf050493e3",
+      "source_sha256": "4a9c8961371e8c753f89f1de5aed6dcdfbff9c6ef5c89d01a249e04c109f24d8"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "revision": "0feaa8db4f13ab3c0ba85846bd7497f35d8fedfa",
+  "source_sha256": {
+    "et.lean": "ddc24051f9d2b5a5d08cb45914bb7f482e1fd035e53eb20bcffc749ea2d4af93",
+    "lift.lean": "fd7682a097b70b74e030cd04f55683a53a8373f5e4fd21d8b07356b96f5b7472",
+    "loc.lean": "f88a1445175ebcc7ca34380a4c6960e219077c35576bbacb0c57f701fd58cae5"
+  }
+}
